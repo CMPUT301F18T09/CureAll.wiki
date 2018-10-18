@@ -92,3 +92,4 @@ As a patient, body locations are effectively a reference to a body-location phot
 As a patient, I should be able to have at least 2 body location pictures.
 * Use Case 41: US 11.04.01
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
+
