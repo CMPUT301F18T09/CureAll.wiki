@@ -96,7 +96,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h3 id="01.01.01">01.01.01</h3> |
+| ID |  <h1 id="01.01.01">01.01.01</h1> |
 | col 2 is |    centered   |
 | col 3 is | right-aligned |
 | col 2 is |    centered   |
