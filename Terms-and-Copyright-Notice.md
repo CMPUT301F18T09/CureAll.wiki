@@ -1,3 +1,6 @@
+Our app is used to connect those who require help with those who can provide the help. While creating our UI and interactions we studied popular apps such as Uber, Freelancer, and Facebook for understanding how to handle screen constraints and user interactions.
+
+Key terms and generalized rules are listed below:
 
 
 
