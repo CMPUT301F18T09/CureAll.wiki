@@ -320,7 +320,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="09.01.02">09.01.02</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
@@ -328,7 +328,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="09.02.01">09.02.01</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
@@ -336,7 +336,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="09.03.01">09.03.01</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
@@ -344,7 +344,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="10.01.01">10.01.01</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
@@ -352,7 +352,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="10.02.01">10.02.01</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
@@ -360,7 +360,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="10.03.01">10.03.01</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
@@ -368,7 +368,31 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="11.01.01">11.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="11.02.01">11.02.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="11.03.01">11.03.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="11.04.01">11.04.01</h4> |
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
