@@ -93,9 +93,9 @@ As a patient, I should be able to have at least 2 body location pictures.
 * Use Case 41: US 11.04.01
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
-| ## TYPE     |    ## DESCRIPTION|
+| # TYPE     |    # DESCRIPTION|
 |----------|:-------------:|
-| ID |  ## 01.01.01 |
+| # ID |  01.01.01 |
 | col 2 is |    centered   |
 | col 3 is | right-aligned |
 |<img width=250/>|<img width=750/>|
