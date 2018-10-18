@@ -1,5 +1,5 @@
 Task Basics
-* [Use Case 1: US 01.01.01](#DESCRIPTION) Record Problem（改名字）
+* [Use Case 1: US 01.01.01](#Use Case 1) Record Problem（改名字）
 As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 * Use Case 2: US 01.01.02 Max Problem Title Length(改名字)
 As a patient, I want the maximum length of the task title to be at least 30 characters.
@@ -93,9 +93,18 @@ As a patient, I should be able to have at least 2 body location pictures.
 * Use Case 41: US 11.04.01
 As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
 
+# Use Case 1
 | TYPE     |    DESCRIPTION|
+|----------|-------------|
 | ID |  01.01.01 |
-|----------|:-------------:|
+| col 2 is |    centered   |
+| col 3 is | right-aligned |
+| col 2 is |    centered   |
+| col 3 is | right-aligned |
+| col 2 is |    centered   |
+| col 3 is | right-aligned |
+| col 2 is |    centered   |
+| col 3 is | right-aligned |
 | col 2 is |    centered   |
 | col 3 is | right-aligned |
 |<img width=250/>|<img width=750/>|
