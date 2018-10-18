@@ -96,15 +96,64 @@ As a patient, when I view a body location it should be a clear indicator of a po
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h1 id="01.01.01">01.01.01</h1> |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
-| col 2 is |    centered   |
-| col 3 is | right-aligned |
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+|<img width=250/>|<img width=750/>|
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="01.01.01">01.01.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
 |<img width=250/>|<img width=750/>|
