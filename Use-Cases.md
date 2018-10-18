@@ -97,9 +97,16 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.01.01">01.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
+| Name |  record problems   |
+| Participating Actors | Patient  |
+| Goal | A problem denoted with a title, date started, and a brief description |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -108,6 +115,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -116,6 +130,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -124,6 +145,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -132,6 +160,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -140,6 +175,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -148,6 +190,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -156,6 +205,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -164,6 +220,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -172,6 +235,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -180,6 +250,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -188,6 +265,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -196,6 +280,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -204,6 +295,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -212,6 +310,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -220,6 +325,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -228,6 +340,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -236,6 +355,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -244,6 +370,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -252,6 +385,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -260,6 +400,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -268,6 +415,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -276,6 +430,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -284,6 +445,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -292,6 +460,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -300,6 +475,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -308,6 +490,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -316,6 +505,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -324,6 +520,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -332,6 +535,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -340,6 +550,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -348,6 +565,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -356,6 +580,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -364,6 +595,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -372,6 +610,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -380,6 +625,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -388,6 +640,13 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -396,4 +655,11 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | Name |    centered   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
