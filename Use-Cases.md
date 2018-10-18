@@ -1,7 +1,6 @@
 Task Basics
 Place one has the fun times of linking here, but I can also link back [here](#place-1).
 * [Use Case 1: US 01.01.01](#01.01.01) Record Problem（改名字）
-As a patient I want to record my problems, each denoted with a title, date started, and a brief description.
 * [Use Case 2: US 01.01.02](#01.01.02) Max Problem Title Length(改名字)
 As a patient, I want the maximum length of the task title to be at least 30 characters.
 * [Use Case 3: US 01.01.03](#01.01.03) (added 2018-02-14)
@@ -99,7 +98,7 @@ As a patient, when I view a body location it should be a clear indicator of a po
 | ID |  <h4 id="01.01.01">01.01.01</h4> |
 | Name |  record problems   |
 | Participating Actors | Patient  |
-| Goal | A problem denoted with a title, date started, and a brief description |
+| Goal | Add a problem that denoted with a title, date started, and a brief description |
 | Trigger|  |
 | Precondition|  |
 | Postcondition|  |
