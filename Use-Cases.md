@@ -476,13 +476,14 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="09.01.01">09.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
+| Name |  attach photographs to records(optional)|
+| Participating Actors | Patient |
+| Goal | photographs successfully attached to records |
+| Trigger| The user can click the button “Add photographs” when he is editing the records|
+| Precondition| At least record is exist in history; patient is in edit activity; patient is able to gain access of camera|
+| Postcondition| at least one photograph successfully attached to a record|
+| Basic flow| 1. Patient click the “add photograph” buttons |
+|           | 2. ...|
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
