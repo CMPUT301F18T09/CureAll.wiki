@@ -373,7 +373,7 @@
 | Goal | Edit a existing patient's personal contact information, including phone number and email address |
 | Trigger| User clicks profile button on the top-left corner, then choose "Edit Contact Information" option  |
 | Precondition| The user has an completed profile (including user name, user id, phone number and email address |
-| Postcondition| The old contact information in the patient's profile has been updated to the edited version |
+| Postcondition| profile has been updated |
 | Basic flow| 1. User clicks profile button   |
 |           | 2. Switching to Edit User Contact Information page      |
 |           | 3. User can click the text of "Phone number" or "Email Address" to change their content      |
