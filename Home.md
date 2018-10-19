@@ -1,7 +1,7 @@
 Welcome to the CureAll wiki!
 ## TEAM MEMBERS
 * Leo Hong
-* 自己写
+* Jialin Xie
 * ruiqin Pi
 * Xianhang Li
 * 
