@@ -76,14 +76,13 @@
 |               | 2. Title length exceeds maximum |
 |               | 3. Missing description |
 |               | 4. Description length exceeds maximum |
-|               | 5. Photo size exceeds maximum (65536 bytes)|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.01.02">01.01.02</h4> |
-| Name |    Maximum Length of Title   |
+| ID |  <h4 id="01.01.02">Use Case 2</h4> |
+| Name |    Listview of Problems   |
 | Participating Actors | Patients |
 | Goal | maximum length of title is within 30 characters  |
 | Trigger|  |
@@ -368,13 +367,13 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.02.01">03.02.01</h4> |
-| Name |    Profile|
-| Participating Actors | Patient |
-| Goal | Edit a existing patient's personal contact information, including phone number and email address |
-| Trigger| User clicks profile button on the top-right corner, then choose "Edit Contact Information" option  |
-| Precondition| The user has an completed profile (including user name, user id, phone number and email address |
-| Postcondition| The old contact information in the patient's profile has been updated to the edited version |
-| Basic flow| 1. |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
