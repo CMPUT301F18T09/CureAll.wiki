@@ -26,13 +26,11 @@
 * [Use Case 21: US 03.02.01](#03.02.01) Contact Info. Editing (Patients)
 * [Use Case 22: US 03.03.01](#03.03.01) Check Contact Info. via Username (Both)
 
-Searching
-* [Use Case 23: US 04.01.01](#04.01.01)
-As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
-* [Use Case 24: US 04.02.01](#04.02.01)
-As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular Geo-location.
-* [Use Case 25: US 04.02.01](#04.02.01)
-As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that are near a particular body-location.
+**Searching**
+* [Use Case 23: US 04.01.01](#04.01.01) Keywords Searching (Both;From All)
+* [Use Case 24: US 04.02.01](#04.02.01) Geo-location Searching (Both;From All)
+* [Use Case 25: US 04.02.01](#04.02.01) Body-location Searching (Both;From All)
+
 Patient Assigned
 * [Use Case 26: US 06.01.01](#06.01.01)
 As a care provider, I want to view a list of patients I am assigned to.
