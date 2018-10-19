@@ -498,7 +498,7 @@
 | Trigger| Once patient click “Add photograph” button |
 | Precondition| there are already 10 photographs attached to this selected record |
 | Postcondition| the number of photographs attached to this record is less or equal than 10|
-| Basic flow|  |
+| Basic flow| 1. ... |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
