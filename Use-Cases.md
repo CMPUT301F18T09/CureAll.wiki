@@ -68,13 +68,11 @@
 | Trigger| User chooses to create a problem |
 | Precondition| The user has an account and has completed the title and description |
 | Postcondition| The problem has been added to the list of problems |
-| Basic flow| 1. System prompts for title|
+| Basic flow| 1. System prompts for title, date started, and description|
 |           | 2. User enters title [REQUEST]      |
-|           | 3. System prompts for date started       |
-|           | 4. User enters date [OPTIONAL]|
-|           | 5. System prompts for description       |
-|           | 6. User enters description [REQUEST]|
-|           | 7. User click submit button |
+|           | 3. User enters date [OPTIONAL]|
+|           | 4. User enters description [REQUEST]|
+|           | 5. User click submit button |
 | Exceptions| 1. Missing title |
 |               | 2. Title length exceeds maximum |
 |               | 3. Missing description |
