@@ -242,8 +242,10 @@
 | Trigger| User choose to add title & comment |
 | Precondition| The user has a problem record |
 | Postcondition| The title & comment has been added to problem record |
-| Basic flow|  |
-| Alternative flow| |
+| Basic flow| 1. System prompts for title and comment |
+|           | 2. User enter a title |
+|           | 3. user enter a comment |
+|           | 4. User click the submit button |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
