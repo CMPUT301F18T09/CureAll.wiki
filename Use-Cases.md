@@ -19,17 +19,13 @@
 * [Use Case 16: US 02.09.01](#02.09.01) Photo Taking (Patients)
 * [Use Case 17: US 02.10.01](#02.10.01) Photo Slideshow Mode (Patients;Animation)
 
-User Profile
-* [Use Case 18: US 03.01.01](#03.01.01)
-As a patient, I want a profile with a unique userid and my contact information.
-* [Use Case 19: US 03.01.02](#03.01.02)
-As a patient, I want the minimum userid to be at least 8 characters.
-* [Use Case 20: US 03.01.03](#03.01.03)
-As a patient, I want the contact information to include an email address and a phone number.
-* [Use Case 21: US 03.02.01](#03.02.01)
-As a patient, I want to edit the contact information in my profile.
-* [Use Case 22: US 03.03.01](#03.03.01)
-As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+**User Profile**
+* [Use Case 18: US 03.01.01](#03.01.01) Unique UserID & Contact Info. (Patients)
+* [Use Case 19: US 03.01.02](#03.01.02) Minimum Length of UserID (Patients;>=8)
+* [Use Case 20: US 03.01.03](#03.01.03) Contact Info. (Patients;Email Address/Phone No.)
+* [Use Case 21: US 03.02.01](#03.02.01) Contact Info. Editing (Patients)
+* [Use Case 22: US 03.03.01](#03.03.01) Check Contact Info. via Username (Both)
+
 Searching
 * [Use Case 23: US 04.01.01](#04.01.01)
 As a patient or care provider, I want to specify a set of keywords, and search for all problems or records that contains all the keywords.
