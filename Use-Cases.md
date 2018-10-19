@@ -492,12 +492,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="09.01.02">09.01.02</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |    maximum number of attached photographs |
+| Participating Actors | patient|
+| Goal | The max number of photographs attached to a record is 10 |
+| Trigger| Once patient click “Add photograph” button |
+| Precondition| there are already 10 photographs attached to this selected record |
+| Postcondition| the number of photographs attached to this record is less or equal than 10|
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
