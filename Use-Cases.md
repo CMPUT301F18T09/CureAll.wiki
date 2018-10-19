@@ -75,7 +75,7 @@
 |           | 5. User attaches photos [OPTIONAL]|
 |           | 6. User add geo-locations [OPTIONAL]|
 |           | 7. User add body-locations [OPTIONAL]|
-| Exception Flow| 1. Missing title |
+| Exceptions| 1. Missing title |
 |               | 2. Title length exceeds maximum |
 |               | 3. Missing description |
 |               | 4. Description length exceeds maximum |
