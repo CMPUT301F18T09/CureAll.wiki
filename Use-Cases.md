@@ -261,9 +261,14 @@
 | Postcondition| The photo has been added to problem record |
 | Basic flow| 1. System prompts user to take a photo or upload a photo |
 |           | 2. User choose take a photo |
-|| |
-|           | 3. User click the submit button |
-| Alternative flow| upload a photo  |
+|           | 3. System camera is turned on |
+|           | 4. User take a photo |
+|           | 5. User click the submit button |
+| Alternative flow| 1. System prompts user to take a photo or upload a photo  |
+|           | 2. User choose upload a photo |
+|           | 3. System album is opened |
+|           | 4. User choose a photo |
+|           | 5. User click the submit button |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
