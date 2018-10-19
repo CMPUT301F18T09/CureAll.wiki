@@ -86,7 +86,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.01.02">Use Case 2</h4> |
+| ID |  <h4 id="01.02.01">Use Case 2</h4> |
 | Name |    Listview of Problems   |
 | Participating Actors | Patients |
 | Goal | User is able to view the records with their titles, dates, and records  |
@@ -102,16 +102,21 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.01.03">01.01.03</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| ID |  <h4 id="01.03.01">Use Case 3</h4> |
+| Name |    Problems Editing   |
+| Participating Actors | Patients |
+| Goal | User is able to edit the details for any one of his/her problems|
+| Trigger| User chooses to edit one of the problems |
+| Precondition| User has existing problem to be edited |
+| Postcondition| The chosen problem has been updated |
+| Basic flow| 1. User selects the problem that to be edited |
+|           | 2. User clicks the edit button |
+|           | 3. System jumps to the problems creating page with all old details filled in |
+|           | 4. User edits details |
+|           | 5. User clicks the submit button |
+|           | 6. System jump back to the problem viewing page |
+| Exception Flow| 1. Missing/Incorrect title/description |
+|               | 1.1 Same as use case 1|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
