@@ -522,13 +522,13 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="09.03.01">09.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
+| Name |    Max attached photograph size   |
+| Participating Actors |sys admin |
+| Goal | All uploaded photographs should have size that under 65536 bytes |
+| Trigger| when patient is adding the photograph by click “add photograph” button |
+| Precondition| patient has access to add photographs to a record |
+| Postcondition| The photograph that under a size, 65536 bytes can be successfully added |
+| Basic flow| 1. ... |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
