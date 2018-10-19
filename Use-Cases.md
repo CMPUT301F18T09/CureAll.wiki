@@ -1,63 +1,63 @@
 **Task Basics**
 * [Use Case 1: US 01.01.01](#01.01.01) Problems Recording (Patients;Title/Date Started/Brief Description)
-* [Use Case 2: US 01.01.02](#01.01.02) Maximum Length of Title (Patients;Len>=30)
-* [Use Case 3: US 01.01.03](#01.01.03) Maximum Length of Description (Patients;Len>=300)
-* [Use Case 4: US 01.02.01](#01.02.01) Listview of Problems (Patients;Each with Titles/Dates/NumRecords)
-* [Use Case 5: US 01.03.01](#01.03.01) Problems Editing (Patients;Any Problem)
-* [Use Case 6: US 01.04.01](#01.04.01) Problems Deleting (Patients)
-* [Use Case 7: US 01.05.01](#01.05.01) Adding records to Problems (Patients;Photos/Locations/Comments)
+* [Use Case 1: US 01.01.02](#01.01.02) Maximum Length of Title (Patients;Len>=30)
+* [Use Case 1: US 01.01.03](#01.01.03) Maximum Length of Description (Patients;Len>=300)
+* [Use Case 2: US 01.02.01](#01.02.01) Listview of Problems (Patients;Each with Titles/Dates/NumRecords)
+* [Use Case 3: US 01.03.01](#01.03.01) Problems Editing (Patients;Any Problem)
+* [Use Case 4: US 01.04.01](#01.04.01) Problems Deleting (Patients)
+* [Use Case 5: US 01.05.01](#01.05.01) Adding records to Problems (Patients;Photos/Locations/Comments)
 
 **Record Details**
-* [Use Case 8: US 02.01.01](#02.01.01) Records Viewing (Both;Title/Description/Photo)
-* [Use Case 9: US 02.02.01](#02.02.01) Records Adding (Patient)
-* [Use Case 10: US 02.03.01](#02.03.01) Geo-location for Records (Patients)
-* [Use Case 11: US 02.04.01](#02.04.01) Body Location for Records (Patients)
-* [Use Case 12: US 02.05.01](#02.05.01) Title & Comment for Records (Patients)
-* [Use Case 13: US 02.06.01](#02.06.01) Photo for Records (Patients)
-* [Use Case 14: US 02.07.01](#02.07.01) New Comment Records for Problems (Care Provider)
-* [Use Case 15: US 02.08.01](#02.08.01) Timestamp for Records (Patients)
-* [Use Case 16: US 02.09.01](#02.09.01) Photos Taking (Patients)
-* [Use Case 17: US 02.10.01](#02.10.01) Photo Slideshow Mode (Patients;Animation)
+* [Use Case 6: US 02.01.01](#02.01.01) Records Viewing (Both;Title/Description/Photo)
+* [Use Case 7: US 02.02.01](#02.02.01) Records Adding (Patient)
+* [Use Case 8: US 02.03.01](#02.03.01) Geo-location for Records (Patients)
+* [Use Case 9: US 02.04.01](#02.04.01) Body Location for Records (Patients)
+* [Use Case 10: US 02.05.01](#02.05.01) Title & Comment for Records (Patients)
+* [Use Case 11: US 02.06.01](#02.06.01) Photos for Records (Patients)
+* [Use Case 12: US 02.07.01](#02.07.01) New Comment Records for Problems (Care Provider)
+* [Use Case 13: US 02.08.01](#02.08.01) Timestamp for Records (Patients)
+* [Use Case 14: US 02.09.01](#02.09.01) Photos Taking (Patients)
+* [Use Case 15: US 02.10.01](#02.10.01) Photo Slideshow Mode (Patients;Animation)
 
 **User Profile**
-* [Use Case 18: US 03.01.01](#03.01.01) Unique UserID & Contact Info. (Patients)
-* [Use Case 19: US 03.01.02](#03.01.02) Minimum Length of UserID (Patients;>=8)
-* [Use Case 20: US 03.01.03](#03.01.03) Contact Info. (Patients;Email Address/Phone No.)
-* [Use Case 21: US 03.02.01](#03.02.01) Contact Info. Editing (Patients)
-* [Use Case 22: US 03.03.01](#03.03.01) Check Contact Info. via Username (Both)
+* [Use Case 16: US 03.01.01](#03.01.01) Unique UserID & Contact Info. (Patients)
+* [Use Case 16: US 03.01.02](#03.01.02) Minimum Length of UserID (Patients;>=8)
+* [Use Case 16: US 03.01.03](#03.01.03) Contact Info. (Patients;Email Address/Phone No.)
+* [Use Case 17: US 03.02.01](#03.02.01) Contact Info. Editing (Patients)
+* [Use Case 18: US 03.03.01](#03.03.01) Check Contact Info. via Username (Both)
 
 **Searching**
-* [Use Case 23: US 04.01.01](#04.01.01) Keywords Searching (Both;From All)
-* [Use Case 24: US 04.02.01](#04.02.01) Geo-location Searching (Both;From All)
-* [Use Case 25: US 04.02.01](#04.02.01) Body-location Searching (Both;From All)
+* [Use Case 19: US 04.01.01](#04.01.01) Keywords Searching (Both;From All)
+* [Use Case 20: US 04.02.01](#04.02.01) Geo-location Searching (Both;From All)
+* [Use Case 20: US 04.02.01](#04.02.01) Body-location Searching (Both;From All)
 
 **Patient Assigned**
-* [Use Case 26: US 06.01.01](#06.01.01) Listview of Patients (Care Provider;Assigned Patients Only)
+* [Use Case 21: US 06.01.01](#06.01.01) Listview of Patients (Care Provider;Assigned Patients Only)
 
 **Care Provider**
-* [Use Case 27: US 07.01.01](#07.01.01) Patients Adding (Care Provider;Assigned Patients Only)
-* [Use Case 28: US 07.01.01](#07.01.01) Problem Browsing (Care Provider;Added Patients Only)
-* [Use Case 29: US 07.01.01](#07.01.01) Comment Records Adding (Care Provider;To Added Patients' Problems)
+* [Use Case 22: US 07.01.01](#07.01.01) Patients Adding (Care Provider;Assigned Patients Only)
+* [Use Case 22: US 07.01.01](#07.01.01) Problem Browsing (Care Provider;Added Patients Only)
+* [Use Case 22: US 07.01.01](#07.01.01) Comment Records Adding (Care Provider;To Added Patients' Problems)
 
 **Offline behavior**
-* [Use Case 30: US 08.01.01](#08.01.01) Offline Adding/Editing (Patient;Auto Synchronize When Reconnect)
+* [Use Case 23: US 08.01.01](#08.01.01) Offline Adding/Editing (Patient;Auto Synchronize When Reconnect)
 
 **Photographs**
-* [Use Case 31: US 09.01.01](#09.01.01) Photographs Attaching (Patient;Under Records)
-* [Use Case 32: US 09.01.02](#09.01.02) Maximum Number of Photographs (Patient;>=10)
-* [Use Case 33: US 09.02.01](#09.02.01) Photograph Viewing (Both;Under Records)
-* [Use Case 34: US 09.03.01](#09.03.01) Photograph Size (Admin;<=65536 bytes)
+* [Use Case 24: US 09.01.01](#09.01.01) Photographs Attaching (Patient;Under Records)
+* [Use Case 24: US 09.01.02](#09.01.02) Maximum Number of Photographs (Patient;>=10)
+* [Use Case 25: US 09.02.01](#09.02.01) Photograph Viewing (Both;Under Records)
+* [Use Case 26: US 09.03.01](#09.03.01) Photograph Size (Admin;<=65536 bytes)
 
 **Geolocation and Maps**
-* [Use Case 35: US 10.01.01](#10.01.01) Geo-location Specifying (Patient;On Map)
-* [Use Case 36: US 10.02.01](#10.02.01) Geo-location Viewing (Patient;On Map)
-* [Use Case 37: US 10.03.01](#10.03.01) Records with Geo-location Viewing (Both;On Map)
+* [Use Case 27: US 10.01.01](#10.01.01) Geo-location Specifying (Patient;On Map)
+* [Use Case 28: US 10.02.01](#10.02.01) Geo-location Viewing (Patient;On Map)
+* [Use Case 29: US 10.03.01](#10.03.01) Records with Geo-location Viewing (Both;On Map)
 
 **Body-locations**
-* [Use Case 38: US 11.01.01](#11.01.01) Photos Uploading (Patient;Front/Back)
-* [Use Case 39: US 11.02.01](#11.02.01) Body-location Relative to Photos with a Point (Patient)
-* [Use Case 40: US 11.03.01](#11.03.01) Body-location Pictures (Patient;>=2)
-* [Use Case 41: US 11.04.01](#11.04.01) Body-location Viewing (Patient;Clear Indicator)
+* [Use Case 30: US 11.01.01](#11.01.01) Photos Uploading (Patient;Front/Back)
+* [Use Case 31: US 11.02.01](#11.02.01) Body-location Relative to Photos with a Point (Patient)
+* [Use Case 32: US 11.03.01](#11.03.01) Body-location Pictures (Patient;>=2)
+* [Use Case 33: US 11.04.01](#11.04.01) Body-location Viewing (Patient;Clear Indicator)
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
@@ -83,7 +83,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.01.02">01.01.02</h4> |
-| Name |    centered   |
+| Name |    Maximum Length of Title   |
 | Participating Actors | right-aligned |
 | Goal | right-aligned |
 | Trigger|  |
