@@ -373,12 +373,13 @@
 | Trigger| User clicks profile button on the top-right corner, then choose "Edit Contact Information" option  |
 | Precondition| The user has an completed profile (including user name, user id, phone number and email address |
 | Postcondition| The old contact information in the patient's profile has been updated to the edited version |
-| Basic flow| 1.User clicks profile button 
-2. Switching to Edit User Contact Information page 3. User can click the text of "Phone number" or "Email Address" to change their content 
-3. After inputted new contact information, user can click "Save and Confirm" button on the bottom of the page to update the contact information |
+| Basic flow|1.User clicks profile button|
+            |2. Switching to Edit User Contact Information page|
+            |3. User can click the text of "Phone number" or "Email Address" to change their content|
+            |4. After inputted new contact information, user can click "Save and Confirm" button on the bottom of the page to update the contact information |
 | Alternative flow| |
-| Exception Flow| 1. Wrong form of Phone Number (not exactly 8 characters long) 
-2. Wrong form of Email address (Does not contain "@*.*"  |
+| Exception Flow|1. Wrong form of Phone Number (not exactly 8 characters long) |
+                |2. Wrong form of Email address (Does not contain "@*.*"  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
