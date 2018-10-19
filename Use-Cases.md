@@ -236,12 +236,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.05.01">02.05.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |    Title & Comment for Records  |
+| Participating Actors | Patient |
+| Goal | To add a title and comment to records |
+| Trigger| User choose to add title & comment |
+| Precondition| The user has a problem record |
+| Postcondition| The title & comment has been added to problem record |
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
