@@ -84,8 +84,8 @@
 |----------|-------------|
 | ID |  <h4 id="01.01.02">01.01.02</h4> |
 | Name |    Maximum Length of Title   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
+| Participating Actors | Patients |
+| Goal | maximum length of title is within 30 characters  |
 | Trigger|  |
 | Precondition|  |
 | Postcondition|  |
