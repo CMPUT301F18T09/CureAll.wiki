@@ -1,16 +1,11 @@
-* [Use Case 1: US 01.01.01](#01.01.01) Record Problem（改名字）
-* [Use Case 2: US 01.01.02](#01.01.02) Max Problem Title Length(改名字)
-As a patient, I want the maximum length of the task title to be at least 30 characters.
-* [Use Case 3: US 01.01.03](#01.01.03) (added 2018-02-14)
-As a patient, I want the maximum length of the task description to be at least 300 characters.
-* [Use Case 4: US 01.02.01](#01.02.01)
-As a patient, I want to view a list of my problems, with their titles, dates, and number of records.
-* [Use Case 5: US 01.03.01](#01.03.01) (revised 2018-02-16)
-As a patient, I want to edit the details for any one of my problems.
-* [Use Case 6: US 01.04.01](#01.04.01)
-As a patient, I want to delete a problem of mine.
-* [Use Case 7: US 01.05.01](#01.05.01)
-As a patient I want to add records (photos, locations, comments) to problems.
+**Task Basics**
+* [Use Case 1: US 01.01.01](#01.01.01) Problem Recording (Title/Date Started/Brief Description)
+* [Use Case 2: US 01.01.02](#01.01.02) Maximum Length of Title (>=30)
+* [Use Case 3: US 01.01.03](#01.01.03) Maximum Length of Description (>=300)
+* [Use Case 4: US 01.02.01](#01.02.01) Listview of Problems for Patients (Each with Titles/Dates/NumRecords)
+* [Use Case 5: US 01.03.01](#01.03.01) Problem Editing for Patients (Any Problem)
+* [Use Case 6: US 01.04.01](#01.04.01) Problem Deleting for Patients
+* [Use Case 7: US 01.05.01](#01.05.01) Extra Info Adding to Problems (Photos/Locations/Comments)
 Record Details
 * [Use Case 8: US 02.01.01](#02.01.01)
 As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
