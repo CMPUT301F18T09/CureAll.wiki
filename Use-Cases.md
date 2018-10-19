@@ -34,13 +34,11 @@
 **Patient Assigned**
 * [Use Case 26: US 06.01.01](#06.01.01) Listview of Patients (Care Provider;Assigned Patients Only)
 
-Care Provider
-* [Use Case 27: US 07.01.01](#07.01.01)
-As a care provider, I want to add patients that I am assigned to.
-* [Use Case 28: US 07.01.01](#07.01.01)
-As a care provider, I want to want to browse my patients problems.
-* [Use Case 29: US 07.01.01](#07.01.01)
-As a care provider, I want to add comment records to my patients' problems
+**Care Provider**
+* [Use Case 27: US 07.01.01](#07.01.01) Patients Adding (Care Provider;Assigned Patients Only)
+* [Use Case 28: US 07.01.01](#07.01.01) Problem Browsing (Care Provider;Added Patients Only)
+* [Use Case 29: US 07.01.01](#07.01.01) Comment Records Adding (Care Provider;To Added Patients' Problems)
+
 Offline behavior
 * [Use Case 30: US 08.01.01](#08.01.01)
 As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
