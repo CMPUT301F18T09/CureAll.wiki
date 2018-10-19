@@ -48,13 +48,11 @@
 * [Use Case 33: US 09.02.01](#09.02.01) Photograph Viewing (Both;Under Records)
 * [Use Case 34: US 09.03.01](#09.03.01) Photograph Size (Admin;<=65536 bytes)
 
-Geolocation and Maps
-* [Use Case 35: US 10.01.01](#10.01.01)
-As a patient, I want to specify a geo location on a map of a record.
-* [Use Case 36: US 10.02.01](#10.02.01)
-As a patient or provider, I want to view any geo location for a record, on a map.
-* [Use Case 37: US 10.03.01](#10.03.01)
-As a patient or care provider, I want to see a map of all records for a patient (that have locations).
+**Geolocation and Maps**
+* [Use Case 35: US 10.01.01](#10.01.01) Geo-location Specifying (Patient;On Map)
+* [Use Case 36: US 10.02.01](#10.02.01) Geo-location Viewing (Patient;On Map)
+* [Use Case 37: US 10.03.01](#10.03.01) Records with Geo-location Viewing (Both;On Map)
+
 Body-locations
 * [Use Case 38: US 11.01.01](#11.01.01)
 As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body. 
