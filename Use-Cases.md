@@ -42,15 +42,12 @@
 **Offline behavior**
 * [Use Case 30: US 08.01.01](#08.01.01) Offline Adding/Editing (Patient;Auto Synchronize When Reconnect)
 
-Photographs
-* [Use Case 31: US 09.01.01](#09.01.01)
-As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
-* [Use Case 32: US 09.01.02](#09.01.02) (added 2018-04-06)
-As a patient, I want the maximum number of photographs that can be attached to a record to be at least 10.
-* [Use Case 33: US 09.02.01](#09.02.01)
-As a patient or care provider, I want to view any attached photograph for a record.
-* [Use Case 34: US 09.03.01](#09.03.01)
-As a sys admin, I want each photograph to be under 65536 bytes in size.
+**Photographs**
+* [Use Case 31: US 09.01.01](#09.01.01) Photographs Attaching (Patient;Under Records)
+* [Use Case 32: US 09.01.02](#09.01.02) Maximum Number of Photographs (Patient;>=10)
+* [Use Case 33: US 09.02.01](#09.02.01) Photograph Viewing (Both;Under Records)
+* [Use Case 34: US 09.03.01](#09.03.01) Photograph Size (Admin;<=65536 bytes)
+
 Geolocation and Maps
 * [Use Case 35: US 10.01.01](#10.01.01)
 As a patient, I want to specify a geo location on a map of a record.
