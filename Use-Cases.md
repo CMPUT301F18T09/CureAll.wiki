@@ -377,7 +377,7 @@
 | Basic flow| 1. User clicks profile button   |
 |           | 2. Switching to Edit User Contact Information page      |
 |           | 3. User can click the text of "Phone number" or "Email Address" to change their content      |
-|           | 4. After editing new contact information, user can click "Save and Confirm" button on the bottom of the page to update the contact information|
+|           | 4. After editing contact information, user can click "Save and Confirm" button on the bottom of the page to update the contact information|
 | Exceptions| 1. Wrong form of Phone Number (not exactly 10 characters long)  |
 |               | 2. Wrong form of Email address (Does not contain "@*.*") |
 | Related|  |
