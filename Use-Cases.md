@@ -1,10 +1,10 @@
 **Task Basics**
-* [Use Case 1: US 01.01.01](#01.01.01) Problem Recording (Patients;Title/Date Started/Brief Description)
+* [Use Case 1: US 01.01.01](#01.01.01) Problems Recording (Patients;Title/Date Started/Brief Description)
 * [Use Case 2: US 01.01.02](#01.01.02) Maximum Length of Title (Patients;Len>=30)
 * [Use Case 3: US 01.01.03](#01.01.03) Maximum Length of Description (Patients;Len>=300)
 * [Use Case 4: US 01.02.01](#01.02.01) Listview of Problems (Patients;Each with Titles/Dates/NumRecords)
-* [Use Case 5: US 01.03.01](#01.03.01) Problem Editing (Patients;Any Problem)
-* [Use Case 6: US 01.04.01](#01.04.01) Problem Deleting (Patients)
+* [Use Case 5: US 01.03.01](#01.03.01) Problems Editing (Patients;Any Problem)
+* [Use Case 6: US 01.04.01](#01.04.01) Problems Deleting (Patients)
 * [Use Case 7: US 01.05.01](#01.05.01) Extra Info Adding to Problems (Patients;Photos/Locations/Comments)
 
 **Record Details**
@@ -16,7 +16,7 @@
 * [Use Case 13: US 02.06.01](#02.06.01) Photo for Records (Patients)
 * [Use Case 14: US 02.07.01](#02.07.01) New Comment Records for Problems (Care Provider)
 * [Use Case 15: US 02.08.01](#02.08.01) Timestamp for Records (Patients)
-* [Use Case 16: US 02.09.01](#02.09.01) Photo Taking (Patients)
+* [Use Case 16: US 02.09.01](#02.09.01) Photos Taking (Patients)
 * [Use Case 17: US 02.10.01](#02.10.01) Photo Slideshow Mode (Patients;Animation)
 
 **User Profile**
@@ -62,15 +62,24 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.01.01">01.01.01</h4> |
-| Name |  record problems   |
+| Name |  Problems Recording   |
 | Participating Actors | Patient  |
 | Goal | Add a problem that denoted with a title, date started, and a brief description |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Trigger| User chooses to create a problem |
+| Precondition| The user has an account and has completed the title and description |
+| Postcondition| The problem has been added to the list of problems |
+| Basic flow| 1. System prompts for title|
+|           | 2. User enters title [REQUEST]      |
+|           | 3. System prompts for description       |
+|           | 4. User enters description [REQUEST]|
+|           | 5. User attaches photos [OPTIONAL]|
+|           | 6. User add geo-locations [OPTIONAL]|
+|           | 7. User add body-locations [OPTIONAL]|
+| Exception Flow| 1. Missing title |
+|               | 2. Title length exceeds maximum |
+|               | 3. Missing description |
+|               | 4. Description length exceeds maximum |
+|               | 5. Photo size exceeds maximum (65536 bytes)|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
