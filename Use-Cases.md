@@ -72,9 +72,6 @@
 |           | 2. User enters title [REQUEST]      |
 |           | 3. System prompts for description       |
 |           | 4. User enters description [REQUEST]|
-|           | 5. User attaches photos [OPTIONAL]|
-|           | 6. User add locations [OPTIONAL]|
-|           | 7. User add comments [OPTIONAL]|
 | Exceptions| 1. Missing title |
 |               | 2. Title length exceeds maximum |
 |               | 3. Missing description |
