@@ -4,7 +4,7 @@ Welcome to the CureAll wiki!
 * Jialin Xie
 * ruiqin Pi
 * Xianhang Li
-* 
+* Fangpei Chen
 * 
 Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301F18T09/CureAll/wiki/Use-Cases)
