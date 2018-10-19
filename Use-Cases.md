@@ -53,15 +53,11 @@
 * [Use Case 36: US 10.02.01](#10.02.01) Geo-location Viewing (Patient;On Map)
 * [Use Case 37: US 10.03.01](#10.03.01) Records with Geo-location Viewing (Both;On Map)
 
-Body-locations
-* [Use Case 38: US 11.01.01](#11.01.01)
-As a patient, I want to upload at least front and back body-location photos so I may indicate where photo records were taken on my body. 
-* [Use Case 39: US 11.02.01](#11.02.01)
-As a patient, body locations are effectively a reference to a body-location photo and a point location on the photo.
-* [Use Case 40: US 11.03.01](#11.03.01)
-As a patient, I should be able to have at least 2 body location pictures.
-* [Use Case 41: US 11.04.01](#11.04.01)
-As a patient, when I view a body location it should be a clear indicator of a point on a body-location picture.
+**Body-locations**
+* [Use Case 38: US 11.01.01](#11.01.01) Photos Uploading (Patient;Front/Back)
+* [Use Case 39: US 11.02.01](#11.02.01) Body-location Relative to Photos with a Point (Patient)
+* [Use Case 40: US 11.03.01](#11.03.01) Body-location Pictures (Patient;>=2)
+* [Use Case 41: US 11.04.01](#11.04.01) Body-location Viewing (Patient;Clear Indicator)
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
