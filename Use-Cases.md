@@ -276,14 +276,21 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.07.01">02.07.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
+| Name |    New Comment Records for Problems   |
+| Participating Actors | Care provider |
+| Goal | To add a comment to records of their patients |
+| Trigger| User choose to add a comment for patients |
+| Precondition| 1. The user's patient list is not empty |
+|             | 2. The user selected patient has a problem record |
+| Postcondition| The comment has been added to the selected patient's record |
+| Basic flow| 1. System shows a list of patient to choose |
+|           | 2. User choose one of the showing patient  |
+|           | 3. System shows a list of problem records of this patient  |
+|           | 4. User choose one of the showing records  |
+|           | 5. System shows the view of this records|
+|           | 6. System prompts for a comment  |
+|           | 7. User enter a comment  |
+|           | 8. User click the submit button  |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
