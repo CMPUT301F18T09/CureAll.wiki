@@ -72,6 +72,7 @@
 |           | 2. User enters title [REQUEST]      |
 |           | 3. System prompts for description       |
 |           | 4. User enters description [REQUEST]|
+|           | 5. User click submit button |
 | Exceptions| 1. Missing title |
 |               | 2. Title length exceeds maximum |
 |               | 3. Missing description |
@@ -84,13 +85,13 @@
 | ID |  <h4 id="01.01.02">Use Case 2</h4> |
 | Name |    Listview of Problems   |
 | Participating Actors | Patients |
-| Goal | maximum length of title is within 30 characters  |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Goal | User is able to view the records with their titles, dates, and records  |
+| Trigger| User chooses to view the records |
+| Precondition| User has an account |
+| Postcondition| System shows the list of problems |
+| Basic flow| 1. User click the show button|
+|           | 2. System shows the list of problems|
+| Exception Flow| 1. Give a toast reminding if the user hasn't created any problems yet |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -367,19 +368,15 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.02.01">03.02.01</h4> |
-| Name |    Profile|
-| Participating Actors | Patient |
-| Goal | Edit a existing patient's personal contact information, including phone number and email address |
-| Trigger| User clicks profile button on the top-right corner, then choose "Edit Contact Information" option  |
-| Precondition| The user has an completed profile (including user name, user id, phone number and email address |
-| Postcondition| The old contact information in the patient's profile has been updated to the edited version |
-| Basic flow|1.User clicks profile button|
-            |2. Switching to Edit User Contact Information page|
-            |3. User can click the text of "Phone number" or "Email Address" to change their content|
-            |4. After inputted new contact information, user can click "Save and Confirm" button on the bottom of the page to update the contact information |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
 | Alternative flow| |
-| Exception Flow|1. Wrong form of Phone Number (not exactly 8 characters long) |
-                |2. Wrong form of Email address (Does not contain "@*.*"  |
+| Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
