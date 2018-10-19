@@ -74,9 +74,13 @@
 |           | 4. User enters description [REQUEST]|
 |           | 5. User click submit button |
 | Exceptions| 1. Missing title |
+|               | 1.1. Ask for title again|
 |               | 2. Title length exceeds maximum |
+|               | 2.1. Ask for title again|
 |               | 3. Missing description |
+|               | 3.1. Ask for description again|
 |               | 4. Description length exceeds maximum |
+|               | 4.1. Ask for description again|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -91,7 +95,8 @@
 | Postcondition| System shows the list of problems |
 | Basic flow| 1. User click the show button|
 |           | 2. System shows the list of problems|
-| Exception Flow| 1. Give a toast reminding if the user hasn't created any problems yet |
+| Exception Flow| 1. User hasn't created any problems yet |
+|               | 1.1 Give a toast to remind that there doesn't exist any problem|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
