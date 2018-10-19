@@ -39,9 +39,9 @@
 * [Use Case 28: US 07.01.01](#07.01.01) Problem Browsing (Care Provider;Added Patients Only)
 * [Use Case 29: US 07.01.01](#07.01.01) Comment Records Adding (Care Provider;To Added Patients' Problems)
 
-Offline behavior
-* [Use Case 30: US 08.01.01](#08.01.01)
-As a patient, I want to add or edit problems and records while off the network, and have these changes synchronized once I regain connectivity.
+**Offline behavior**
+* [Use Case 30: US 08.01.01](#08.01.01) Offline Adding/Editing (Patient;Auto Synchronize When Reconnect)
+
 Photographs
 * [Use Case 31: US 09.01.01](#09.01.01)
 As a patient, I want to optionally attach one or more photographs as further viewable details to a record of mine.
