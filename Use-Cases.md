@@ -239,7 +239,7 @@
 | Name |    Title & Comment for Records  |
 | Participating Actors | Patient |
 | Goal | To add a title and comment to records |
-| Trigger| User choose to add title & comment |
+| Trigger| User choose to add a title & comment |
 | Precondition| The user has a problem record |
 | Postcondition| The title & comment has been added to problem record |
 | Basic flow| 1. System prompts for title and comment |
@@ -253,14 +253,17 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.06.01">02.06.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
+| Name |    Photos for Records   |
+| Participating Actors | Patient |
+| Goal | To add a photo to records |
+| Trigger| User choose to add a photo |
+| Precondition| The user has a problem record |
+| Postcondition| The photo has been added to problem record |
+| Basic flow| 1. System prompts user to take a photo or upload a photo |
+|           | 2. User choose take a photo |
+|| |
+|           | 3. User click the submit button |
+| Alternative flow| upload a photo  |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
