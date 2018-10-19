@@ -61,7 +61,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.01.01">User Case 1</h4> |
+| ID |  <h4 id="01.01.01">Use Case 1</h4> |
 | Name |  Problems Recording   |
 | Participating Actors | Patient  |
 | Goal | Add a problem that denoted with a title, date started, and a brief description |
