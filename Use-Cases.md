@@ -31,9 +31,9 @@
 * [Use Case 24: US 04.02.01](#04.02.01) Geo-location Searching (Both;From All)
 * [Use Case 25: US 04.02.01](#04.02.01) Body-location Searching (Both;From All)
 
-Patient Assigned
-* [Use Case 26: US 06.01.01](#06.01.01)
-As a care provider, I want to view a list of patients I am assigned to.
+**Patient Assigned**
+* [Use Case 26: US 06.01.01](#06.01.01) Listview of Patients (Care Provider;Assigned Patients Only)
+
 Care Provider
 * [Use Case 27: US 07.01.01](#07.01.01)
 As a care provider, I want to add patients that I am assigned to.
