@@ -5,7 +5,7 @@
 * [Use Case 4: US 01.02.01](#01.02.01) Listview of Problems (Patients;Each with Titles/Dates/NumRecords)
 * [Use Case 5: US 01.03.01](#01.03.01) Problems Editing (Patients;Any Problem)
 * [Use Case 6: US 01.04.01](#01.04.01) Problems Deleting (Patients)
-* [Use Case 7: US 01.05.01](#01.05.01) Extra Info Adding to Problems (Patients;Photos/Locations/Comments)
+* [Use Case 7: US 01.05.01](#01.05.01) Adding records to Problems (Patients;Photos/Locations/Comments)
 
 **Record Details**
 * [Use Case 8: US 02.01.01](#02.01.01) Records Viewing (Both;Title/Description/Photo)
@@ -73,8 +73,8 @@
 |           | 3. System prompts for description       |
 |           | 4. User enters description [REQUEST]|
 |           | 5. User attaches photos [OPTIONAL]|
-|           | 6. User add geo-locations [OPTIONAL]|
-|           | 7. User add body-locations [OPTIONAL]|
+|           | 6. User add locations [OPTIONAL]|
+|           | 7. User add comments [OPTIONAL]|
 | Exceptions| 1. Missing title |
 |               | 2. Title length exceeds maximum |
 |               | 3. Missing description |
