@@ -298,14 +298,15 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.08.01">02.08.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
+| Name |    Timestamp for Records   |
+| Participating Actors | Patient |
+| Goal | To add a timestamp |
+| Trigger| User choose to add a timestamp |
+| Precondition| The user has a problem record |
+| Postcondition| The timestamp has been added to record |
+| Basic flow| 1. System shows a clock |
+|           | 2. User choose a time on the clock |
+|           | 3. User click the submit button |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
