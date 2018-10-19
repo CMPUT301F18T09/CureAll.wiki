@@ -224,9 +224,13 @@
 | Trigger| User choose to add a body location |
 | Precondition| The user has a problem record |
 | Postcondition| The body location has been added to problem record  |
-| Basic flow|  |
+| Basic flow| 1. System shows a body graph |
+|           | 2. User click any part of body in the body graph |
+|           | 3. System check user clicked a valid location |
+|           | 4. System shows what did the user click |
+|           | 5. User click the submit button |
 | Alternative flow| |
-| Exception Flow|  |
+| Exception Flow| User click outside of the body graph |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
