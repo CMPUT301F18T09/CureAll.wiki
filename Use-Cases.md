@@ -1,33 +1,23 @@
 **Task Basics**
-* [Use Case 1: US 01.01.01](#01.01.01) Problem Recording (Title/Date Started/Brief Description)
-* [Use Case 2: US 01.01.02](#01.01.02) Maximum Length of Title (>=30)
-* [Use Case 3: US 01.01.03](#01.01.03) Maximum Length of Description (>=300)
-* [Use Case 4: US 01.02.01](#01.02.01) Listview of Problems for Patients (Each with Titles/Dates/NumRecords)
-* [Use Case 5: US 01.03.01](#01.03.01) Problem Editing for Patients (Any Problem)
-* [Use Case 6: US 01.04.01](#01.04.01) Problem Deleting for Patients
-* [Use Case 7: US 01.05.01](#01.05.01) Extra Info Adding to Problems (Photos/Locations/Comments)
-Record Details
-* [Use Case 8: US 02.01.01](#02.01.01)
-As a patient or care provider, I want to view all the records for a given problem, including its title, description, photo, etc.
-* [Use Case 9: US 02.02.01](#02.02.01)
-As a patient, I want to add records to problems.
-* [Use Case 10: US 02.03.01](#02.03.01)
-As a patient, records can have a geo-location.
-* [Use Case 11: US 02.04.01](#02.04.01)
-As a patient, records can have a body location.
-* [Use Case 12: US 02.05.01](#02.05.01)
-As a patient, records can have a title and comment.
-* [Use Case 13: US 02.06.01](#02.06.01)
-As a patient, records can have a photo.
-* [Use Case 14: US 02.07.01](#02.07.01)
-As care provider, I want to add new comment records to a problem for my patients.
-* [Use Case 15: US 02.08.01](#02.08.01)
-As a patient, records have a timestamp.
-* [Use Case 16: US 02.09.01](#02.09.01)
-As a patient, I want some method of helping me take consistent photos, so that when I show the doctor any progression such as the growth of a mole is evident.
+* [Use Case 1: US 01.01.01](#01.01.01) Problem Recording (Patients;Title/Date Started/Brief Description)
+* [Use Case 2: US 01.01.02](#01.01.02) Maximum Length of Title (Patients;Len>=30)
+* [Use Case 3: US 01.01.03](#01.01.03) Maximum Length of Description (Patients;Len>=300)
+* [Use Case 4: US 01.02.01](#01.02.01) Listview of Problems (Patients;Each with Titles/Dates/NumRecords)
+* [Use Case 5: US 01.03.01](#01.03.01) Problem Editing (Patients;Any Problem)
+* [Use Case 6: US 01.04.01](#01.04.01) Problem Deleting (Patients)
+* [Use Case 7: US 01.05.01](#01.05.01) Extra Info Adding to Problems (Patients;Photos/Locations/Comments)
 
-* [Use Case 17: US 02.10.01](#02.10.01)
-As a patient, I need to have a slideshow mode whereby photo records of a problem can be browsed by clicking. So I could "animate” changes to a doctor.
+**Record Details**
+* [Use Case 8: US 02.01.01](#02.01.01) Records Viewing (Both;Title/Description/Photo)
+* [Use Case 9: US 02.02.01](#02.02.01) Records Adding (Patient)
+* [Use Case 10: US 02.03.01](#02.03.01) Geo-location for Records (Patients)
+* [Use Case 11: US 02.04.01](#02.04.01) Body Location for Records (Patients)
+* [Use Case 12: US 02.05.01](#02.05.01) Title & Comment for Records (Patients)
+* [Use Case 13: US 02.06.01](#02.06.01) Photo for Records (Patients)
+* [Use Case 14: US 02.07.01](#02.07.01) New Comment Records for Problems (Care Provider)
+* [Use Case 15: US 02.08.01](#02.08.01) Timestamp for Records (Patients)
+* [Use Case 16: US 02.09.01](#02.09.01) Photo Taking (Patients)
+* [Use Case 17: US 02.10.01](#02.10.01) Photo Slideshow Mode (Patients;Animation)
 
 User Profile
 * [Use Case 18: US 03.01.01](#03.01.01)
