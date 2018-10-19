@@ -218,12 +218,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.04.01">02.04.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |    Body Location for Record   |
+| Participating Actors | Patient |
+| Goal | To add a body location to records |
+| Trigger| User choose to add a body location |
+| Precondition| The user has a problem record |
+| Postcondition| The body location has been added to problem record  |
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
