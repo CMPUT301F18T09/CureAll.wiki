@@ -507,17 +507,16 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="09.02.01">09.02.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |  view attached photographs |
+| Participating Actors | Patient or Care provider |
+| Goal | Patient and Care provider are able to view attached photographs for a record |
+| Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
+| Precondition| Patient and Care provider have access to add photographs to records  |
+| Postcondition| attached photographs are showed |
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
-|<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
