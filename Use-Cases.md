@@ -309,30 +309,36 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.09.01">02.09.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |    Photo Flow   |
+| Participating Actors | Patient  |
+| Goal | To show a flow of all photo in time order |
+| Trigger| User chooses to show photo flow |
+| Precondition| The user has a problem record |
+| Postcondition| All photos of selected problem record are displayed in time order |
+| Basic flow|  System shows all photos in time ascending order |
+| Exception Flow| - there is no photo for this problem records |
+|                         |       System prompts there is no photo to display |
+|                         |  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.10.01">02.10.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |    Photo Slideshow Mode   |
+| Participating Actors | Patient  |
+| Goal | To show a slideshow |
+| Trigger| User chooses to show slideshow |
+| Precondition| The user has a problem record and the record has at least one photo|
+| Postcondition| A slideshow are displayed |
+| Basic flow| 1. System shows the first photo |
+|                 | 2. System pauses for one second |
+|                 | 3. System shows the next photo if possible |
+|                 | 4. System pauses for one second |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
