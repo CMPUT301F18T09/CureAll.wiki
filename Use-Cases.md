@@ -639,12 +639,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="11.02.01">11.02.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |    body locations representation|
+| Participating Actors | patient |
+| Goal | a body-location photo and a point location on the photo can effectively identify the body locations required by patient   |
+| Trigger| when patient upload a body location photo |
+| Precondition| the patient can upload the body location photo under the requirement |
+| Postcondition| the photos can clearly identify the “problem” part of that patient|
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
