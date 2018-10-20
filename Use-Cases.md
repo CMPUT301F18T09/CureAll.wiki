@@ -73,14 +73,8 @@
 |           | 3. User enters date [OPTIONAL]|
 |           | 4. User enters description [REQUEST]|
 |           | 5. User click submit button |
-| Exceptions| 1. Missing title |
-|               | 1.1. Ask for title again|
-|               | 2. Title length exceeds maximum |
-|               | 2.1. Ask for title again|
-|               | 3. Missing description |
-|               | 3.1. Ask for description again|
-|               | 4. Description length exceeds maximum |
-|               | 4.1. Ask for description again|
+| Exceptions| 5. Missing title or description, or title/description length exceeds maximum |
+|               | 5.1 Go back to 1|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -115,8 +109,8 @@
 |           | 4. User edits details |
 |           | 5. User clicks the submit button |
 |           | 6. System jump back to the problem viewing page |
-| Exception Flow| 1. Missing/Incorrect title/description |
-|               | 1.1 Same as use case 1|
+| Exception Flow| 5. Missing/Incorrect title/description |
+|               | 5.1 Same as use case 1|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -133,10 +127,10 @@
 |           | 2. User clicks delete option |
 |           | 3. User confirms deleting |
 |           | 4. System removes this problem and its records |
-| Exception Flow| 1. The problem is not belong to the user |
+| Exception Flow| 1. The problem does not belong to the user |
 |               | 1.1 The delete option is disabled|
-|               | 2. User canceled deleting |
-|               | 2.1 Go back to the list of problems and nothing has been changed |
+|               | 3. User canceled deleting |
+|               | 3.1 Go back to the list of problems and nothing has been changed |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -154,42 +148,13 @@
 |           | 3. System jumps to the record adding page |
 |           | 4. User fills in the adding form and submit |
 |           | 5. System adds new record to this problem |
-| Exception Flow| 1. The problem is not belong to the user |
-|               | 1.1 The record adding option is disabled|
-|               | 2. User cancels adding |
-|               | 2.1 Go back to the list of problems and nothing has been changed |
+| Exception Flow| 4. User cancels adding |
+|               | 4.1 Go back to the list of problems and nothing has been changed |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="01.04.01">01.04.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
-|<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="01.05.01">01.05.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
-|<img width=250/>|<img width=750/>|
+
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
@@ -374,15 +339,19 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.01.01">03.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |    Profile for Patients   |
+| Participating Actors | Patient|
+| Goal | User can have a profile with a unique userid and contact infomation|
+| Trigger| User clicks his/her profile |
+| Precondition| User has an account |
+| Postcondition| User's profile has been shown|
+| Basic flow| 1. User clicks profile button |
+|           | 2. System promotes for userid, phone number, and email address |
+|           | 3. User edits information (OPTIONAL)|
+|           | 4. User confirms changes |
+|           | 5. System shows user's profile |
+| Exception Flow| 3. Invalid information, such as a userid longer than 8 characters, invalid contact information |
+|               | 3.1 System promotes invalid input and go back to 2 |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
