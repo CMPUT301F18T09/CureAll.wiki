@@ -274,7 +274,6 @@
 |           | 4. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -322,7 +321,6 @@
 |           | 8. User clicks the submit button  |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
