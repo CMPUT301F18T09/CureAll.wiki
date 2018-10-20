@@ -410,9 +410,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.02.01">03.02.01</h4> |
-| Name |  Problems Recording   |
+| Name |  Profile   |
 | Participating Actors | Patient |
-| Goal | Edit a existing patient's personal contact information, including phone number and email address |
+| Goal | Edit an existing patient's personal contact information, including phone number and email address |
 | Trigger| User clicks profile button on the top-left corner, then choose "Edit Contact Information" option  |
 | Precondition| The user has an completed profile (including user name, user id, phone number and email address |
 | Postcondition| profile has been updated |
@@ -428,75 +428,97 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.03.01">03.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |  Profile   |
+| Participating Actors | Patient and Provider |
+| Goal | Display the contact information of an shown username  |
+| Trigger| User click an shown username  |
+| Precondition| The contact information related to the username is completed (including valid phone number and email address |
+| Postcondition| System shows the contact information of the shown username |
+| Basic flow| 1. User clicks an shown username   |
+|           | 2. Pop-up a dialog which shows the information of the shown username      |
+| Exceptions| 1. The information of the shown username is incompleted |
+|		| 1.1 Give a toast reminding if the corresponding contact information of the shown username is incompleted (missing phone number or email address)  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="04.01.01">04.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |    Keyword Searching   |
+| Participating Actors | Patient and Provider |
+| Goal | Return all records which contains all keywords|
+| Trigger| User Clicks “Menu” button on the top-left corner. Then choose “Search” option, which has 3 sub-options: keywords search, location search and body search|
+| Precondition| The user has an account |
+| Postcondition| Display searched results  |
+| Basic flow| 1. User clicks Menu on the top-left corner  |
+|           | 2.  User choose “Search” option     |
+|           | 3.  User choose “Keyword Search” sub-option     |
+|           | 4. Switch to “Keyword Search” page|
+|           | 5. User inputs a set of keyword|
+|           | 6. Display all records which contains the specified keywords|
+| Exceptions| 3. The set of keywords inputted by user is invalid (not English letter, keywords not separated by comma)  |
+|               | 3.1 System prompts user that  the current keyword inputted is invalid |
 | Related|  |
-|<img width=250/>|<img width=750/>|
+
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="04.02.01">04.02.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |    Geo-Searching   |
+| Participating Actors | Patient and Provider|
+| Goal | Display all records which near the chosen body location/ geo-location |
+| Trigger|  User Clicks “Menu” button on the top-left corner, and choose “Search” option, then choose Geo-Location Search or Body Location search sub-option.|
+| Precondition|  1.the user has an account |
+|               | 2.The GPS is enabled |
+| Postcondition| Display searched results |
+| Basic flow| 1. User clicks Menu on the top-left corner  |
+|           | 2.  User choose “Search” option     |
+|           | 3.  User choose “Location Search” / “Body Location Search” sub-option     |
+|           | 4.  User choose a location from map / from a part of paper-doll     |
+|           | 5.  Switch to “Display Search” page and display results searched by chosen location/ body part |
+| Exception Flow| 4. GPS services is not enabled  |
+|		   | 4.1 System prompts user that  the GPS service is not enabled |
 | Related|  |
 |<img width=250/>|<img width=750/>|
+
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="06.01.01">06.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |    View Patients   |
+| Participating Actors | Provider |
+| Goal | View a list of patients which are assigned to the provider |
+| Trigger| Click top-left corner of app bar, then choose “Patients” option on the drop-down menu  |
+| Precondition| 1. The identify of user is Provider |
+| Postcondition| 1. Display all assigned patients |
+| Basic flow	| 1. Provider clicks top-left corner  |
+|		| 2. Pop-up a drop-down menu, then choose “Patient” option|
+|		| 3. Switch to “Patients” page |
+|		| 4. All existing patients are listed on the page.    |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="07.01.01">07.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| Name |   Edit Patients  |
+| Participating Actors | Provider |
+| Goal | Edit  |
+| Trigger|    User Clicks “Menu” button on the top-left corner, then choose “Patient” option|
+| Precondition| The identify of current user is “Provider” |
+| Postcondition| A new patients added to assigned patient list |
+| Basic flow	| 1. Provider clicks top-left corner  |
+|		| 2. Pop-up a drop-down menu, then choose “Patient” option|
+|		| 3. Switch to “Patients” page |
+|		| 4. Patients page lists all existing assigned patients with an “Add” button and “Back” button on the bottom of the page |
+|		| 5. If provider click “Add” button on the bottom of “Patient” page |
+|		| 6. Provider inputs the information of new assigned patient |
+|		| 7. A new patient added to the existing patient list |
+|		| 8. If Provider click any patient on the patient list, switch to main page which displays the problem of the patient |
+|		| 9. Provider can click any problem listed of the patient  |
+|		| 10. Switch to Problem page which lists all records of the problem |
+|		| 11. Provider can edit (including add new comment, or edit existing comment) of any record by clicking “Edit feedback” option on the left of each record |
+| Exception Flow| 6. The input information of assigned patient is not valid (  | 
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
