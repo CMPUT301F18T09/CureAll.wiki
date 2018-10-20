@@ -586,9 +586,18 @@
 | Trigger| User clicks the button “Add photographs” while editing his/her records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 10 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
-| Basic flow| 1. Patient click the “add photograph” buttons |
-|           | 2. ...|
-| Alternative flow| |
+| Basic flow| 1. User click the “add photograph” button|
+        ||2. System give a dialog ask, from album or camera|
+        ||3. User choose from albums|
+        ||4. System album is opened|
+        ||5. User choose a photo from albums|
+        ||6. User then click the “confirm” button|
+        ||7. The system saved the photographs for records |
+| Alternative flow| 1. User choose take photos from camera |
+        ||2. System camera is turned on|
+        ||3. User take a photo|
+        ||4. User click the submit button|
+        ||5. The system saved the photographs for records|
 | Exception Flow| 1.1 User adds more than 10 photos|
 | |1.2 System interrupts user’s request on that button|
 | |1.3 User has been sent to the state before he click the button”add photographs”|
