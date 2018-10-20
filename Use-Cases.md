@@ -244,16 +244,19 @@
 | Name |    Body Location for Record   |
 | Participating Actors | Patient |
 | Goal | To add a body location to records |
-| Trigger| User choose to add a body location |
+| Trigger| User chooses to add a body location |
 | Precondition| The user has a problem record |
 | Postcondition| The body location has been added to problem record  |
 | Basic flow| 1. System shows a body graph |
-|           | 2. User click any part of body in the body graph |
-|           | 3. System check user clicked a valid location |
-|           | 4. System shows what did the user click |
-|           | 5. User click the submit button |
-| Exception Flow| User click outside of the body graph |
-| Related|  |
+|           | 2. User clicks any part of body in the body graph |
+|           | 3. System checks if user clicked a valid location |
+|           | 4. System shows which part did the user click |
+|           | 5. User clicks the submit button |
+| Exception Flow| 3. User clicks outside of the body graph |
+|                         |  3.1 go to 2 |
+|                         |  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+| Related|  
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -262,14 +265,16 @@
 | Name |    Title & Comment for Records  |
 | Participating Actors | Patient |
 | Goal | To add a title and comment to records |
-| Trigger| User choose to add a title & comment |
+| Trigger| User chooses to add a title & comment |
 | Precondition| The user has a problem record |
 | Postcondition| The title & comment has been added to problem record |
 | Basic flow| 1. System prompts for title and comment |
-|           | 2. User enter a title |
-|           | 3. user enter a comment |
-|           | 4. User click the submit button |
-| Exception Flow|  |
+|           | 2. User enters a title |
+|           | 3. user enters a comment |
+|           | 4. User clicks the submit button |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -279,20 +284,21 @@
 | Name |    Photos for Records   |
 | Participating Actors | Patient |
 | Goal | To add a photo to records |
-| Trigger| User choose to add a photo |
+| Trigger| User chooses to add a photo |
 | Precondition| The user has a problem record |
 | Postcondition| The photo has been added to problem record |
 | Basic flow| 1. System prompts user to take a photo or upload a photo |
-|           | 2. User choose take a photo |
+|           | 2. User chooses take a photo |
 |           | 3. System camera is turned on |
-|           | 4. User take a photo |
-|           | 5. User click the submit button |
+|           | 4. User takes a photo |
+|           | 5. User clicks the submit button |
 | Alternative flow| 1. System prompts user to take a photo or upload a photo  |
-|           | 2. User choose upload a photo |
+|           | 2. User chooses upload a photo |
 |           | 3. System album is opened |
-|           | 4. User choose a photo |
-|           | 5. User click the submit button |
-| Exception Flow|  |
+|           | 4. User chooses a photo |
+|           | 5. User clicks the submit button |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -302,19 +308,21 @@
 | Name |    New Comment Records for Problems   |
 | Participating Actors | Care provider |
 | Goal | To add a comment to records of their patients |
-| Trigger| User choose to add a comment for patients |
+| Trigger| User chooses to add a comment for patients |
 | Precondition| 1. The user's patient list is not empty |
 |             | 2. The user selected patient has a problem record |
 | Postcondition| The comment has been added to the selected patient's record |
 | Basic flow| 1. System shows a list of patient to choose |
-|           | 2. User choose one of the showing patient  |
+|           | 2. User chooses one of the showing patient  |
 |           | 3. System shows a list of problem records of this patient  |
-|           | 4. User choose one of the showing records  |
+|           | 4. User chooses one of the showing records  |
 |           | 5. System shows the view of this records|
 |           | 6. System prompts for a comment  |
-|           | 7. User enter a comment  |
-|           | 8. User click the submit button  |
-| Exception Flow|  |
+|           | 7. User enters a comment  |
+|           | 8. User clicks the submit button  |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -324,13 +332,14 @@
 | Name |    Timestamp for Records   |
 | Participating Actors | Patient |
 | Goal | To add a timestamp |
-| Trigger| User choose to add a timestamp |
+| Trigger| User chooses to add a timestamp |
 | Precondition| The user has a problem record |
 | Postcondition| The timestamp has been added to record |
 | Basic flow| 1. System shows a clock |
-|           | 2. User choose a time on the clock |
-|           | 3. User click the submit button |
-| Exception Flow|  |
+|           | 2. User chooses a time on the clock |
+|           | 3. User clicks the submit button |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
