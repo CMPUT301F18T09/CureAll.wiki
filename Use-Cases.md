@@ -598,12 +598,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.03.01">10.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |   view map of records   |
+| Participating Actors | patient or care provider |
+| Goal |patient or care provider can see a map of all records for a patient (that have locations) |
+| Trigger| Both patient and care provider click the buttons such as “view map” |
+| Precondition| at least one records exist; at least one record is specified with a location; both patient and care provider are able to access the information of records |
+| Postcondition| the map of all records with locations for a patient can be shown|
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
