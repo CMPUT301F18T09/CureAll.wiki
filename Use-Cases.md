@@ -579,7 +579,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> & <h4 id="09.01.02">09.01.02</h4> |
+| ID | <h4 id="09.01.01">09.01.01</h4> & <h4 id="09.01.02">09.01.02</h4> |
 | Name |  attach photographs to records(optional)|
 | Participating Actors | Patient |
 | Goal | no more than 10 photographs successfully attached to records |
@@ -587,17 +587,17 @@
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 10 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
 | Basic flow| 1. User click the “add photograph” button|
-        ||2. System give a dialog ask, from album or camera|
-        ||3. User choose from albums|
-        ||4. System album is opened|
-        ||5. User choose a photo from albums|
-        ||6. User then click the “confirm” button|
-        ||7. The system saved the photographs for records |
+| |2. System give a dialog ask, from album or camera|
+| |3. User choose from albums|
+| |4. System album is opened|
+| |5. User choose a photo from albums|
+| |6. User then click the “confirm” button|
+| |7. The system saved the photographs for records |
 | Alternative flow| 1. User choose take photos from camera |
-        ||2. System camera is turned on|
-        ||3. User take a photo|
-        ||4. User click the submit button|
-        ||5. The system saved the photographs for records|
+| |2. System camera is turned on|
+| |3. User take a photo|
+| |4. User click the submit button|
+| |5. The system saved the photographs for records|
 | Exception Flow| 1.1 User adds more than 10 photos|
 | |1.2 System interrupts user’s request on that button|
 | |1.3 User has been sent to the state before he click the button”add photographs”|
@@ -615,8 +615,9 @@
 | Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
 | Precondition| Patient and Care provider have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
-| Basic flow|  |
-| Alternative flow| |
+| Basic flow| 1. user click the button “view photograph”|
+| |2. System shows the attached photographs of the records|
+| |3. User can scroll up or down to see more photographs |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -630,7 +631,12 @@
 | Trigger| when patient is adding the photograph by click “add photograph” button |
 | Precondition| patient has access to add photographs to a record |
 | Postcondition| The photograph that under a size, 65536 bytes can be successfully added |
-| Basic flow| 1. ... |
+| Basic flow| 1. User click the button “add photograph” or “take photo”|
+| |2. System opens album or turns on camera|
+| |3. User choose take a photo from either camera or albums|
+| |4. User click the submit button|
+| |5. System will give a toast says that the photo is too large|
+| |6. System will bring the user back to the page with button “add photograph” or “take photo”|
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
@@ -645,9 +651,13 @@
 | Trigger| patient clicks the button like “choose a location” while editing or adding a record |
 | Precondition| patient could add or edit a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
-| Basic flow| 1. ... |
-| Alternative flow| |
-| Exception Flow|  |
+| Basic flow| 1. User click the “choose location” button|
+| |2. System turns a map on|
+| |3. User choose a location from the map|
+| |4. User click the “confirm” button|
+| |5. System save the location for that record |
+| Exception Flow| 3.1 User forget the click the “confirm” button and back to the previous page|
+| |3.2 System do not save the location for that record |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -660,9 +670,10 @@
 | Trigger|  User clicks the button such as “view location”|
 | Precondition| patient can edit the existing records, care provider can view patient’s record |
 | Postcondition| the geo-location can be successfully presented |
-| Basic flow| 1.. |
+| Basic flow| 1. User click the button “view location
+| |2. System presents a series of geo-location that has been save for a record  |
 | Alternative flow| |
-| Exception Flow|  |
+| Exception Flow| 1.1 No records save for this problem, system will give a alert toast|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -675,9 +686,11 @@
 | Trigger| User clicks the button such as “view map” |
 | Precondition| at least one record exists; at least one record is specified with a location; User is able to access the information of records |
 | Postcondition| System shows a map with all records are labeled|
-| Basic flow|  |
+| Basic flow| 1. User click the button “view map”|
+| |2. System present a map with all records with locations that has been saved by the user|
 | Alternative flow| |
-| Exception Flow|  |
+| Exception Flow| 1.1 No record for this problem, system will give an alert toast|
+| |1.2 No geo-locations specified for all records, system will give an alert toast |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
