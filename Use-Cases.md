@@ -213,8 +213,8 @@
 | ID |  <h4 id="02.02.01">02.02.01</h4> |
 | Name |    Records Adding   |
 | Participating Actors | Patient |
-| Goal | right-aligned |
-| Trigger|  |
+| Goal | To add problem record to user profile |
+| Trigger| User chooses to add a record |
 | Precondition|  |
 | Postcondition|  |
 | Basic flow|  |
