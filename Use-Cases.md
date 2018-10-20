@@ -701,4 +701,4 @@
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
-|< img width=250/>|< img width=750/>|
+|<img width=250/>|<img width=750/>|
