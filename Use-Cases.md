@@ -568,13 +568,13 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.01.01">10.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
+| Name |    specify geo-location|
+| Participating Actors | patient |
+| Goal | patient can successfully specify a geo location on a map of a record |
+| Trigger| patient click the button like “choose a location” when he is editing or adding a record |
+| Precondition| patient could add or edit a record |
+| Postcondition| a geo-location is successfully specified on this record as a part of addition details |
+| Basic flow| 1. ... |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
