@@ -215,8 +215,8 @@
 | Participating Actors | Patient |
 | Goal | To add problem record to user profile |
 | Trigger| User chooses to add a record |
-| Precondition|  |
-| Postcondition|  |
+| Precondition| The user has a account |
+| Postcondition| The problem record has been added to user profile |
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
