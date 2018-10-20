@@ -61,7 +61,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.01.01">Use Case 1</h4> |
+| ID |  <h4 id="01.01.01">01.01.01/01.01.02/01.01.03</h4> |
 | Name |  Problems Recording   |
 | Participating Actors | Patient  |
 | Goal | Add a problem that denoted with a title, date started, and a brief description |
@@ -80,7 +80,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.02.01">Use Case 2</h4> |
+| ID |  <h4 id="01.02.01">01.02.01</h4> |
 | Name |    Listview of Problems   |
 | Participating Actors | Patients |
 | Goal | User is able to view the problems with their titles, dates, and number of records  |
@@ -96,7 +96,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.03.01">Use Case 3</h4> |
+| ID |  <h4 id="01.03.01">01.03.01</h4> |
 | Name |    Problems Editing   |
 | Participating Actors | Patients |
 | Goal | User is able to edit the details for any one of his/her problems|
@@ -116,7 +116,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.04.01">Use Case 4</h4> |
+| ID |  <h4 id="01.04.01">01.04.01</h4> |
 | Name |    Problems Deleting   |
 | Participating Actors | Patients|
 | Goal | User is able to delete a problem which belongs to him/her|
@@ -136,7 +136,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.05.01">Use Case 5</h4> |
+| ID |  <h4 id="01.05.01">01.05.01</h4> |
 | Name |    Adding records to Problem   |
 | Participating Actors | Patients|
 | Goal | User is able to add records to a problem|
