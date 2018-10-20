@@ -414,11 +414,9 @@
 | Participating Actors | Patient |
 | Goal | Edit an existing patient's personal contact information, including phone number and email address |
 | Trigger| Click the Profile button  |
-| Precondition| Patient has an completed profile (including user name, user id, phone number and email address |
-| Postcondition| Update contact information |
-| Basic flow| 1. Patient clicks profile button   | 
-|           | 2. System shows User Profile page      |
-|           | 3. Patient click “Edit my contact information”   |
+| Precondition| Patient has an completed profile with completed profile |
+| Postcondition| Contact information has been updated |
+| Basic flow | 3. Patient click “Edit my contact information”   |
 |	| 4. System switches to “Edit Contact Information” page	|
 |	| 5. System listes phone number textEditor and email address textEditor	|
 |	| 6. Patient enters new phone number or email address	|
@@ -437,7 +435,7 @@
 | Participating Actors | Patient or Provider |
 | Goal | Display the contact information of an shown username  |
 | Trigger|  Patient or Provider clicks an shown username  |
-| Precondition| The contact information related to the username is completed (including valid phone number and email address |
+| Precondition| The contact information related to the username is completed (including valid phone number and email address) |
 | Postcondition| Contact information of the shown username displayed  |
 | Basic flow	  | 1. Patient or Provider clicks an shown username   |
 |         		  | 2. System promotes a dialog to display the contact information of the shown username	  |
@@ -460,9 +458,11 @@
 |           | 3.  Patient or Provider  enters a set of keywords in textEditor 		|
 |	| 4.  Patient or Provider submits keywords for searching			|
 |           | 5.  System displays all records which contains the specified keywords	|
-| Exceptions	| 3. The set of keywords specified by Patient or Provider is invalid (not English letter, keywords not separated by semicolon )  |
-|		| 3.1 System prompts user that  the current keyword entered is invalid 	|
-|		| 3.2 Goto 5									|
+| Exceptions	| 3. The set of keywords specified by Patient or Provider is invalid (not English letter, keywords not separated by semicolon, empty keyword set )  |
+|		| 3.1 System prompts user that  the current keyword entered is invalid 	 |
+|		| 3.2 Goto 5															|
+|		| 5. System cannot find records contain the keywords					|
+|		| 5.1 System displays an empty page									| 
 | Related|  |
 
 
@@ -478,13 +478,17 @@
 | Postcondition| On success,  searched results displayed 				|
 | Basic flow  	| 1.  Patient or Provider selects “Geo-Location Search”     		|
 |           	| 2.  Patient or Provider picks up a location on map			|
-|          		| 3.  System displays all records which near the location 		|
+|				| 3.  Patient or Provider submits the location					|
+|          		| 4.  System displays all records which near the location 		|
 | Alternative flow 	| 1.1 Patient or Provider selects “Body Location Search”		|
-|			| 1.2 Patient or Provider picks up a body location on paper-doll	|
+|			| 1.2 Patient or Provider picks a body location on paper-doll	|
 |			| 1.3 System displays all records which near the body location	|
-| Exception Flow	| 4. GPS services is not enabled  					|
-|		   	| 4.1 System prompts user that  the GPS service is not enabled	|
-|			| 4.2 Goto 3								| 
+| Exception Flow	| 2. GPS services is disable		  					|
+|		   	| 2.1 System prompts user that  the GPS service is not enabled	|
+|			| 2.2 Goto 2													| 	
+|			| 3. Patient or Provider submits wihtout picking any location	|
+|			| 3.1 System promote Patient or Provider to select a location	|
+|			| 3.2 Goto 2													|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -499,7 +503,7 @@
 | Precondition	| 1. The identify of user is Provider 			|
 |		| 2. Provider would like to check assigned patients	|
 | Postcondition| 1. Display all assigned patients 			|	
-| Basic flow	| 1. System displays all the assigned patients on the MainPage	|
+| Basic flow	| 1. System displays all assigned patients on the MainPage	|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -512,13 +516,19 @@
 | Trigger| Click Add button |
 | Precondition	| 1. The identify of current user is “Provider” 	|
 |		| 2. There is a patient request to be added	| 
-| Postcondition| On success, a patient added to assigned patient list |
+| Postcondition| On success, a patient is added to patient list |
 | Basic flow		| 1. System promotes to enter patient’s username  	|
 |			| 2. Provider submits username of patient 		|
-|			| 3. System adds the patient to assigned patients	|
-| Exception Flow	| 2. The entered username already in the assigned patients list  	|
+|			| 3. System adds the patient to patient list	|
+| Exception Flow
+|			| Username Exsiting Exception								|	
+|			| 2 The entered username already in the assigned patients list  	|
 |			| 2.1 System promotes that the username already exists		|
-| 2.2 Goto 2								|  
+| 			| 2.2 Goto 2												|  
+|			| Username Not Find	Exception								|
+|			| 2. The entered username is not registered in database		|
+|			| 2.1 System promotes that the username is not registered	|
+|			| 2.2 Goto 2
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -527,12 +537,14 @@
 | ID |  <h4 id="07.01.02">07.01.02</h4> |
 | Name |   Problem Browsing |
 | Participating Actors | Provider |
-| Goal | Provider get problem of any patient |
+| Goal | System shows a list of problems for nay selected patient |
 | Trigger|  Click a patient   |
-| Precondition	| The identify of current user is “Provider” |
+| Precondition		| 1.The identify of current user is “Provider” 	|
+|					| 2. The patient list is not empty				|
 | Postcondition| Display the problems of a selected patient |
-| Basic flow	| System displays the problems of the selected patient	 |
-| Exception Flow |  | 
+| Basic flow	| 1. System displays the problems of the selected patient	 |
+| Exception Flow 	| 1. The selected patient does not have any problem  |
+|					| 2. System only display the patient's name and promote there is no problem | 
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -542,18 +554,25 @@
 | Name |   Comment Records Adding  |
 | Participating Actors | Provider |
 | Goal | Add comment records  | 
-| Trigger|  Click assigned patient   |
-| Precondition| The identify of current user is “Provider” |
-| Postcondition| On success,  a new record added to record list of a problem  |
+| Trigger|  Click assigned patient's problem   |
+| Precondition	| 1. The identify of current user is “Provider” |
+|				| 2. The patient has at least one problem		|
+| Postcondition| A new comment record has been successfully added to the problem  |
 | Basic flow	| 1. Provider clicks a problem  |
 |		| 2. System displays details of the problem and its records 	|
 |		| 3. Provider clicks “Add Comment Record” button  		|
 |		| 4. System promotes Provider to enter comment record 	|
-|		| 5. Provider submits comment record  			|
-|		| 6. System adds the comment record to records list with label “Provider” 	| 
-| Exception Flow| 5. Provider submits empty comment record   				|
-|			| 5.1 System promote the comment record is empty			|
-|			| 5.2 Goto 5								|
+|		| 5. Provider enters comment record						|
+|		| 6. Provider submits comment record  					|
+|		| 7. System adds the comment record to records list with label “Provider” 	| 
+| Exception Flow 
+|			| Empty Comment Record Exception							|
+|			| 6. Provider submits empty comment record   				|
+|			| 6.1 System promote the comment record is empty			|
+|			| 6.2 Goto 5												|
+|			| Cancel Exception											|
+|			| 1. Provider clicks Cancel button							|	|
+|			| 2. Back to the problem information page					|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -563,11 +582,15 @@
 | Name |    Offline Adding/Editing |
 | Participating Actors | Patient |
 | Goal | Add or Edit problems and records while offline, and update the changes once reconnecting |
-| Trigger| Patient selects to add or edit problems and records|
+| Trigger	|
+|			| Offline Edition	|
+|			| Patient selects to add or edit problems and records|
+|		 	| Synchronization	|
+|			| Reconnecting network	|
 | Precondition| User is offline |
-| Postcondition| Changed problems or records will be synchronized once reconnect to the internet  |
+| Postcondition| Changed problems or records has been synchronized once reconnect to the internet  |
 | Basic flow	| 1. Patient choose to add or edit problems and records when offline 	|	 
-|		| 2. Save the changed problems or records into local file			|
+|		| 2. Sysrtem saves the changed problems or records into local file			|
 |		| 3. Once reconnect to network, synchronizing local files to server
 | Exception Flow	| 2. Internal Storage is full  |
 |			| 2.1 System promote message “ The Storage is full. Please remove some data from your phone”  |
