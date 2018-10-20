@@ -649,7 +649,7 @@
 | Name |   upload front and back body-location photos  |
 | Participating Actors | patient |
 | Goal | patient upload front and back body-location photos |
-| Trigger| patient clicks the “select body location button” when patient is adding or editing his records|
+| Trigger| patient clicks the "add body location" button when patient is adding or editing his records|
 | Precondition| patient can add or edit his record |
 | Postcondition| front and back body-location photos can successfully added to patient’s records |
 | Basic flow| 1 ... |
@@ -679,7 +679,7 @@
 | Name |    number of body location pictures   |
 | Participating Actors |patient|
 | Goal |the patient has at least 2 body location pictures.|
-| Trigger| patient clicks the “select body location button” when patient is adding or editing his records |
+| Trigger| patient clicks "add photo for body location" when patient is adding or editing his records |
 | Precondition| the patient can add or edit his records|
 | Postcondition| patient has the records that have at least 2 body location pictures |
 | Basic flow|  |
@@ -694,7 +694,7 @@
 | Name |    body locations representation|
 | Participating Actors | patient |
 | Goal | a body-location photo and a point location on the photo can effectively identify the body locations required by patient   |
-| Trigger| when patient upload a body location photo |
+| Trigger| when patient click "view body location" button |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
 | Basic flow| 1 ... |
