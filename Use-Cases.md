@@ -579,34 +579,23 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="09.01.01">09.01.01</h4> |
+| ID |  <h4 id="09.01.01">09.01.01</h4> & <h4 id="09.01.02">09.01.02</h4> |
 | Name |  attach photographs to records(optional)|
 | Participating Actors | Patient |
-| Goal | photographs successfully attached to records |
+| Goal | no more than 10 photographs successfully attached to records |
 | Trigger| User clicks the button “Add photographs” while editing his/her records|
-| Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera|
-| Postcondition| at least one photograph successfully attached to a record|
+| Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 10 photos has been attached to this record|
+| Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
 | Basic flow| 1. Patient click the “add photograph” buttons |
 |           | 2. ...|
 | Alternative flow| |
-| Exception Flow|  |
+| Exception Flow| 1.1 User adds more than 10 photos|
+| |1.2 System interrupts user’s request on that button|
+| |1.3 User has been sent to the state before he click the button”add photographs”|
+| |6.1 User do not click the confirm button, but return to the former pages. The photos are not saved|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="09.01.02">09.01.02</h4> |
-| Name |    maximum number of attached photographs |
-| Participating Actors | patient|
-| Goal | The max number of photographs attached to a record is 10 |
-| Trigger| Once patient click “Add photograph” button |
-| Precondition| there are already 10 photographs attached to this selected record |
-| Postcondition| the number of photographs attached to this record is less or equal than 10|
-| Basic flow| 1. ... |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
-|<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
