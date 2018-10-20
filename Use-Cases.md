@@ -320,7 +320,6 @@
 |                         |       System prompts there is no photo to display |
 |                         |  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
