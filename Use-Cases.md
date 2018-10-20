@@ -16,7 +16,7 @@
 * [Use Case 11: US 02.06.01](#02.06.01) Photos for Records (Patients)
 * [Use Case 12: US 02.07.01](#02.07.01) New Comment Records for Problems (Care Provider)
 * [Use Case 13: US 02.08.01](#02.08.01) Timestamp for Records (Patients)
-* [Use Case 14: US 02.09.01](#02.09.01) Photos Taking (Patients)
+* [Use Case 14: US 02.09.01](#02.09.01) Photo Flow (Patients)
 * [Use Case 15: US 02.10.01](#02.10.01) Photo Slideshow Mode (Patients;Animation)
 
 **User Profile**
