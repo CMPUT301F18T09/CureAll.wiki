@@ -614,8 +614,8 @@
 | Name |  attach photographs to records(optional)|
 | Participating Actors | Patient |
 | Goal | photographs successfully attached to records |
-| Trigger| The user can click the button “Add photographs” when he is editing the records|
-| Precondition| At least record is exist in history; patient is in edit activity; patient is able to gain access of camera|
+| Trigger| User clicks the button “Add photographs” while editing his/her records|
+| Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera|
 | Postcondition| at least one photograph successfully attached to a record|
 | Basic flow| 1. Patient click the “add photograph” buttons |
 |           | 2. ...|
@@ -674,8 +674,8 @@
 | ID |  <h4 id="10.01.01">10.01.01</h4> |
 | Name |    specify geo-location|
 | Participating Actors | patient |
-| Goal | patient can successfully specify a geo location on a map of a record |
-| Trigger| patient click the button like “choose a location” when he is editing or adding a record |
+| Goal | patient can successfully specify a geo location on a map for a record |
+| Trigger| patient clicks the button like “choose a location” while editing or adding a record |
 | Precondition| patient could add or edit a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
 | Basic flow| 1. ... |
