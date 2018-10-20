@@ -36,8 +36,8 @@
 
 **Care Provider**
 * [Use Case 22: US 07.01.01](#07.01.01) Patients Adding (Care Provider;Assigned Patients Only)
-* [Use Case 22: US 07.01.01](#07.01.01) Problem Browsing (Care Provider;Added Patients Only)
-* [Use Case 22: US 07.01.01](#07.01.01) Comment Records Adding (Care Provider;To Added Patients' Problems)
+* [Use Case 22: US 07.01.02](#07.01.01) Problem Browsing (Care Provider;Added Patients Only)
+* [Use Case 22: US 07.01.03](#07.01.01) Comment Records Adding (Care Provider;To Added Patients' Problems)
 
 **Offline behavior**
 * [Use Case 23: US 08.01.01](#08.01.01) Offline Adding/Editing (Patient;Auto Synchronize When Reconnect)
