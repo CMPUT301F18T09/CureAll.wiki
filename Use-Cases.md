@@ -689,8 +689,8 @@
 | ID |  <h4 id="10.02.01">10.02.01</h4> |
 | Name |    view geo-location   |
 | Participating Actors |patient or care provider |
-| Goal | patient or care provider can view any geo-location for a record, on a map |
-| Trigger|  Both patient or care provider click the button such as “view location”|
+| Goal | User can view any geo-location for a record, on a map |
+| Trigger|  User clicks the button such as “view location”|
 | Precondition| patient can edit the existing records, care provider can view patient’s record |
 | Postcondition| the geo-location can be successfully presented |
 | Basic flow| 1.. |
@@ -704,10 +704,10 @@
 | ID |  <h4 id="10.03.01">10.03.01</h4> |
 | Name |   view map of records   |
 | Participating Actors | patient or care provider |
-| Goal |patient or care provider can see a map of all records for a patient (that have locations) |
-| Trigger| Both patient and care provider click the buttons such as “view map” |
-| Precondition| at least one records exist; at least one record is specified with a location; both patient and care provider are able to access the information of records |
-| Postcondition| the map of all records with locations for a patient can be shown|
+| Goal |User can see a map with all records are labeled for a patient |
+| Trigger| User clicks the button such as “view map” |
+| Precondition| at least one record exists; at least one record is specified with a location; User is able to access the information of records |
+| Postcondition| System shows a map with all records are labeled|
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
@@ -719,10 +719,10 @@
 | ID |  <h4 id="11.01.01">11.01.01</h4> |
 | Name |   upload front and back body-location photos  |
 | Participating Actors | patient |
-| Goal | patient upload front and back body-location photos |
+| Goal | User can upload front and back body-location photos |
 | Trigger| patient clicks the "add body location" button when patient is adding or editing his records|
 | Precondition| patient can add or edit his record |
-| Postcondition| front and back body-location photos can successfully added to patient’s records |
+| Postcondition| front and back body-location photos have been successfully added to patient’s records |
 | Basic flow| 1 ... |
 | Alternative flow| |
 | Exception Flow|  |
@@ -735,7 +735,7 @@
 | Name |    body locations representation|
 | Participating Actors | patient |
 | Goal | a body-location photo and a point location on the photo can effectively identify the body locations required by patient   |
-| Trigger| when patient upload a body location photo |
+| Trigger|  patient uploads a body location photo |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
 | Basic flow|  |
