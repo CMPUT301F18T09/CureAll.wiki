@@ -637,7 +637,6 @@
 | |4. User click the submit button|
 | |5. System will give a toast says that the photo is too large|
 | |6. System will bring the user back to the page with button “add photograph” or “take photo”|
-| Alternative flow| |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -672,7 +671,6 @@
 | Postcondition| the geo-location can be successfully presented |
 | Basic flow| 1. User click the button “view location
 | |2. System presents a series of geo-location that has been save for a record  |
-| Alternative flow| |
 | Exception Flow| 1.1 No records save for this problem, system will give a alert toast|
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -688,7 +686,6 @@
 | Postcondition| System shows a map with all records are labeled|
 | Basic flow| 1. User click the button “view map”|
 | |2. System present a map with all records with locations that has been saved by the user|
-| Alternative flow| |
 | Exception Flow| 1.1 No record for this problem, system will give an alert toast|
 | |1.2 No geo-locations specified for all records, system will give an alert toast |
 | Related|  |
@@ -704,11 +701,10 @@
 | Precondition| patient can add or edit his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
 | Basic flow| 1. User click the button “add body location”|
-        | |2. System will give user a choice to choose a front or back body photos|
-        | |3. User choose either one body location photo|
-        | |4. User click the confirm button|
-        | |5. System will toast user not to forget to upload a photo that is a location on body location photo |
-| Alternative flow| |
+| |2. System will give user a choice to choose a front or back body photos|
+| |3. User choose either one body location photo|
+| |4. User click the confirm button|
+| |5. System will toast user not to forget to upload a photo that is a location on body location photo |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -723,11 +719,10 @@
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
 | Basic flow| 1. User click the “select body location” button|
-        | |2. User save the body location photo|
-        | |3. User click the “upload specific location”|
-        | |4. User save a location on that body location photo|
-        | |5. System will check whether user have both two kinds of photos when user save either photo|
-| Alternative flow| |
+| |2. User save the body location photo|
+| |3. User click the “upload specific location”|
+| |4. User save a location on that body location photo|
+| |5. System will check whether user have both two kinds of photos when user save either photo|
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -742,16 +737,16 @@
 | Precondition| the patient can add or edit his records|
 | Postcondition| patient has the records that have at least 2 body location pictures |
 | Basic flow| 1. User click the “add photo for body location” button|
-        | |2. System will ask usr to use a camera or album|
-        | |3. User choose to upload photo from album|
-        | |4. User choose a photo from album|
-        | |5. User click the confirm button|
-        | |6. System save that photo as reference of body location for the record|
-        | |7. User can choose to add one more photo by redo the whole process|
+| |2. System will ask usr to use a camera or album|
+| |3. User choose to upload photo from album|
+| |4. User choose a photo from album|
+| |5. User click the confirm button|
+| |6. System save that photo as reference of body location for the record|
+| |7. User can choose to add one more photo by redo the whole process|
 | Alternative flow| 1. User choose to take a photo|
-        | |2. User take a photo from camera|
-        | |3. User click the confirm button|
-        | |4. System save that photo as reference of body location for the record |
+| |2. User take a photo from camera|
+| |3. User click the confirm button|
+| |4. System save that photo as reference of body location for the record |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -766,10 +761,10 @@
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
 | Basic flow| 1. User click the “view body location” button|
-        | |2. System will check whether user have both two kinds of photos(body location photo and more specific photo to that body location photo )|
-        | |3. If yes, System will toast that you have both photos for this records |
+| |2. System will check whether user have both two kinds of photos(body location photo and more specific photo to that body location photo )|
+| |3. If yes, System will toast that you have both photos for this records |
 | Alternative flow|3.1 If no, System will reminds the user to upload the photos they need|
-        | |3.2 System will not allow the user to view photos till he have both photos submitted|
+| |3.2 System will not allow the user to view photos till he have both photos submitted|
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
