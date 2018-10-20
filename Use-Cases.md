@@ -175,23 +175,6 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="02.01.01">02.01.01</h4> |
-| Name |    Records Viewing   |
-| Participating Actors | Patient; Care provider |
-| Goal | To view all records for a specific problem|
-| Trigger| User chooses to view records of a problem |
-| Precondition| The user has a account and some valid problem |
-| Postcondition| A list of records has been displayed |
-| Basic flow| 1. System shows all a list of problems  |
-|           | 2. User chooses a problems |
-|           | 3. System shows its title, description, and all relative records in order |
-| Exception Flow|  - User clicks the cancel button |
-|                         |       System returns the previous activity without saving |
-| Related|  
-|<img width=250/>|<img width=750/>|
-
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
 | ID |  <h4 id="02.02.01">02.02.01</h4> |
 | Name |    Records Adding   |
 | Participating Actors | Patient |
@@ -199,12 +182,25 @@
 | Trigger| User chooses to add a record |
 | Precondition| The user has a account |
 | Postcondition| The problem record has been added to user profile |
-| Basic flow| 1. System shows all options that can be added to the problem record |
-|           | 2. User enters some informations for record |
-|           | 3. User clicks the submit button |
-| Exception Flow|  - User clicks the cancel button |
-|                         |       System returns the previous activity without saving |
-| Related|  
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="02.03.01">02.03.01</h4> |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
+| Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -313,35 +309,30 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.09.01">02.09.01</h4> |
-| Name |    Photo Flow   |
-| Participating Actors | Patient  |
-| Goal | To show a flow of all photo in time order |
-| Trigger| User chooses to show photo flow |
-| Precondition| The user has a problem record |
-| Postcondition| All photos of selected problem record are displayed in time order |
-| Basic flow|  System shows all photos in time ascending order |
-| Exception Flow| - there is no photo for this problem records |
-|                         |       System prompts there is no photo to display |
-|                         |  - User clicks the cancel button |
-|                         |       System returns the previous activity without saving |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.10.01">02.10.01</h4> |
-| Name |    Photo Slideshow Mode   |
-| Participating Actors | Patient  |
-| Goal | To show a slideshow |
-| Trigger| User chooses to show slideshow |
-| Precondition| The user has a problem record and the record has at least one photo|
-| Postcondition| A slideshow are displayed |
-| Basic flow| 1. System shows the first photo |
-|                 | 2. System pauses for one second |
-|                 | 3. System shows the next photo if possible |
-|                 | 4. System pauses for one second |
-| Exception Flow|  - User clicks the cancel button |
-|                         |       System returns the previous activity without saving |
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
+| Basic flow|  |
+| Alternative flow| |
+| Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -660,13 +651,16 @@
 | Trigger| patient clicks the button like “choose a location” while editing or adding a record |
 | Precondition| patient could add or edit a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
-| Basic flow| 1. User click the “choose location” button|
+| Basic flow| 1. User clicks the “choose location” button|
 | |2. System turns a map on|
-| |3. User choose a location from the map|
-| |4. User click the “confirm” button|
-| |5. System save the location for that record |
-| Exception Flow| 3.1 User forget the click the “confirm” button and back to the previous page|
-| |3.2 System do not save the location for that record |
+| |3. User chooses a location from the map|
+| |4. User clicks the “confirm” button|
+| |5. System saves the location to that record |
+| Exception Flow| 3.1 User gives up adding geo-location|
+|               | 3.1.1 System goes back to the previous page|
+| |3.2 Invalid address |
+| |3.2 System promotes that the address doesn't exist |
+| |3.3 Go back to 3 |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -679,9 +673,10 @@
 | Trigger|  User clicks the button such as “view location”|
 | Precondition| patient can edit the existing records, care provider can view patient’s record |
 | Postcondition| the geo-location can be successfully presented |
-| Basic flow| 1. User click the button “view location
-| |2. System presents a series of geo-location that has been save for a record  |
-| Exception Flow| 1.1 No records save for this problem, system will give a alert toast|
+| Basic flow| 1. User clicks the button “view location
+| |2. System presents a series of geo-location that has been saved for a record  |
+| Exception Flow| 1.1 No records was saved for this problem|
+||1.2 System gives a alert toast|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -694,10 +689,12 @@
 | Trigger| User clicks the button such as “view map” |
 | Precondition| at least one record exists; at least one record is specified with a location; User is able to access the information of records |
 | Postcondition| System shows a map with all records are labeled|
-| Basic flow| 1. User click the button “view map”|
-| |2. System present a map with all records with locations that has been saved by the user|
-| Exception Flow| 1.1 No record for this problem, system will give an alert toast|
-| |1.2 No geo-locations specified for all records, system will give an alert toast |
+| Basic flow| 1. User clicks the button “view map”|
+| |2. System presents a map with all records with locations that have been saved by the user|
+| Exception Flow| 1.1 No record for this problem|
+||1.1.1 System gives an alert toast|
+| |1.2 All records under this problem do not have geo-location |
+||1.2.1 System gives an alert toast |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -710,11 +707,10 @@
 | Trigger| patient clicks the "add body location" button when patient is adding or editing his records|
 | Precondition| patient can add or edit his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
-| Basic flow| 1. User click the button “add body location”|
-| |2. System will give user a choice to choose a front or back body photos|
-| |3. User choose either one body location photo|
-| |4. User click the confirm button|
-| |5. System will toast user not to forget to upload a photo that is a location on body location photo |
+| Basic flow| 1. User clicks the button “add body location”|
+| |2. System gives user a choice to choose a front or back body photos|
+| |3. User chooses one body location photo|
+| |4. User clicks the confirm button|
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -728,11 +724,11 @@
 | Trigger|  patient uploads a body location photo |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic flow| 1. User click the “select body location” button|
-| |2. User save the body location photo|
-| |3. User click the “upload specific location”|
-| |4. User save a location on that body location photo|
-| |5. System will check whether user have both two kinds of photos when user save either photo|
+| Basic flow| 1. User clicks the “select body location” button|
+| |2. User saves the body location photo|
+| |3. User clicks the “upload specific location”|
+| |4. User saves a location on that body location photo|
+| |5. System checks whether user has uploaded both sides' photo|
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -746,17 +742,17 @@
 | Trigger| patient clicks "add photo for body location" when patient is adding or editing his records |
 | Precondition| the patient can add or edit his records|
 | Postcondition| patient has the records that have at least 2 body location pictures |
-| Basic flow| 1. User click the “add photo for body location” button|
-| |2. System will ask usr to use a camera or album|
-| |3. User choose to upload photo from album|
-| |4. User choose a photo from album|
-| |5. User click the confirm button|
-| |6. System save that photo as reference of body location for the record|
+| Basic flow| 1. User clicks the “add photo for body location” button|
+| |2. System asks user to use either a camera or album|
+| |3. User chooses to upload photo from album|
+| |4. User selects a photo from album|
+| |5. User clicks the confirm button|
+| |6. System saves that photo as reference of body location for the record|
 | |7. User can choose to add one more photo by redo the whole process|
-| Alternative flow| 1. User choose to take a photo|
-| |2. User take a photo from camera|
-| |3. User click the confirm button|
-| |4. System save that photo as reference of body location for the record |
+| Alternative flow| 1. User chooses to take a photo|
+| |2. User takes a photo from camera|
+| |3. User clicks the confirm button|
+| |4. System saves that photo as reference of body location for the record |
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
@@ -770,11 +766,11 @@
 | Trigger| when patient click "view body location" button |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic flow| 1. User click the “view body location” button|
-| |2. System will check whether user have both two kinds of photos(body location photo and more specific photo to that body location photo )|
-| |3. If yes, System will toast that you have both photos for this records |
-| Alternative flow|3.1 If no, System will reminds the user to upload the photos they need|
-| |3.2 System will not allow the user to view photos till he have both photos submitted|
+| Basic flow| 1. User clicks the “view body location” button|
+| |2. System checks whether user has both two kinds of photos(body location photo and more specific photo to that body location photo )|
+| |3. If yes, System toasts that you have both photos for this records |
+| Alternative flow|3.1 If no, System reminds the user to upload the photos they need|
+| |3.2 System does not allow the user to view photos till he have both photos submitted|
 | Exception Flow|  |
 | Related|  |
 |<img width=250/>|<img width=750/>|
