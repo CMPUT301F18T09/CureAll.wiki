@@ -89,7 +89,7 @@
 | ID |  <h4 id="01.02.01">Use Case 2</h4> |
 | Name |    Listview of Problems   |
 | Participating Actors | Patients |
-| Goal | User is able to view the records with their titles, dates, and records  |
+| Goal | User is able to view the problems with their titles, dates, and number of records  |
 | Trigger| User chooses to view the records |
 | Precondition| User has an account |
 | Postcondition| System shows the list of problems |
