@@ -338,7 +338,7 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="03.01.01">03.01.01</h4> |
+| ID |  <h4 id="03.01.01">03.01.01/03.01.02/03.01.03</h4> |
 | Name |    Profile for Patients   |
 | Participating Actors | Patient|
 | Goal | User can have a profile with a unique userid and contact infomation|
@@ -355,35 +355,8 @@
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="03.01.02">03.01.02</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
-|<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="03.01.03">03.01.03</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
-|<img width=250/>|<img width=750/>|
+
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
