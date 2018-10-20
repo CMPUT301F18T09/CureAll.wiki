@@ -175,6 +175,23 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
+| ID |  <h4 id="02.01.01">02.01.01</h4> |
+| Name |    Records Viewing   |
+| Participating Actors | Patient; Care provider |
+| Goal | To view all records for a specific problem|
+| Trigger| User chooses to view records of a problem |
+| Precondition| The user has a account and some valid problem |
+| Postcondition| A list of records has been displayed |
+| Basic flow| 1. System shows all a list of problems  |
+|           | 2. User chooses a problems |
+|           | 3. System shows its title, description, and all relative records in order |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+| Related|  
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
 | ID |  <h4 id="02.02.01">02.02.01</h4> |
 | Name |    Records Adding   |
 | Participating Actors | Patient |
@@ -182,25 +199,12 @@
 | Trigger| User chooses to add a record |
 | Precondition| The user has a account |
 | Postcondition| The problem record has been added to user profile |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
-|<img width=250/>|<img width=750/>|
-
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="02.03.01">02.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
+| Basic flow| 1. System shows all options that can be added to the problem record |
+|           | 2. User enters some informations for record |
+|           | 3. User clicks the submit button |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+| Related|  
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
