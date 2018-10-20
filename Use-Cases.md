@@ -624,13 +624,13 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="11.01.01">11.01.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
+| Name |   upload front and back body-location photos  |
+| Participating Actors | patient |
+| Goal | patient upload front and back body-location photos |
+| Trigger| patient clicks the “select body location button” when patient is adding or editing his records|
+| Precondition| patient can add or edit his record |
+| Postcondition| front and back body-location photos can successfully added to patient’s records |
+| Basic flow| 1 ... |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
