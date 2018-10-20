@@ -211,8 +211,8 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.02.01">02.02.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
+| Name |    Records Adding   |
+| Participating Actors | Patient |
 | Goal | right-aligned |
 | Trigger|  |
 | Precondition|  |
