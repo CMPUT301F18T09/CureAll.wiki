@@ -5,7 +5,7 @@
 * [Use Case 2: US 01.02.01](#01.02.01) Listview of Problems (Patients;Each with Titles/Dates/NumRecords)
 * [Use Case 3: US 01.03.01](#01.03.01) Problems Editing (Patients;Any Problem)
 * [Use Case 4: US 01.04.01](#01.04.01) Problems Deleting (Patients)
-* [Use Case 5: US 01.05.01](#01.05.01) Adding records to Problems (Patients;Photos/Locations/Comments)
+* [Use Case 5: US 01.05.01](#01.05.01) Adding records to Problem (Patients;Photos/Locations/Comments)
 
 **Record Details**
 * [Use Case 6: US 02.01.01](#02.01.01) Records Viewing (Both;Title/Description/Photo)
@@ -122,31 +122,42 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.02.01">01.02.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| ID |  <h4 id="01.04.01">Use Case 4</h4> |
+| Name |    Problems Deleting   |
+| Participating Actors | Patients|
+| Goal | User is able to delete a problem which belongs to him/her|
+| Trigger| User select a problem and confirm deleting |
+| Precondition| The problem exists and belongs to this user|
+| Postcondition| The target problem has been deleted from list and all records of this problem have been deleted as well|
+| Basic flow| 1. User clicks a problem |
+|           | 2. User clicks delete option |
+|           | 3. User confirms deleting |
+|           | 4. System removes this problem and its records |
+| Exception Flow| 1. The problem is not belong to the user |
+|               | 1.1 The delete option is disabled|
+|               | 2. User canceled deleting |
+|               | 2.1 Go back to the list of problems and nothing has been changed |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="01.03.01">01.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
+| ID |  <h4 id="01.05.01">Use Case 5</h4> |
+| Name |    Adding records to Problem   |
+| Participating Actors | Patients|
+| Goal | User is able to add records to a problem|
+| Trigger| User clicks adding record while selecting a problem which belongs to him/her |
+| Precondition| The problem exists and belongs to this user |
+| Postcondition| Record(s) has been added to the selecting problem |
+| Basic flow| 1. User selects a problem which belongs to him/her |
+|           | 2. User chooses the record adding option |
+|           | 3. System jumps to the record adding page |
+|           | 4. User fills in the adding form and submit |
+|           | 5. System adds new record to this problem |
+| Exception Flow| 1. The problem is not belong to the user |
+|               | 1.1 The record adding option is disabled|
+|               | 2. User cancels adding |
+|               | 2.1 Go back to the list of problems and nothing has been changed |
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -598,12 +609,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.03.01">10.03.01</h4> |
-| Name |   view map of records   |
-| Participating Actors | patient or care provider |
-| Goal |patient or care provider can see a map of all records for a patient (that have locations) |
-| Trigger| Both patient and care provider click the buttons such as “view map” |
-| Precondition| at least one records exist; at least one record is specified with a location; both patient and care provider are able to access the information of records |
-| Postcondition| the map of all records with locations for a patient can be shown|
+| Name |    centered   |
+| Participating Actors | right-aligned |
+| Goal | right-aligned |
+| Trigger|  |
+| Precondition|  |
+| Postcondition|  |
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
