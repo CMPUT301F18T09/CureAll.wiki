@@ -654,12 +654,12 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="11.03.01">11.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
+| Name |    number of body location pictures   |
+| Participating Actors |patient|
+| Goal |the patient has at least 2 body location pictures.|
+| Trigger| patient clicks the “select body location button” when patient is adding or editing his records |
+| Precondition| the patient can add or edit his records|
+| Postcondition| patient has the records that have at least 2 body location pictures |
 | Basic flow|  |
 | Alternative flow| |
 | Exception Flow|  |
