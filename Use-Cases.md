@@ -586,22 +586,22 @@
 | Trigger| User clicks the button “Add photographs” while editing his/her records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 12 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
-| Basic flow| 1. User click the “add photograph” button|
-| |2. System give a dialog ask, from album or camera|
-| |3. User choose from albums|
+| Basic flow| 1. User clicks the “add photograph” button|
+| |2. System gives a dialog ask, from album or camera|
+| |3. User chooses from albums|
 | |4. System album is opened|
-| |5. User choose a photo from albums|
-| |6. User then click the “confirm” button|
-| |7. The system saved the photographs for records |
-| Alternative flow| 1. User choose take photos from camera |
+| |5. User chooses a photo from albums|
+| |6. User then clicks the “confirm” button|
+| |7. The system saved this photographs to records |
+| Alternative flow| 1. User chooses to take a photo from camera |
 | |2. System camera is turned on|
-| |3. User take a photo|
-| |4. User click the submit button|
-| |5. The system saved the photographs for records|
-| Exception Flow| 1.1 User adds more than 12 photos|
-| |1.2 System interrupts user’s request on that button|
-| |1.3 User has been sent to the state before he click the button”add photographs”|
-| |6.1 User do not click the confirm button, but return to the former pages. The photos are not saved|
+| |3. User takes a photo|
+| |4. User clicks the submit button|
+| |5. The system saves the photographs for records|
+| Exception Flow| 1.1 User tries to add more than 12 photos|
+| |1.2 System sets the submit button disabled|
+| |6 User cancels adding|
+| |6.1 System returns to the former pages. The photos are not saved|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
@@ -615,10 +615,11 @@
 | Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
 | Precondition| Patient and Care provider have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
-| Basic flow| 1. user click the button “view photograph”|
+| Basic flow| 1. User clicks the button “view photograph”|
 | |2. System shows the attached photographs of the records|
 | |3. User can scroll up or down to see more photographs |
-| Exception Flow|  |
+| Exception Flow| 1. There is no photo under this record |
+| |1.1 Give a toast to remind the user there's no photo to be shown|
 | Related|  |
 |<img width=250/>|<img width=750/>|
 
