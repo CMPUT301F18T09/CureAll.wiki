@@ -583,13 +583,13 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.02.01">10.02.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
+| Name |    view geo-location   |
+| Participating Actors |patient or care provider |
+| Goal | patient or care provider can view any geo-location for a record, on a map |
+| Trigger|  Both patient or care provider click the button such as “view location”|
+| Precondition| patient can edit the existing records, care provider can view patient’s record |
+| Postcondition| the geo-location can be successfully presented |
+| Basic flow| 1.. |
 | Alternative flow| |
 | Exception Flow|  |
 | Related|  |
