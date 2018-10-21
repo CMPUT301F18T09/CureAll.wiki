@@ -1,4 +1,4 @@
-##October 22 - 28
+## October 22 - 28
 - Implementing Basic Classes
 	- Patient
 	- Provider
@@ -25,7 +25,7 @@
 	- US 01.04.01
 
 
-##October 29 - November 4
+## October 29 - November 4
 - UI Design
 	- Record 
 	- RecordDetail 
@@ -46,7 +46,8 @@
 	- US 02.09.01
 	- Slideshow mode 
 	- US 02.10.01
-##November 5- November 11 
+	
+## November 5- November 11 
 - UI Design
 	- BodyLocation Picking
 	- FrontBackPhoto taking
@@ -61,7 +62,8 @@
 	- US 11.03.01
 	- Searching records by using specified keyword
 	- US 04.01.01
-##November 12 - November 18
+	
+## November 12 - November 18
 - UI Design
 	- Geo-location Searching
 	- Body-location Searching
@@ -70,7 +72,8 @@
 	- US 04.02.01
 	- Searching records by specify a body location
 	- US 04.02.01
-##November 19- November 25
+	
+## November 19- November 25
 - UI Design
 	- Provider main page
 	- PatientProblem page
