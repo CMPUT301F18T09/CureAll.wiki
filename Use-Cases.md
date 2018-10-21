@@ -573,7 +573,7 @@
 | |2. System gives a dialog ask, from album or camera|
 | |3. User chooses from albums|
 | |4. System album is opened|
-| |5. User chooses a photo from albums|
+| |5. User chooses a photo or more from albums|
 | |6. User then clicks the “confirm” button|
 | |7. The system saved this photographs to records |
 | Alternative flow| 1. User chooses to take a photo from camera |
