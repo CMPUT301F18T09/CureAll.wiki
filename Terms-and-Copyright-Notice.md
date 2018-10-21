@@ -1,87 +1,90 @@
 Our app is used to provide a platform for both patients who require health advice and care providers who provide professional health service. The user cases and UI are originally designed by CMPUT301F18T09 after we studied several successful applications such as Google search and Airbnb. 
 
-Glossary and Information Sources
+_**Glossary and Information Sources**_
 
-Account:
+**Account**:
  	  
 Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app
 
-Profile:
+**Profile**:
 		  
 A storage of a username and other information that can be connected to a User.
 
-User:
+**User**:
      	  
 A user can be either a patient or care provider who has a registered account.
 
-Patient:
+**Patient**:
  	  
-A user who is seeking for help for their health problem.
+A user who is seeking help for their health problem.
 
-Care provider:
+**Care provider**:
  
 A user who is able to provide diagnosis feedback based on patient’s problem records.
 
-Problem:
+**Problem**:
 	  
 A health issue that a patient can create.
 
-Description:
+**Description**:
      
 A statement that describe the brief information about problem. 
 
-Record:
+**Record**:
 
 The information can be used to provide more details to a problem.
 
-Comments:
+**Comments**:
       
 A detailed interpretation of each record.
 
-Photo:
+**Photo**:
  	  
 A photo can be upload from album or taken from camera, saved with each records.
 
-GeoLocation:
+**GeoLocation**:
  
 A geographical location display by map and/or detailed address, saved with each records.
 
-Body Location:
+**Body Location**:
 
 A human body model display by paper-cut-doll model, saved with each records.
 
-Assigned:
+**Assigned**:
  	  
 A care provider add patient information to become patient’s assigned care provider.
 
-Feedback:
+**Feedback**:
 
 A care provider can adds feedback to help patients with their health problem.
 
-·
-·
 ·
 
 ——————The generalized rules and key terms are listed below:——————
 
 **Task**:
+
 This is an app for patients to provide their health issues and evidence to seek help online; and for care providers to gather and manage patients’ issues so that they can provide professional advice for those patients. The attributes and UI for patients and care providers are different. 
 
 **Problem**:
+
 A problem is created by a signed patient, and care provider can add feedback only for their assigned patient.
 
 **Feedback**:
+
 A feedback is written by care provider to his/her assigned patient’s problem. Any feedback can be viewed by both patients and care providers. A feedback specified by following:
 
-**Patient**: Patient can view feedback after his/her care provider written down feedback for his/her problem. Patient can not edit feedback.
+_Patient_: Patient can view feedback after his/her care provider written down feedback for his/her problem. Patient can not edit feedback.
 
-**Care provider**: care provider can write feedback for his/her patients’ problem after he/she made diagnosis. Care provider can edit feedback for his/her assigned patient’s problem any times.
+_Care provider_: care provider can write feedback for his/her patients’ problem after he/she made diagnosis. Care provider can edit feedback for his/her assigned patient’s problem any times.
 
 **User**
-A user is any user who is logged into our system. They can be in either of the two states:
-Patient - A state in which the user can create and manage their problem, looking for care provider who will give feedback to their problem.
 
-Care provider - A state in which the user can add(assigned) patient, and give feedback depends on the patient’s problem description. 
+A user is any user who is logged into our system. They can be in either of the two states:
+
+_Patient_- A state in which the user can create and manage their problem, looking for care provider who will give feedback to their problem.
+
+_Care provider_ - A state in which the user can add(assigned) patient, and give feedback depends on the patient’s problem description. 
 
 A user must be in either the patient or care provider view. Views are clearly distinguished by different theme, and a user can switch view by login to different role. Below are the key interactions and UI components of the Task patient and care provider.
  
@@ -174,6 +177,8 @@ ACTIONS
 * Look geolocation: In “Care provider chose patient View”, Click location pin button to open a map that recorded all records location about selected patient.
 	
  
+
+licence：
 
 CMPUT301F18T09/CureAll is licensed under the
 Apache License 2.0
