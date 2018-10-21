@@ -116,3 +116,13 @@ This page shows the view of system camera. User can take a photo which will be a
 This page shows care provider’s comments for some particular record.
 
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/view_patient_info.png)
+
+This page shows the patient's contact informatin 
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/detail_of_problem1.png)
+This page shows all details for one problem with a summary for each record. User has a chance to edit any detail for this problem. 
+press 1. edit the detail for the given problem
+press 2. view care provider’s comments for some particular problem.
+press 3. view detail for a particular record
+press 4. view the photos animating for the given problem.
+press 6. add a new record for this problem.
