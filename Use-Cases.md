@@ -197,7 +197,7 @@
 | Name |    Geo-location for Records   |
 | Participating Actors | Patient |
 | Goal | To add a geography location to records |
-| Trigger| User chooses to add a geography location by click image button "locate symbol" at below of record information page |
+| Trigger| User chooses to add a geography location by click image button "locate symbol" at below of adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The geography location has been added to problem record  |
 | Basic flow| 1. User click the image button "locate symbol"|
@@ -216,7 +216,7 @@
 | Name |    Body Location for Record   |
 | Participating Actors | Patient |
 | Goal | To add a body location to records |
-| Trigger| User chooses to add a body location by click image button with the words "select body-location" |
+| Trigger| User chooses to add a body location by click image button with the words "select body-location" in adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The body location has been added to problem record  |
 | Basic flow| 1. User click select body location button|
@@ -238,7 +238,7 @@
 | Name |    Title & Comment for Records  |
 | Participating Actors | Patient |
 | Goal | To add a title and comment to records |
-| Trigger| User chooses to add a title & comment by input text in the center of record information page |
+| Trigger| User chooses to add a title & comment by input text in the center of adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The title & comment has been added to problem record |
 | Basic flow| 1. System prompts for title and comment |
@@ -256,16 +256,17 @@
 | Name |    Photos for Records   |
 | Participating Actors | Patient |
 | Goal | To add a photo to records |
-| Trigger| User chooses to add a photo by click the image button "camera symbol" in the below of record information page|
+| Trigger| User chooses to add a photo by click the image button "camera symbol" or "album symbol" in the below of adding record page|
 | Precondition| The user has a problem record |
 | Postcondition| The photo has been added to problem record |
 | Basic flow| 1. User click the image button "camera symbol" | 
-|           | 2. System prompts user to take a photo or upload a photo |
+|           | 2. System bring user to camera page|
 |           | 3. User chooses take a photo |
 |           | 4. System camera is turned on |
 |           | 5. User takes a photo |
 |           | 6. User clicks the submit button |
-| Alternative flow| 1. System prompts user to take a photo or upload a photo  |
+| Alternative flow| 1. User click the image button "album symbol" |
+|           | 1. System bring user to album page |
 |           | 2. User chooses upload a photo |
 |           | 3. System album is opened |
 |           | 4. User chooses a photo |
@@ -281,7 +282,7 @@
 | Name |    New Comment Records for Problems   |
 | Participating Actors | Care provider |
 | Goal | To add a comment to records of their patients |
-| Trigger| User chooses to add a comment for patients |
+| Trigger| User chooses to add a comment for patients by click the image button "add symbol"|
 | Precondition| 1. The user's patient list is not empty |
 |             | 2. The user selected patient has a problem record |
 | Postcondition| The comment has been added to the selected patient's record |
@@ -304,7 +305,7 @@
 | Name |    Timestamp for Records   |
 | Participating Actors | Patient |
 | Goal | To add a timestamp |
-| Trigger| User chooses to add a timestamp |
+| Trigger| User chooses to add a timestamp by click the image button "clock symbol" |
 | Precondition| The user has a problem record |
 | Postcondition| The timestamp has been added to record |
 | Basic flow| 1. System shows a clock |
@@ -321,10 +322,12 @@
 | Name |    Photo Flow   |
 | Participating Actors | Patient  |
 | Goal | To show a flow of all photo in time order |
-| Trigger| User chooses to show photo flow |
+| Trigger| User chooses to show photo flow by click the image button with word "R" for each record in the problem editing page |
 | Precondition| The user has a problem record |
 | Postcondition| All photos of selected problem record are displayed in time order |
-| Basic flow|  System shows all photos in time ascending order |
+| Basic flow| 1. User click the image button with a word "R" |
+| | 2. System bring the user to a record information page |
+| | 3. System shows all photos in time ascending order in the below of that page|
 | Exception Flow| - there is no photo for this problem records |
 |                         |       System prompts there is no photo to display |
 |                         |  - User clicks the cancel button |
@@ -338,7 +341,7 @@
 | Name |    Photo Slideshow Mode   |
 | Participating Actors | Patient  |
 | Goal | To show a slideshow |
-| Trigger| User chooses to show slideshow |
+| Trigger| User chooses to show photo flow by click the image button "play symbol" |
 | Precondition| The user has a problem record and the record has at least one photo|
 | Postcondition| A slideshow are displayed |
 | Basic flow| 1. System shows the first photo |
