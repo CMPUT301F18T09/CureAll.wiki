@@ -150,7 +150,7 @@
 |           | 5. System adds new record to this problem |
 | Exception Flow| 4. User cancels adding |
 |               | 4.1 Go back to the list of problems and nothing has been changed |
-| Related| 01.02.01 02.01.01 02.03.01 02.04.01 02.05.01 |
+| Related| 01.02.01 02.01.01 02.03.01 02.04.01 02.05.01 02.06.01 |
 |<img width=250/>|<img width=750/>|
 
 
@@ -244,7 +244,7 @@
 |           | 4. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  |
+| Related| 01.05.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -268,7 +268,7 @@
 |           | 5. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  |
+| Related| 01.05.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -291,7 +291,7 @@
 |           | 8. User clicks the submit button  |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  |
+| Related| 01.02.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -308,7 +308,7 @@
 |           | 3. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  |
+| Related| 02.01.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -325,7 +325,7 @@
 |                         |       System prompts there is no photo to display |
 |                         |  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  |
+| Related|  02.06.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -343,7 +343,7 @@
 |                 | 4. System pauses for one second |
 | Exception Flow|  - User clicks the cancel button |
 |               |       System returns the previous activity without saving |
-| Related|  |
+| Related| 02.06.01 02.09.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -362,7 +362,7 @@
 |           | 5. System shows user's profile |
 | Exception Flow| 3. Invalid information, such as a userid longer than 8 characters, invalid contact information |
 |               | 3.1 System promotes invalid input and go back to 2 |
-| Related|  |
+| Related| 03.02.01 03.03.01 |
 |<img width=250/>|<img width=750/>|
 
 
@@ -386,7 +386,7 @@
 | Exceptions	| 4. Wrong form of Phone Number (not exactly 10 characters long) Wrong form of Email address (Does not contain "@*.*")   |
 |               	| 4.1 System promotes patient that the entered contact information is invalid  |
 |		| 4.2 Goto 4
-| Related|  |
+| Related|  03.01.01/03.01.02/03.01.03|
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -402,7 +402,7 @@
 |         		  | 2. System promotes a dialog to display the contact information of the shown username	  |
 | Exceptions	| 1. The information of the shown username is incompleted |
 |		| 1.1 System promotes Patient or Provider that the chosen username missing phone number or email address  |
-| Related|  |
+| Related| 03.01.01/03.01.02/03.01.03 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -424,7 +424,7 @@
 |		| 3.2 Goto 5															|
 |		| 5. System cannot find records contain the keywords					|
 |		| 5.1 System displays an empty page									| 
-| Related|  |
+| Related| 01.02.01 02.01.01 |
 
 
 | TYPE     |    DESCRIPTION|
@@ -450,7 +450,7 @@
 |			| 3. Patient or Provider submits wihtout picking any location	|
 |			| 3.1 System promote Patient or Provider to select a location	|
 |			| 3.2 Goto 2													|
-| Related|  |
+| Related| 01.02.01 02.01.01 |
 |<img width=250/>|<img width=750/>|
 
 
@@ -465,7 +465,7 @@
 |		| 2. Provider would like to check assigned patients	|
 | Postcondition| 1. Display all assigned patients 			|	
 | Basic flow	| 1. System displays all assigned patients on the MainPage	|
-| Related|  |
+| Related| 01.02.01 02.01.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -490,7 +490,7 @@
 |			| 2. The entered username is not registered in database		|
 |			| 2.1 System promotes that the username is not registered	|
 |			| 2.2 Goto 2
-| Related|  |
+| Related| 03.01.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -506,7 +506,7 @@
 | Basic flow	| 1. System displays the problems of the selected patient	 |
 | Exception Flow 	| 1. The selected patient does not have any problem  |
 |					| 2. System only display the patient's name and promote there is no problem | 
-| Related|  |
+| Related| 01.02.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -534,7 +534,7 @@
 |			| Cancel Exception											|
 |			| 1. Provider clicks Cancel button							|	|
 |			| 2. Back to the problem information page					|
-| Related|  |
+| Related| 02.01.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -555,7 +555,7 @@
 |		| 3. Once reconnect to network, synchronizing local files to server
 | Exception Flow	| 2. Internal Storage is full  |
 |			| 2.1 System promote message “ The Storage is full. Please remove some data from your phone”  |
-| Related|  |
+| Related| 01.01.01 01.03.01 02.01.01 02.02.01 02.07.01 |
 |<img width=250/>|<img width=750/>|
 
 
@@ -585,7 +585,7 @@
 | |1.2 System sets the submit button disabled|
 | |6 User cancels adding|
 | |6.1 System returns to the former pages. The photos are not saved|
-| Related|  |
+| Related|  02.06.01 09.02.01 09.03.01 |
 |<img width=250/>|<img width=750/>|
 
 
@@ -603,7 +603,7 @@
 | |3. User can scroll up or down to see more photographs |
 | Exception Flow| 1. There is no photo under this record |
 | |1.1 Give a toast to remind the user there's no photo to be shown|
-| Related|  |
+| Related| 09.01.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -622,7 +622,7 @@
 | |5. System will give a toast says that the photo is too large|
 | |6. System will bring the user back to the page with button “add photograph” or “take photo”|
 | Exception Flow|  |
-| Related|  |
+| Related| 09.01.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -644,7 +644,7 @@
 | |3.2 Invalid address |
 | |3.2 System promotes that the address doesn't exist |
 | |3.3 Go back to 3 |
-| Related|  |
+| Related| 02.03.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -660,7 +660,7 @@
 | |2. System presents a series of geo-location that has been saved for a record  |
 | Exception Flow| 1.1 No records was saved for this problem|
 ||1.2 System gives a alert toast|
-| Related|  |
+| Related| 02.03.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -678,7 +678,7 @@
 ||1.1.1 System gives an alert toast|
 | |1.2 All records under this problem do not have geo-location |
 ||1.2.1 System gives an alert toast |
-| Related|  |
+| Related| 02.03.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -695,7 +695,7 @@
 | |3. User chooses one body location photo|
 | |4. User clicks the confirm button|
 | Exception Flow|  |
-| Related|  |
+| Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -713,7 +713,7 @@
 | |4. User saves a location on that body location photo|
 | |5. System checks whether user has uploaded both sides' photo|
 | Exception Flow|  |
-| Related|  |
+| Related|  02.04.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -737,7 +737,7 @@
 | |3. User clicks the confirm button|
 | |4. System saves that photo as reference of body location for the record |
 | Exception Flow|  |
-| Related|  |
+| Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -755,5 +755,5 @@
 | Alternative flow|3.1 If no, System reminds the user to upload the photos they need|
 | |3.2 System does not allow the user to view photos till he have both photos submitted|
 | Exception Flow|  |
-| Related|  |
+| Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
