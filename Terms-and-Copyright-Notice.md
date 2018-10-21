@@ -2,63 +2,24 @@ Our app is used to provide a platform for both patients who require health advic
 
 _**Glossary and Information Sources**_
 
-**Account**:
- 	  
-Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app
+| Name |    Glossary |
+|----------|-------------|
+|Patient|A user who is seeking help for their health problem.|
+|Care provider|A user who is able to provide diagnosis feedback based on patient’s problem records.|
+|Geo-location|A geographical location display by map and/or detailed address, saved with each record.|
+|Body location|A human body model display by paper-cut-doll model, saved with each record.|
+|User|A user can be either a patient or care provider who has a registered account.|
+|Account|Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app.|
+|Profile|A storage of a username and other information that can be connected to a User.|
+|Problem|A health issue that a patient can create.|
+|Record|The information can be used to provide more details to a problem.|
+|Description|A statement that describes the brief information about problem.|
+|Comments|A detailed interpretation of each record.|
+|Photo|A photo can be upload from album or taken from camera, saved with each record.|
+|Assigned|A care provider adds patient information to become patient’s assigned care provider.|
+|Feedback|A care provider can adds feedback to help patients with their health problem.|
+|<img width=250/>|<img width=750/>|
 
-**Profile**:
-		  
-A storage of a username and other information that can be connected to a User.
-
-**User**:
-     	  
-A user can be either a patient or care provider who has a registered account.
-
-**Patient**:
- 	  
-A user who is seeking help for their health problem.
-
-**Care provider**:
- 
-A user who is able to provide diagnosis feedback based on patient’s problem records.
-
-**Problem**:
-	  
-A health issue that a patient can create.
-
-**Description**:
-     
-A statement that describe the brief information about problem. 
-
-**Record**:
-
-The information can be used to provide more details to a problem.
-
-**Comments**:
-      
-A detailed interpretation of each record.
-
-**Photo**:
- 	  
-A photo can be upload from album or taken from camera, saved with each records.
-
-**GeoLocation**:
- 
-A geographical location display by map and/or detailed address, saved with each records.
-
-**Body Location**:
-
-A human body model display by paper-cut-doll model, saved with each records.
-
-**Assigned**:
- 	  
-A care provider add patient information to become patient’s assigned care provider.
-
-**Feedback**:
-
-A care provider can adds feedback to help patients with their health problem.
-
-·
 
 ——————The generalized rules and key terms are listed below:——————
 
