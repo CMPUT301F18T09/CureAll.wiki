@@ -68,7 +68,7 @@
 | Trigger| User chooses to create a problem by click the image button "adding symbol" after the patient logins in  |
 | Precondition| The user has an account and has completed the title and description |
 | Postcondition| The problem has been added to the list of problems |
-| Basic flow| 1. System prompts for title, date started, and description|
+| Basic Flow| 1. System prompts for title, date started, and description|
 |           | 2. User enters title [REQUEST]      |
 |           | 3. User enters date [OPTIONAL]|
 |           | 4. User enters description [REQUEST]|
@@ -87,7 +87,7 @@
 | Trigger| User logins in and can view a set of problems |
 | Precondition| User has an account |
 | Postcondition| System shows the list of problems |
-| Basic flow| 1. User logins in |
+| Basic Flow| 1. User logins in |
 |           | 2. System shows the list of problems|
 | Exception Flow| 1. User hasn't created any problems yet |
 |               | 1.1 Give a toast to remind that there doesn't exist any problem|
@@ -103,7 +103,7 @@
 | Trigger| User chooses to edit one of the problems by click the image buttons “document symbol” in the middle of each listview |
 | Precondition| User has existing problem to be edited |
 | Postcondition| The chosen problem has been updated |
-| Basic flow| 1. User selects the problem that to be edited |
+| Basic Flow| 1. User selects the problem that to be edited |
 |           | 2. User clicks the edit button |
 |           | 3. System jumps to the problems editing page with all old details filled in |
 |           | 4. User edits details |
@@ -123,7 +123,7 @@
 | Trigger| User click the image button "a recycle symbol" beside a problem |
 | Precondition| The problem exists and belongs to this user|
 | Postcondition| The target problem has been deleted from list and all records of this problem have been deleted as well|
-| Basic flow| 1. User clicks delete button beside a problem on a listview|
+| Basic Flow| 1. User clicks delete button beside a problem on a listview|
 |           | 2. User confirms deleting |
 |           | 3. System removes this problem and its records |
 | Exception Flow| 1. The problem does not belong to the user |
@@ -142,7 +142,7 @@
 | Trigger| User clicks the image button "adding symbol" in an editing problem page|
 | Precondition| The problem exists and belongs to this user |
 | Postcondition| Record(s) has been added to the selecting problem |
-| Basic flow| 1. User select and edit a problem from problem listview |
+| Basic Flow| 1. User select and edit a problem from problem listview |
 |           | 2. User chooses the record adding buttton |
 |           | 3. System jumps to the record adding page |
 |           | 4. User fills in the adding form and submit |
@@ -164,7 +164,7 @@
 | Trigger| User select a problem from problem listview|
 | Precondition| The user has a account and some valid problem |
 | Postcondition| A list of records has been displayed |
-| Basic flow | 1.User select a problem from problem listview page|
+| Basic Flow | 1.User select a problem from problem listview page|
 | | 2. System shows all a list of problems  |
 |           | 3. User chooses a problems |
 |           | 4. System shows its title, description, and all relative records in order |
@@ -182,7 +182,7 @@
 | Trigger| User chooses to add a record by click image button "adding symbol" |
 | Precondition| The user has a account |
 | Postcondition| The problem record has been added to user profile |
-| Basic flow| 1. User click the image button "adding symbol" at right downward corner of problem editing page |
+| Basic Flow| 1. User click the image button "adding symbol" at right downward corner of problem editing page |
 | | 2. System brings the user to a new page about record information|
 |           | 2. User enters some informations for record |
 |           | 3. User clicks the submit button |
@@ -200,7 +200,7 @@
 | Trigger| User chooses to add a geography location by click image button "locate symbol" at below of adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The geography location has been added to problem record  |
-| Basic flow| 1. User click the image button "locate symbol"|
+| Basic Flow| 1. User click the image button "locate symbol"|
 |           | 2. System shows a map |
 |           | 3. User clicks any location on the map |
 |           | 4. System shows where did the user click |
@@ -219,7 +219,7 @@
 | Trigger| User chooses to add a body location by click image button with the words "select body-location" in adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The body location has been added to problem record  |
-| Basic flow| 1. User click select body location button|
+| Basic Flow| 1. User click select body location button|
 |           | 2. System shows a body graph |
 |           | 3. User clicks any part of body in the body graph |
 |           | 4. System checks if user clicked a valid location |
@@ -241,7 +241,7 @@
 | Trigger| User chooses to add a title & comment by input text in the center of adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The title & comment has been added to problem record |
-| Basic flow| 1. System prompts for title and comment |
+| Basic Flow| 1. System prompts for title and comment |
 |           | 2. User enters a title |
 |           | 3. user enters a comment |
 |           | 4. User clicks the submit button |
@@ -259,13 +259,13 @@
 | Trigger| User chooses to add a photo by click the image button "camera symbol" or "album symbol" in the below of adding record page|
 | Precondition| The user has a problem record |
 | Postcondition| The photo has been added to problem record |
-| Basic flow| 1. User click the image button "camera symbol" | 
+| Basic Flow| 1. User click the image button "camera symbol" | 
 |           | 2. System bring user to camera page|
 |           | 3. User chooses take a photo |
 |           | 4. System camera is turned on |
 |           | 5. User takes a photo |
 |           | 6. User clicks the submit button |
-| Alternative flow| 1. User click the image button "album symbol" |
+| Alternative Flow| 1. User click the image button "album symbol" |
 |           | 1. System bring user to album page |
 |           | 2. User chooses upload a photo |
 |           | 3. System album is opened |
@@ -286,7 +286,7 @@
 | Precondition| 1. The user's patient list is not empty |
 |             | 2. The user selected patient has a problem record |
 | Postcondition| The comment has been added to the selected patient's record |
-| Basic flow| 1. System shows a list of patient to choose |
+| Basic Flow| 1. System shows a list of patient to choose |
 |           | 2. User chooses one of the showing patient  |
 |           | 3. System shows a list of problem records of this patient  |
 |           | 4. User chooses one of the showing records  |
@@ -308,7 +308,7 @@
 | Trigger| User chooses to add a timestamp by click the image button "clock symbol" |
 | Precondition| The user has a problem record |
 | Postcondition| The timestamp has been added to record |
-| Basic flow| 1. System shows a clock |
+| Basic Flow| 1. System shows a clock |
 |           | 2. User chooses a time on the clock |
 |           | 3. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
@@ -325,7 +325,7 @@
 | Trigger| User chooses to show photo flow by click the image button with word "R" for each record in the problem editing page |
 | Precondition| The user has a problem record |
 | Postcondition| All photos of selected problem record are displayed in time order |
-| Basic flow| 1. User click the image button with a word "R" |
+| Basic Flow| 1. User click the image button with a word "R" |
 | | 2. System bring the user to a record information page |
 | | 3. System shows all photos in time ascending order in the below of that page|
 | Exception Flow| - there is no photo for this problem records |
@@ -344,7 +344,7 @@
 | Trigger| User chooses to show photo flow by click the image button "play symbol" |
 | Precondition| The user has a problem record and the record has at least one photo|
 | Postcondition| A slideshow are displayed |
-| Basic flow| 1. System shows the first photo |
+| Basic Flow| 1. System shows the first photo |
 |                 | 2. System pauses for one second |
 |                 | 3. System shows the next photo if possible |
 |                 | 4. System pauses for one second |
@@ -362,7 +362,7 @@
 | Trigger| User clicks his/her profile |
 | Precondition| User has an account |
 | Postcondition| User's profile has been shown|
-| Basic flow| 1. User clicks profile button |
+| Basic Flow| 1. User clicks profile button |
 |           | 2. System promotes for userid, phone number, and email address |
 |           | 3. User edits information (OPTIONAL)|
 |           | 4. User confirms changes |
@@ -384,7 +384,7 @@
 | Trigger| Click the Profile button  |
 | Precondition| Patient has an completed profile with completed profile |
 | Postcondition| Contact information has been updated |
-| Basic flow | 3. Patient click “Edit my contact information”   |
+| Basic Flow | 3. Patient click “Edit my contact information”   |
 |	| 4. System switches to “Edit Contact Information” page	|
 |	| 5. System listes phone number textEditor and email address textEditor	|
 |	| 6. Patient enters new phone number or email address	|
@@ -405,7 +405,7 @@
 | Trigger|  Patient or Provider clicks an shown username  |
 | Precondition| The contact information related to the username is completed (including valid phone number and email address) |
 | Postcondition| Contact information of the shown username displayed  |
-| Basic flow	  | 1. Patient or Provider clicks an shown username   |
+| Basic Flow	  | 1. Patient or Provider clicks an shown username   |
 |         		  | 2. System promotes a dialog to display the contact information of the shown username	  |
 | Exceptions	| 1. The information of the shown username is incompleted |
 |		| 1.1 System promotes Patient or Provider that the chosen username missing phone number or email address  |
@@ -421,7 +421,7 @@
 | Trigger| Patient or Provider clicks Search button	|
 | Precondition|  Patient or Provider would like to search records by keywords	|
 | Postcondition| On success, searched results displayed  |
-| Basic flow| 1.  Patient or Provider selects  “Keyword Search” sub-option     	|
+| Basic Flow| 1.  Patient or Provider selects  “Keyword Search” sub-option     	|
 |           | 2.  System switches “Keyword Search” page				|
 |           | 3.  Patient or Provider  enters a set of keywords in textEditor 		|
 |	| 4.  Patient or Provider submits keywords for searching			|
@@ -444,11 +444,11 @@
 | Precondition	|  1.Patient or Provider would like to search records by geo-location / body  geo-location |
 |             	| 2.The GPS service is enabled					|
 | Postcondition| On success,  searched results displayed 				|
-| Basic flow  	| 1.  Patient or Provider selects “Geo-Location Search”     		|
+| Basic Flow  	| 1.  Patient or Provider selects “Geo-Location Search”     		|
 |           	| 2.  Patient or Provider picks up a location on map			|
 |				| 3.  Patient or Provider submits the location					|
 |          		| 4.  System displays all records which near the location 		|
-| Alternative flow 	| 1.1 Patient or Provider selects “Body Location Search”		|
+| Alternative Flow 	| 1.1 Patient or Provider selects “Body Location Search”		|
 |			| 1.2 Patient or Provider picks a body location on paper-doll	|
 |			| 1.3 System displays all records which near the body location	|
 | Exception Flow	| 2. GPS services is disable		  					|
@@ -471,7 +471,7 @@
 | Precondition	| 1. The identify of user is Provider 			|
 |		| 2. Provider would like to check assigned patients	|
 | Postcondition| 1. Display all assigned patients 			|	
-| Basic flow	| 1. System displays all assigned patients on the MainPage	|
+| Basic Flow	| 1. System displays all assigned patients on the MainPage	|
 | Related| 01.02.01 02.01.01 |
 |<img width=250/>|<img width=750/>|
 
@@ -485,7 +485,7 @@
 | Precondition	| 1. The identify of current user is “Provider” 	|
 |		| 2. There is a patient request to be added	| 
 | Postcondition| On success, a patient is added to patient list |
-| Basic flow		| 1. System promotes to enter patient’s username  	|
+| Basic Flow		| 1. System promotes to enter patient’s username  	|
 |			| 2. Provider submits username of patient 		|
 |			| 3. System adds the patient to patient list	|
 | Exception Flow
@@ -510,7 +510,7 @@
 | Precondition		| 1.The identify of current user is “Provider” 	|
 |					| 2. The patient list is not empty				|
 | Postcondition| Display the problems of a selected patient |
-| Basic flow	| 1. System displays the problems of the selected patient	 |
+| Basic Flow	| 1. System displays the problems of the selected patient	 |
 | Exception Flow 	| 1. The selected patient does not have any problem  |
 |					| 2. System only display the patient's name and promote there is no problem | 
 | Related| 01.02.01 |
@@ -526,7 +526,7 @@
 | Precondition	| 1. The identify of current user is “Provider” |
 |				| 2. The patient has at least one problem		|
 | Postcondition| A new comment record has been successfully added to the problem  |
-| Basic flow	| 1. Provider clicks a problem  |
+| Basic Flow	| 1. Provider clicks a problem  |
 |		| 2. System displays details of the problem and its records 	|
 |		| 3. Provider clicks “Add Comment Record” button  		|
 |		| 4. System promotes Provider to enter comment record 	|
@@ -557,7 +557,7 @@
 |			| Reconnecting network	|
 | Precondition| User is offline |
 | Postcondition| Changed problems or records has been synchronized once reconnect to the internet  |
-| Basic flow	| 1. Patient choose to add or edit problems and records when offline 	|	 
+| Basic Flow	| 1. Patient choose to add or edit problems and records when offline 	|	 
 |		| 2. Sysrtem saves the changed problems or records into local file			|
 |		| 3. Once reconnect to network, synchronizing local files to server
 | Exception Flow	| 2. Internal Storage is full  |
@@ -576,7 +576,7 @@
 | Trigger| User clicks the button “Add photographs” while editing his/her records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 12 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
-| Basic flow| 1. User clicks the “add photograph” button|
+| Basic Flow| 1. User clicks the “add photograph” button|
 | |2. System gives a dialog ask, from album or camera|
 | |3. User chooses from albums|
 | |4. System album is opened|
@@ -605,7 +605,7 @@
 | Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
 | Precondition| Patient and Care provider have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
-| Basic flow| 1. User clicks the button “view photograph”|
+| Basic Flow| 1. User clicks the button “view photograph”|
 | |2. System shows the attached photographs of the records|
 | |3. User can scroll up or down to see more photographs |
 | Exception Flow| 1. There is no photo under this record |
@@ -622,7 +622,7 @@
 | Trigger| when patient is adding the photograph by click “add photograph” button |
 | Precondition| patient has access to add photographs to a record |
 | Postcondition| The photograph that under a size, 65536 bytes can be successfully added |
-| Basic flow| 1. User click the button “add photograph” or “take photo”|
+| Basic Flow| 1. User click the button “add photograph” or “take photo”|
 | |2. System opens album or turns on camera|
 | |3. User choose take a photo from either camera or albums|
 | |4. User click the submit button|
@@ -641,7 +641,7 @@
 | Trigger| patient clicks the button like “choose a location” while editing or adding a record |
 | Precondition| patient could add or edit a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
-| Basic flow| 1. User clicks the “choose location” button|
+| Basic Flow| 1. User clicks the “choose location” button|
 | |2. System turns a map on|
 | |3. User chooses a location from the map|
 | |4. User clicks the “confirm” button|
@@ -663,7 +663,7 @@
 | Trigger|  User clicks the button such as “view location”|
 | Precondition| patient can edit the existing records, care provider can view patient’s record |
 | Postcondition| the geo-location can be successfully presented |
-| Basic flow| 1. User clicks the button “view location
+| Basic Flow| 1. User clicks the button “view location
 | |2. System presents a series of geo-location that has been saved for a record  |
 | Exception Flow| 1.1 No records was saved for this problem|
 ||1.2 System gives a alert toast|
@@ -679,7 +679,7 @@
 | Trigger| User clicks the button such as “view map” |
 | Precondition| at least one record exists; at least one record is specified with a location; User is able to access the information of records |
 | Postcondition| System shows a map with all records are labeled|
-| Basic flow| 1. User clicks the button “view map”|
+| Basic Flow| 1. User clicks the button “view map”|
 | |2. System presents a map with all records with locations that have been saved by the user|
 | Exception Flow| 1.1 No record for this problem|
 ||1.1.1 System gives an alert toast|
@@ -697,7 +697,7 @@
 | Trigger| patient clicks the "add body location" button when patient is adding or editing his records|
 | Precondition| patient can add or edit his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
-| Basic flow| 1. User clicks the button “add body location”|
+| Basic Flow| 1. User clicks the button “add body location”|
 | |2. System gives user a choice to choose a front or back body photos|
 | |3. User chooses one body location photo|
 | |4. User clicks the confirm button|
@@ -714,7 +714,7 @@
 | Trigger|  patient uploads a body location photo |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic flow| 1. User clicks the “select body location” button|
+| Basic Flow| 1. User clicks the “select body location” button|
 | |2. User saves the body location photo|
 | |3. User clicks the “upload specific location”|
 | |4. User saves a location on that body location photo|
@@ -732,7 +732,7 @@
 | Trigger| patient clicks "add photo for body location" when patient is adding or editing his records |
 | Precondition| the patient can add or edit his records|
 | Postcondition| patient has the records that have at least 2 body location pictures |
-| Basic flow| 1. User clicks the “add photo for body location” button|
+| Basic Flow| 1. User clicks the “add photo for body location” button|
 | |2. System asks user to use either a camera or album|
 | |3. User chooses to upload photo from album|
 | |4. User selects a photo from album|
@@ -756,7 +756,7 @@
 | Trigger| when patient click "view body location" button |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic flow| 1. User clicks the “view body location” button|
+| Basic Flow| 1. User clicks the “view body location” button|
 | |2. System checks whether user has both two kinds of photos(body location photo and more specific photo to that body location photo )|
 | |3. If yes, System toasts that you have both photos for this records |
 | Alternative flow|3.1 If no, System reminds the user to upload the photos they need|
