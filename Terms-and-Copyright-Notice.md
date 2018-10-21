@@ -42,7 +42,8 @@ A geographical location display by map and/or detailed address, saved with each 
 A care provider adds patient information to become patient’s assigned care provider.
 
 **_Feedback_** 
- A care provider can add feedback to help patients with their health problem.
+A care provider can adds feedback to help patients with their health problem.
+
 
 
 
