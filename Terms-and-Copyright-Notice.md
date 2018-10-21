@@ -3,6 +3,7 @@ Our app is used to provide a platform for both patients who require health advic
 The generalized rules and key terms are listed below:
 
 ****Task****:
+
 This is an app for patients to provide their health issues and evidence to seek help online; and for care providers to gather and manage patients’ issues so that they can provide professional advice for those patients. The attributes and UI for patients and care providers are different. The task will hold the following instructions:
 
 1._Patient_: name of a patient available to both patient and care provider. Created by the patient when the patient signs up an account.
@@ -34,6 +35,7 @@ This is an app for patients to provide their health issues and evidence to seek 
 14._Comment_: Available to both patient and care provider. Input by care provider, giving feedback to patients’ problem.
 
 ****Problem****:
+
 A problem is created by a signed patient, and care provider can add feedback only for their assigned patient. A problem holds the following:
 
 _Title_: input by patient when patient starts a new problem.
@@ -52,13 +54,15 @@ _Geo-location_: Can view by both patient and care provider, only can edit by pat
 
 
 ****Feedback****:
+
 A feedback is written by care provider to his/her assigned patient’s problem. Any feedback can be viewed by both patients and care providers. A feedback specified by following:
 
 _Patient_: Patient can view feedback after his/her care provider written down feedback for his/her problem. Patient can not edit feedback.
 
 _Care provider_: care provider can write feedback for his/her patients’ problem after he/she made diagnosis. Care provider can edit feedback for his/her assigned patient’s problem any times.
 
-****User****
+****User:****
+
 A user is any user who is logged into our system. They can be in either of the two states:
 
 Patient - A state in which the user can create and manage their problem, looking for care provider who will give feedback to their problem.
@@ -163,8 +167,6 @@ A permissive license whose main conditions require preservation of copyright and
 
 
 
-
- ruiqin; lhong2; jialin; lanfang1; xianhang; fangpei
 
 
 ### Copyright (C) 2018 Fangpei Chen, Jialin Xie, Lanfang Zhang, Leo Hong, Ruiqin Pi, Xianhang Li
