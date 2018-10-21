@@ -52,7 +52,7 @@ A care provider can add feedback to help patients with their health problem.
 
 
 
-**The generalized rules and key terms are listed below:**
+------**The generalized rules and key terms are listed below:**------
 
 
 ****Task****:
