@@ -2,47 +2,49 @@ Our app is used to provide a platform for both patients who require health advic
 
 **Glossary and Information Sources**
 
-_Account_ 	  
+**_Account_** 	  
 Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app
 
-_profile_		  
+**_profile_**		  
 A storage of a username and other information that can be connected to a User.
 
-_User_     	  
+**_User_**     	  
 A user can be either a patient or care provider who has a registered account.
 
-_Patient_ 	  
+**_Patient_** 	  
 A user who is seeking help for their health problem.
 
-_Care provider_ 
+**_Care provider_** 
 A user who is able to provide diagnosis feedback based on patient’s problem records.
 
-_Problem_	  
+**_Problem_**	  
 A health issue that a patient can create.
 
-_Description_     
+**_Description_**     
 A statement that describes the brief information about problem. 
 
-_Record_ 
+**_Record_** 
 The information can be used to provide more details to a problem.
 
-_comments_      
+**_comments_**      
 A detailed interpretation of each record.
 
-_Photo_ 	  
+**_Photo_** 	  
 A photo can be upload from album or taken from camera, saved with each record.
 
-_GeoLocation_ 
+**_GeoLocation_** 
 A geographical location display by map and/or detailed address, saved with each record.
 
-_Body Location_ 
+**_Body Location_** 
 A human body model display by paper-cut-doll model, saved with each record.
 
-_Assigned_ 	  
+**_Assigned_** 	  
 A care provider adds patient information to become patient’s assigned care provider.
 
 **_Feedback_** 
 A care provider can add feedback to help patients with their health problem.
+
+
 
 
 
