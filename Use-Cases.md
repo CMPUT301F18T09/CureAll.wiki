@@ -238,7 +238,7 @@
 | Name |    Title & Comment for Records  |
 | Participating Actors | Patient |
 | Goal | To add a title and comment to records |
-| Trigger| User chooses to add a title & comment |
+| Trigger| User chooses to add a title & comment by input text in the center of record information page |
 | Precondition| The user has a problem record |
 | Postcondition| The title & comment has been added to problem record |
 | Basic flow| 1. System prompts for title and comment |
@@ -256,14 +256,15 @@
 | Name |    Photos for Records   |
 | Participating Actors | Patient |
 | Goal | To add a photo to records |
-| Trigger| User chooses to add a photo |
+| Trigger| User chooses to add a photo by click the image button "camera symbol" in the below of record information page|
 | Precondition| The user has a problem record |
 | Postcondition| The photo has been added to problem record |
-| Basic flow| 1. System prompts user to take a photo or upload a photo |
-|           | 2. User chooses take a photo |
-|           | 3. System camera is turned on |
-|           | 4. User takes a photo |
-|           | 5. User clicks the submit button |
+| Basic flow| 1. User click the image button "camera symbol" | 
+|           | 2. System prompts user to take a photo or upload a photo |
+|           | 3. User chooses take a photo |
+|           | 4. System camera is turned on |
+|           | 5. User takes a photo |
+|           | 6. User clicks the submit button |
 | Alternative flow| 1. System prompts user to take a photo or upload a photo  |
 |           | 2. User chooses upload a photo |
 |           | 3. System album is opened |
