@@ -42,6 +42,7 @@ _Assigned_
 A care provider add patient information to become patient’s assigned care provider.
 
 _Feedback_
+
 A care provider can add feedback to help patients with their health problem.
 
 
