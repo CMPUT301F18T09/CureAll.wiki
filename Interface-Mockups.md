@@ -117,7 +117,7 @@ This page shows care provider’s comments for some particular record.
 
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/view_patient_info.png)
 
-This page shows the patient's contact informatin 
+This page shows the patient's contact information 
 
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/detail_of_problem1.png)
 This page shows all details for one problem with a summary for each record. User has a chance to edit any detail for this problem. 
