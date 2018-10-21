@@ -39,10 +39,12 @@ _Body Location_
 A human body model display by paper-cut-doll model, saved with each record.
 
 _Assigned_ 	  
-A care provider add patient information to become patient’s assigned care provider.
+A care provider adds patient information to become patient’s assigned care provider.
 
-_Feedback_ 
+**_Feedback_** 
 A care provider can add feedback to help patients with their health problem.
+
+
 
 
 
