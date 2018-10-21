@@ -65,16 +65,16 @@ This is an app for patients to provide their health issues and evidence to seek 
 
 ****Problem****:
 
-A problem is created by a signed patient, and care provider can add feedback only for their assigned patient. 
+A problem is created by a signed patient only, and care provider can add feedback only for their assigned patient. 
 
 
 ****Feedback****:
 
 A feedback is written by care provider to his/her assigned patient’s problem. Any feedback can be viewed by both patients and care providers. A feedback specified by following:
 
-_Patient_: Patient can view feedback after his/her care provider written down feedback for his/her problem. Patient can not edit feedback.
+**_Patient_**: Patient can view feedback after his/her care provider written down feedback for his/her problem. Patient can not edit feedback.
 
-_Care provider_: care provider can write feedback for his/her patients’ problem after he/she made diagnosis. Care provider can edit feedback for his/her assigned patient’s problem any times.
+**_Care provider_**: care provider can write feedback for his/her patients’ problem after he/she made diagnosis. Care provider can edit feedback for his/her assigned patient’s problem any times.
 
 ****User:****
 
