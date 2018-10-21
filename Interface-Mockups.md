@@ -78,3 +78,11 @@ Press 1:shows the details for a problem. User can choose a record to view its de
 This page shows the details for a problem. User can choose a record to view its details. 
 press 1 view the detail of a record. press "add" add comment for this problem.
 
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/female_body_location.png)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/male_body_location.png)
+
+This pages shows paper-cut-out-doll view and user can pick anywhere on the graph to record their problem on the body.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/profile.png)
+
+This is the user profile page. User can view their user id, email address and phone number. Also, user can either synchronize changes or view a map of all records.
