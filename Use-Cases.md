@@ -758,20 +758,7 @@
 | Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="11.04.01">11.04.01</h4> |
-| Name |    body locations representation|
-| Participating Actors | patient |
-| Goal | a body-location photo and a point location on the photo can effectively identify the body locations required by patient   |
-| Trigger| when patient click "view body location" button |
-| Precondition| the patient can upload the body location photo under the requirement |
-| Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic flow| 1. User clicks the “view body location” button|
-| |2. System checks whether user has both two kinds of photos(body location photo and more specific photo to that body location photo )|
-| |3. If yes, System toasts that you have both photos for this records |
-| Alternative flow|3.1 If no, System reminds the user to upload the photos they need|
-| |3.2 System does not allow the user to view photos till he have both photos submitted|
-| Exception Flow|  |
-| Related| 02.04.01 |
+| TYPE     |
+|----------|
+| ID |
 |<img width=250/>|<img width=750/>|
