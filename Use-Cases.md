@@ -219,7 +219,7 @@
 | Trigger| User chooses to add a body location by click image button with the words "select body-location" in adding record page |
 | Precondition| The user has a problem record |
 | Postcondition| The body location has been added to problem record  |
-| Basic Flow| 1. User click select body location button|
+| Basic Flow| 1. User click select body location button and a gender|
 |           | 2. System shows a body graph |
 |           | 3. User clicks any part of body in the body graph |
 |           | 4. System checks if user clicked a valid location |
@@ -571,18 +571,20 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID | <h4 id="09.01.01">09.01.01</h4> <h4 id="09.01.02">09.01.02</h4> |
+| ID | <h4 id="09.01.01">09.01.01</h4> & <h4 id="09.01.02">09.01.02</h4> |
 | Name |  attach photographs to records(optional)|
 | Participating Actors | Patient |
 | Goal | no more than 12 photographs successfully attached to records |
-| Trigger| User clicks the image button with symbols “camera” or "album"  while adding his/her records|
+| Trigger| User clicks the button “Add photographs” while editing his/her records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 12 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
-| Basic Flow|1. User chooses from albums|
-| |2. System album is opened|
-| |3. User chooses a photo or more from albums|
-| |4. User then clicks the “confirm” button|
-| |5. The system saved this photographs to records |
+| Basic Flow| 1. User clicks the “add photograph” button|
+| |2. System gives a dialog ask, from album or camera|
+| |3. User chooses from albums|
+| |4. System album is opened|
+| |5. User chooses a photo or more from albums|
+| |6. User then clicks the “confirm” button|
+| |7. The system saved this photographs to records |
 | Alternative Flow| 1. User chooses to take a photo from camera |
 | |2. System camera is turned on|
 | |3. User takes a photo|
@@ -590,8 +592,8 @@
 | |5. The system saves the photographs for records|
 | Exception Flow| 1.1 User tries to add more than 12 photos|
 | |1.2 System sets the submit button disabled|
-| |4 User cancels adding|
-| |4.1 System returns to the former pages. The photos are not saved|
+| |6 User cancels adding|
+| |6.1 System returns to the former pages. The photos are not saved|
 | Related|  02.06.01 09.02.01 09.03.01 |
 |<img width=250/>|<img width=750/>|
 
@@ -602,12 +604,11 @@
 | Name |  view attached photographs |
 | Participating Actors | Patient or Care provider |
 | Goal | Patient and Care provider are able to view attached photographs for a record |
-| Trigger| Patient and Care provider can click the image button with a word "R" from a record |
+| Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
 | Precondition| Patient and Care provider have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
-| Basic Flow| 1. User clicks the image button "R"|
-| |2. System turns to a new page with record information|
-| |2. System shows the attached photographs of the records |
+| Basic Flow| 1. User clicks the button “view photograph”|
+| |2. System shows the attached photographs of the records|
 | |3. User can scroll up or down to see more photographs |
 | Exception Flow| 1. There is no photo under this record |
 | |1.1 Give a toast to remind the user there's no photo to be shown|
@@ -620,10 +621,10 @@
 | Name |    Max attached photograph size   |
 | Participating Actors |sys admin |
 | Goal | All uploaded photographs should have size that under 65536 bytes |
-| Trigger| when patient is adding the photograph by click image button with symbols "camera" or "album" |
+| Trigger| when patient is adding the photograph by click “add photograph” button |
 | Precondition| patient has access to add photographs to a record |
 | Postcondition| The photograph that under a size, 65536 bytes can be successfully added |
-| Basic Flow| 1. User click the image button "camera" or “album”|
+| Basic Flow| 1. User click the button “add photograph” or “take photo”|
 | |2. System opens album or turns on camera|
 | |3. User choose take a photo from either camera or albums|
 | |4. User click the submit button|
@@ -639,10 +640,10 @@
 | Name |    specify geo-location|
 | Participating Actors | patient |
 | Goal | patient can successfully specify a geo location on a map for a record |
-| Trigger| patient clicks the image button with a symbol "location" while adding a record |
+| Trigger| patient clicks the button like “choose a location” while editing or adding a record |
 | Precondition| patient could add or edit a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
-| Basic Flow| 1. User clicks the image button "location"|
+| Basic Flow| 1. User clicks the “choose location” button|
 | |2. System turns a map on|
 | |3. User chooses a location from the map|
 | |4. User clicks the “confirm” button|
@@ -661,10 +662,10 @@
 | Name |    view geo-location   |
 | Participating Actors |patient or care provider |
 | Goal | User can view any geo-location for a record, on a map |
-| Trigger|  User clicks the image button symbolized as a "map" in record detail page|
+| Trigger|  User clicks the button such as “view location”|
 | Precondition| patient can edit the existing records, care provider can view patient’s record |
 | Postcondition| the geo-location can be successfully presented |
-| Basic Flow| 1. User clicks the image button "map"|
+| Basic Flow| 1. User clicks the button “view location
 | |2. System presents a series of geo-location that has been saved for a record  |
 | Exception Flow| 1.1 No records was saved for this problem|
 ||1.2 System gives a alert toast|
