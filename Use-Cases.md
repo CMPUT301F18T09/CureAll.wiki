@@ -758,7 +758,11 @@
 | Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
-| TYPE     |
+| WOW   |
 |----------|
-| ID |
+| 1.|
+| 2.|
+| 3.|
+| 4.|
+| 5.|
 |<img width=250/>|<img width=750/>|
