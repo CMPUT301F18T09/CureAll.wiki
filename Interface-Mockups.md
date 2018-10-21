@@ -1,2 +1,80 @@
 To view the graph clearly, please zoom your browser or download the graph.
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/master/mockup.png)
+
+The description of each single graph
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/log%20in.png)
+
+Log in: This is the user login page. User can choose either sign up for a new account or log in with an existing account. For either case, user is able to continue as a patient or a care provider.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/Patient.png)
+
+Patient: This is the patient sign up page. User needs to enter a unique username which comes up with a password, and then enters the exact same password again for confirmation. 
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/Doctor.png)
+
+Doctor : This is the care provider sign up page. User needs to enter a unique username which comes up with a password, and then enters the exact same password again for confirmation. 
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/login_page.png)
+
+Login page: This is the login page. User needs to enter matched username and password to login the system.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/login_as_patient.png)
+
+Login as patient: This is the main page for patient. In this page, user can view all problems with titles, dates and the number of records. In this page, user is able to active the following function: view profile, search for records, add a new problem, view a problem, delete a problem.
+Press 1: This is the user profile page. User can view their user id, email address and phone number. Also, user can either synchronize changes or view a map of all records
+Press 2: This the user search page. User can search by body-location, set of keywords or geo-location.
+Press 3: This is the problem adding page. In this page, user can create a new problem with a title(<=30 characters), a description(<= 300 characters), and a timestamp. If user do not choose, the system time will apply.
+Press 4: This pages shows all details for one problem with a summary for each records. User has a chance to edit any detail for this problem. User can also active the following functions: view records, view slideshow and add a new records to this problem.
+Press 5: This is the toast message to be displayed after deleting any records.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/addnewproblem.png)
+
+ This is the problem adding page. In this page, user can create a new problem with a title(<=30 characters), a description(<= 300 characters), and a timestamp. If user do not choose, the system time will apply.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/a_map_of_all_records.png)
+
+view a map of all records
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/add_new_record.png)
+
+This is the main page of the problem records. In this page, user is able to add one or more of the following: Title, comment, body location, geography location, timestamp, photos.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/add_normal_photo.png)
+
+This page shows the photos in system ablum. User can select some photos which will be added to a record.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/animating.png)
+
+This page animates photos of a problem in time order. 
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/body_location_photo.png)
+
+User have to add front/back photos. 
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_add_comment.png)
+
+This page prompts user to write comment. Comment message will be saved by click save button.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_add_patient.png)
+
+This page prompts care provider to add a patient by username.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_main_pagee.png)
+
+This is the main page for care provider. A list of added patients is displayed on the screen. User can choose a patient to view problems, search for a problem record, add a patient and view all records’ geolocation. press 2 show the patient's contact information. press 5 shows all record locations of a patient. press 6 shows a list of problem for a patient. press 3 search for a problem record. press 4 add a new patient.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_view_record_detail.png)
+
+This page shows all details of a record.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_view_single_patient.png)
+
+This page shows a list of problem for a patient. User can choose one problem to view.
+Press 1:shows the details for a problem. User can choose a record to view its details.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_view_signle_problem.png)
+
+This page shows the details for a problem. User can choose a record to view its details. 
+press 1 view the detail of a record. press "add" add comment for this problem.
+
