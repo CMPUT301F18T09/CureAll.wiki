@@ -91,7 +91,7 @@
 |           | 2. System shows the list of problems|
 | Exception Flow| 1. User hasn't created any problems yet |
 |               | 1.1 Give a toast to remind that there doesn't exist any problem|
-| Related|  |
+| Related| 01.01.01/01.01.02/01.01.03 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -111,7 +111,7 @@
 |           | 6. System jump back to the problem viewing page |
 | Exception Flow| 5. Missing/Incorrect title/description |
 |               | 5.1 Same as use case 1|
-| Related|  |
+| Related| 01.01.01/01.01.02/01.01.03 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -131,7 +131,7 @@
 |               | 1.1 The delete option is disabled|
 |               | 3. User canceled deleting |
 |               | 3.1 Go back to the list of problems and nothing has been changed |
-| Related|  |
+| Related| 01.01.01/01.01.02/01.01.03 01.02.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -150,7 +150,7 @@
 |           | 5. System adds new record to this problem |
 | Exception Flow| 4. User cancels adding |
 |               | 4.1 Go back to the list of problems and nothing has been changed |
-| Related|  |
+| Related| 01.02.01 02.01.01 02.03.01 02.04.01 02.05.01 |
 |<img width=250/>|<img width=750/>|
 
 
@@ -170,7 +170,7 @@
 |           | 3. System shows its title, description, and all relative records in order |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  
+| Related|  01.05.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -187,7 +187,7 @@
 |           | 3. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  
+| Related|  01.05.01 |
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -205,7 +205,7 @@
 |           | 4. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  
+| Related|  01.05.01|
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
@@ -226,7 +226,7 @@
 |                         |  3.1 go to 2 |
 |                         |  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
-| Related|  
+| Related|  01.05.01|
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
