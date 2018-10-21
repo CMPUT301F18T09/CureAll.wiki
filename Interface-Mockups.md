@@ -1,1 +1,1 @@
-![](https://drive.google.com/drive/my-drive)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/master/ui_design.png)
