@@ -183,9 +183,9 @@
 | Precondition| The user has a account |
 | Postcondition| The problem record has been added to user profile |
 | Basic Flow| 1. User click the image button "adding symbol" at right downward corner of problem editing page |
-| | 2. System brings the user to a new page about record information|
-|           | 2. User enters some informations for record |
-|           | 3. User clicks the submit button |
+|           | 2. System brings the user to a new page about record information|
+|           | 3. User enters some informations for record |
+|           | 4. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
 | Related|  01.05.01 |
