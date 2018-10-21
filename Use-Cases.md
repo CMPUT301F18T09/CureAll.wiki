@@ -585,7 +585,7 @@
 | |5. User chooses a photo or more from albums|
 | |6. User then clicks the “confirm” button|
 | |7. The system saved this photographs to records |
-| Alternative flow| 1. User chooses to take a photo from camera |
+| Alternative Flow| 1. User chooses to take a photo from camera |
 | |2. System camera is turned on|
 | |3. User takes a photo|
 | |4. User clicks the submit button|
@@ -741,7 +741,7 @@
 | |5. User clicks the confirm button|
 | |6. System saves that photo as reference of body location for the record|
 | |7. User can choose to add one more photo by redo the whole process|
-| Alternative flow| 1. User chooses to take a photo|
+| Alternative Flow| 1. User chooses to take a photo|
 | |2. User takes a photo from camera|
 | |3. User clicks the confirm button|
 | |4. System saves that photo as reference of body location for the record |
@@ -761,7 +761,7 @@
 | Basic Flow| 1. User clicks the “view body location” button|
 | |2. System checks whether user has both two kinds of photos(body location photo and more specific photo to that body location photo )|
 | |3. If yes, System toasts that you have both photos for this records |
-| Alternative flow|3.1 If no, System reminds the user to upload the photos they need|
+| Alternative Flow|3.1 If no, System reminds the user to upload the photos they need|
 | |3.2 System does not allow the user to view photos till he have both photos submitted|
 | Exception Flow|  |
 | Related| 02.04.01 |
