@@ -160,6 +160,7 @@ ACTIONS
 * Look geolocation: In “Care provider chose patient View”, Click location pin button to open a map that recorded all records location about selected patient.
 	
  
+_** license**_
 
 CMPUT301F18T09/CureAll is licensed under the
 Apache License 2.0
