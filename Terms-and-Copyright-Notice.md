@@ -24,7 +24,7 @@ A health issue that a patient can create.
 A statement that describes the brief information about problem. 
 
 **_Record_** 
-The information can be used to provide more details to a problem.
+ The information can be used to provide more details to a problem.
 
 **_comments_**      
 A detailed interpretation of each record.
@@ -36,13 +36,13 @@ A photo can be upload from album or taken from camera, saved with each record.
 A geographical location display by map and/or detailed address, saved with each record.
 
 **_Body Location_** 
-A human body model display by paper-cut-doll model, saved with each record.
+ A human body model display by paper-cut-doll model, saved with each record.
 
 **_Assigned_** 	  
 A care provider adds patient information to become patient’s assigned care provider.
 
 **_Feedback_** 
-A care provider can add feedback to help patients with their health problem.
+ A care provider can add feedback to help patients with their health problem.
 
 
 
