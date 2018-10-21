@@ -66,7 +66,7 @@ This is the main page for care provider. A list of added patients is displayed o
 
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_view_record_detail.png)
 
-This page shows all details of a record.
+This page shows all details for a record.
 
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/doctor_view_single_patient.png)
 
@@ -86,3 +86,33 @@ This pages shows paper-cut-out-doll view and user can pick anywhere on the graph
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/profile.png)
 
 This is the user profile page. User can view their user id, email address and phone number. Also, user can either synchronize changes or view a map of all records.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/record_detail.png)
+
+This page is a review pages. this page will show up all details for selected record.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/search_by_keywords.png)
+
+This page prompts user to enter one or multiple keywords for searching
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/search_type.png)
+
+This page prompts user to select search type.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/select_geo-location.png)
+
+This page prompts user to select the geo-location of searching.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/show_search_result.png)
+
+This is the results searching page. In this page, all results are displayed by previous searching. The results are sorted by relevance and time. 
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/take_new_photo.png)
+
+This page shows the view of system camera. User can take a photo which will be added to a record.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/view_doctor_comment.png)
+
+This page shows care provider’s comments for some particular record.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/view_patient_info.png)
