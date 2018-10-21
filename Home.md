@@ -6,6 +6,7 @@ Welcome to the CureAll wiki!
 * Xianhang Li
 * Fangpei Chen
 * lanfang Zhang
+
 Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301F18T09/CureAll/wiki/Use-Cases)
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T09/CureAll/wiki/Interface-Mockups)
