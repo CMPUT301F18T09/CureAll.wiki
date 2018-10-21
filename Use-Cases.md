@@ -182,25 +182,30 @@
 | Trigger| User chooses to add a record |
 | Precondition| The user has a account |
 | Postcondition| The problem record has been added to user profile |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
+| Basic flow| 1. System shows all options that can be added to the problem record |
+|           | 2. User enters some informations for record |
+|           | 3. User clicks the submit button |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+| Related|  
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.03.01">02.03.01</h4> |
-| Name |    centered   |
-| Participating Actors | right-aligned |
-| Goal | right-aligned |
-| Trigger|  |
-| Precondition|  |
-| Postcondition|  |
-| Basic flow|  |
-| Alternative flow| |
-| Exception Flow|  |
-| Related|  |
+| Name |    Geo-location for Records   |
+| Participating Actors | Patient |
+| Goal | To add a geography location to records |
+| Trigger| User chooses to add a geography location |
+| Precondition| The user has a problem record |
+| Postcondition| The geography location has been added to problem record  |
+| Basic flow| 1. System shows a map |
+|           | 2. User clicks any location on the map |
+|           | 3. System shows where did the user click |
+|           | 4. User clicks the submit button |
+| Exception Flow|  - User clicks the cancel button |
+|                         |       System returns the previous activity without saving |
+| Related|  
 |<img width=250/>|<img width=750/>|
 
 | TYPE     |    DESCRIPTION|
