@@ -65,7 +65,7 @@
 | Name |  Problems Recording   |
 | Participating Actors | Patient  |
 | Goal | Add a problem that denoted with a title, date started, and a brief description |
-| Trigger| User chooses to create a problem |
+| Trigger| User chooses to create a problem by click the image button"add" |
 | Precondition| The user has an account and has completed the title and description |
 | Postcondition| The problem has been added to the list of problems |
 | Basic flow| 1. System prompts for title, date started, and description|
@@ -84,10 +84,10 @@
 | Name |    Listview of Problems   |
 | Participating Actors | Patients |
 | Goal | User is able to view the problems with their titles, dates, and number of records  |
-| Trigger| User chooses to view the records |
+| Trigger| User logins in and can view a set of problems |
 | Precondition| User has an account |
 | Postcondition| System shows the list of problems |
-| Basic flow| 1. User click the show button|
+| Basic flow| 1. User logins in |
 |           | 2. System shows the list of problems|
 | Exception Flow| 1. User hasn't created any problems yet |
 |               | 1.1 Give a toast to remind that there doesn't exist any problem|
