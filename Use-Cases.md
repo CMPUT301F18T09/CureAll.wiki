@@ -308,9 +308,10 @@
 | Trigger| User chooses to add a timestamp by click the image button "clock symbol" |
 | Precondition| The user has a problem record |
 | Postcondition| The timestamp has been added to record |
-| Basic Flow| 1. System shows a clock |
-|           | 2. User chooses a time on the clock |
-|           | 3. User clicks the submit button |
+| Basic Flow| 1. User click image button with symbol "clock" |
+|           | 2. System shows a clock |
+|           | 3. User chooses a time on the clock |
+|           | 4. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
 | Related| 02.01.01 |
@@ -344,7 +345,8 @@
 | Trigger| User chooses to show photo flow by click the image button "play symbol" |
 | Precondition| The user has a problem record and the record has at least one photo|
 | Postcondition| A slideshow are displayed |
-| Basic Flow| 1. System shows the first photo |
+| Basic Flow| 1. User click the image button with a symbol "play"|
+|                 | 1. System shows the first photo |
 |                 | 2. System pauses for one second |
 |                 | 3. System shows the next photo if possible |
 |                 | 4. System pauses for one second |
