@@ -100,12 +100,12 @@
 | Name |    Problems Editing   |
 | Participating Actors | Patients |
 | Goal | User is able to edit the details for any one of his/her problems|
-| Trigger| User chooses to edit one of the problems |
+| Trigger| User chooses to edit one of the problems by click the image buttons in the middle of each listview |
 | Precondition| User has existing problem to be edited |
 | Postcondition| The chosen problem has been updated |
 | Basic flow| 1. User selects the problem that to be edited |
 |           | 2. User clicks the edit button |
-|           | 3. System jumps to the problems creating page with all old details filled in |
+|           | 3. System jumps to the problems editing page with all old details filled in |
 |           | 4. User edits details |
 |           | 5. User clicks the submit button |
 |           | 6. System jump back to the problem viewing page |
@@ -120,13 +120,12 @@
 | Name |    Problems Deleting   |
 | Participating Actors | Patients|
 | Goal | User is able to delete a problem which belongs to him/her|
-| Trigger| User select a problem and confirm deleting |
+| Trigger| User click the image button "a recycle symbol" beside a problem |
 | Precondition| The problem exists and belongs to this user|
 | Postcondition| The target problem has been deleted from list and all records of this problem have been deleted as well|
-| Basic flow| 1. User clicks a problem |
-|           | 2. User clicks delete option |
-|           | 3. User confirms deleting |
-|           | 4. System removes this problem and its records |
+| Basic flow| 1. User clicks delete button beside a problem on a listview|
+|           | 2. User confirms deleting |
+|           | 3. System removes this problem and its records |
 | Exception Flow| 1. The problem does not belong to the user |
 |               | 1.1 The delete option is disabled|
 |               | 3. User canceled deleting |
@@ -140,11 +139,11 @@
 | Name |    Adding records to Problem   |
 | Participating Actors | Patients|
 | Goal | User is able to add records to a problem|
-| Trigger| User clicks adding record while selecting a problem which belongs to him/her |
+| Trigger| User clicks the image button "adding symbol" in an editing problem page|
 | Precondition| The problem exists and belongs to this user |
 | Postcondition| Record(s) has been added to the selecting problem |
-| Basic flow| 1. User selects a problem which belongs to him/her |
-|           | 2. User chooses the record adding option |
+| Basic flow| 1. User select and edit a problem from problem listview |
+|           | 2. User chooses the record adding buttton |
 |           | 3. System jumps to the record adding page |
 |           | 4. User fills in the adding form and submit |
 |           | 5. System adds new record to this problem |
