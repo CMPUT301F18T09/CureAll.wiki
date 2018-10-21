@@ -65,7 +65,7 @@
 | Name |  Problems Recording   |
 | Participating Actors | Patient  |
 | Goal | Add a problem that denoted with a title, date started, and a brief description |
-| Trigger| User chooses to create a problem by click the image button"add" |
+| Trigger| User chooses to create a problem by click the image button "adding symbol" after the patient logins in  |
 | Precondition| The user has an account and has completed the title and description |
 | Postcondition| The problem has been added to the list of problems |
 | Basic flow| 1. System prompts for title, date started, and description|
@@ -100,7 +100,7 @@
 | Name |    Problems Editing   |
 | Participating Actors | Patients |
 | Goal | User is able to edit the details for any one of his/her problems|
-| Trigger| User chooses to edit one of the problems by click the image buttons in the middle of each listview |
+| Trigger| User chooses to edit one of the problems by click the image buttons “document symbol” in the middle of each listview |
 | Precondition| User has existing problem to be edited |
 | Postcondition| The chosen problem has been updated |
 | Basic flow| 1. User selects the problem that to be edited |
@@ -161,12 +161,13 @@
 | Name |    Records Viewing   |
 | Participating Actors | Patient; Care provider |
 | Goal | To view all records for a specific problem|
-| Trigger| User chooses to view records of a problem |
+| Trigger| User select a problem from problem listview|
 | Precondition| The user has a account and some valid problem |
 | Postcondition| A list of records has been displayed |
-| Basic flow| 1. System shows all a list of problems  |
-|           | 2. User chooses a problems |
-|           | 3. System shows its title, description, and all relative records in order |
+| Basic flow | 1.User select a problem from problem listview page|
+| | 2. System shows all a list of problems  |
+|           | 3. User chooses a problems |
+|           | 4. System shows its title, description, and all relative records in order |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
 | Related|  01.05.01 |
@@ -178,10 +179,11 @@
 | Name |    Records Adding   |
 | Participating Actors | Patient |
 | Goal | To add problem record to user profile |
-| Trigger| User chooses to add a record |
+| Trigger| User chooses to add a record by click image button "adding symbol" |
 | Precondition| The user has a account |
 | Postcondition| The problem record has been added to user profile |
-| Basic flow| 1. System shows all options that can be added to the problem record |
+| Basic flow| 1. User click the image button "adding symbol" at right downward corner of problem editing page |
+| | 2. System brings the user to a new page about record information|
 |           | 2. User enters some informations for record |
 |           | 3. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
