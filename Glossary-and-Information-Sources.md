@@ -10,11 +10,11 @@ Our app is used to provide a platform for both patients who require health advic
 |Body location|A human body model display by paper-cut-doll model, saved with each record.|
 |User|A user can be either a patient or care provider who has a registered account.|
 |Account|Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app.|
-|profile|A storage of a username and other information that can be connected to a User.|
+|Profile|A storage of a username and other information that can be connected to a User.|
 |Problem|A health issue that a patient can create.|
 |Record|The information can be used to provide more details to a problem.|
 |Description|A statement that describes the brief information about problem.|
-|comments|A detailed interpretation of each record.|
+|Comments|A detailed interpretation of each record.|
 |Photo|A photo can be upload from album or taken from camera, saved with each record.|
 |Assigned|A care provider adds patient information to become patient’s assigned care provider.|
 |Feedback|A care provider can adds feedback to help patients with their health problem.|
