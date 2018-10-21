@@ -361,7 +361,7 @@
 | Name |    Profile for Patients   |
 | Participating Actors | Patient|
 | Goal | User can have a profile with a unique userid and contact infomation|
-| Trigger| User clicks his/her profile |
+| Trigger| User clicks patient profile button after they logins |
 | Precondition| User has an account |
 | Postcondition| User's profile has been shown|
 | Basic Flow| 1. User clicks profile button |
