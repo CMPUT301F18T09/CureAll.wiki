@@ -15,6 +15,7 @@ A user can be either a patient or care provider who has a registered account.
 A user who is seeking help for their health problem.
 
 **_Care provider_** 
+
 A user who is able to provide diagnosis feedback based on patient’s problem records.
 
 **_Problem_**	  
@@ -24,7 +25,8 @@ A health issue that a patient can create.
 A statement that describes the brief information about problem. 
 
 **_Record_** 
- The information can be used to provide more details to a problem.
+
+The information can be used to provide more details to a problem.
 
 **_comments_**      
 A detailed interpretation of each record.
@@ -38,22 +40,20 @@ A geographical location display by map and/or detailed address, saved with each 
 
 **_Body Location_** 
 
- A human body model display by paper-cut-doll model, saved with each record.
+A human body model display by paper-cut-doll model, saved with each record.
 
 **_Assigned_** 	  
 A care provider adds patient information to become patient’s assigned care provider.
 
 **_Feedback_** 
+
 A care provider can adds feedback to help patients with their health problem.
 
-
-
-
-
-
-
-
-
+`
+`
+`
+`
+`
 
 ------**The generalized rules and key terms are listed below:**------
 
