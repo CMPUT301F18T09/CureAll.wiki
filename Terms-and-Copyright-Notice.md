@@ -23,13 +23,13 @@ A health issue that a patient can create.
 _Description_     
 A statement that describe the brief information about problem. 
 
-_Record	  _
+_Record_
 The information can be used to provide more details to a problem.
 
-_comments      _
+_comments_
 A detailed interpretation of each record.
 
-_Photo 	  _
+_Photo_
 A photo can be upload from album or taken from camera, saved with each records.
 
 _GeoLocation_ 
