@@ -26,6 +26,9 @@
 
 
 ## October 29 - November 4
+- Tackles riskier tasks
+	- Taking consistent photos is considered hard to be implemented, so it is neccesary to discuss it one week advance
+	- Photo may need to be encrypted in ordr to ensure user's privacy, so it should be discussed during meeting
 - UI Design
 	- Record 
 	- RecordDetail 
@@ -48,6 +51,8 @@
 		- US 02.10.01
 	
 ## November 5- November 11 
+- Tackles riskier tasks
+	- Picking specific body location is considered hard to be implmented, so it it necessary to discuss it during meeting
 - UI Design
 	- BodyLocation Picking
 	- FrontBackPhoto taking
@@ -64,6 +69,8 @@
 		- US 04.01.01
 	
 ## November 12 - November 18
+- Tackles riskier tasks
+	- Geo-location search and Body-location search can produce some unexpected exceptions, discuss them during meeting
 - UI Design
 	- Geo-location Searching
 	- Body-location Searching
