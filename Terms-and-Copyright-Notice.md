@@ -1,19 +1,33 @@
 Our app is used to provide a platform for both patients who require health advice and care providers who provide professional health service. The user cases and UI are originally designed by CMPUT301F18T09 after we studied several successful applications such as Google search and Airbnb. 
 
 | Terms    |    Definition |
+
 |Account 	  |Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app|
+
 |profile		  |A storage of a username and other information that can be connected to a User.|
+
 |User     	  |A user can be either a patient or care provider who has a registered account.|
+
 |Patient 	  |A user who is seeking for help for their health problem.|
+
 |Care provider |A user who is able to provide diagnosis feedback based on patient’s problem records.|
+
 |Problem	  |A health issue that a patient can create.|
+
 |description     |A statement that describe the brief information about problem. |
+
 |Record	  |The information can be used to provide more details to a problem.|
+
 |comments      |A detailed interpretation of each record.|
+
 |Photo 	  |A photo can be upload from album or taken from camera, saved with each records.|
+
 |GeoLocation  |A geographical location display by map and/or detailed address, saved with each records.|
+
 |Body Location|A human body model display by paper-cut-doll model, saved with each records.|
+
 |assigned 	  |A care provider add patient information to become patient’s assigned care provider.|
+
 |Feedback       |A care provider can add feedback to help patients with their health problem.|
 
 
