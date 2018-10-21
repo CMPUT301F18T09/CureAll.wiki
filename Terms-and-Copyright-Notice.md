@@ -33,9 +33,11 @@ A detailed interpretation of each record.
 A photo can be upload from album or taken from camera, saved with each record.
 
 **_GeoLocation_** 
+
 A geographical location display by map and/or detailed address, saved with each record.
 
 **_Body Location_** 
+
  A human body model display by paper-cut-doll model, saved with each record.
 
 **_Assigned_** 	  
