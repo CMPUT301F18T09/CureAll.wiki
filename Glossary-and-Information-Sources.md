@@ -5,7 +5,9 @@ Our app is used to provide a platform for both patients who require health advic
 **_Account_** 	  
 Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app
 
-| _Account_|  |
+| Name |    Glossary |
+|----------|-------------|
+| Account|    Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app   |
 |<img width=250/>|<img width=750/>|
 
 **_profile_**		  
