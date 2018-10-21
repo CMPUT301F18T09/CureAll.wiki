@@ -197,13 +197,14 @@
 | Name |    Geo-location for Records   |
 | Participating Actors | Patient |
 | Goal | To add a geography location to records |
-| Trigger| User chooses to add a geography location |
+| Trigger| User chooses to add a geography location by click image button "locate symbol" at below of record information page |
 | Precondition| The user has a problem record |
 | Postcondition| The geography location has been added to problem record  |
-| Basic flow| 1. System shows a map |
-|           | 2. User clicks any location on the map |
-|           | 3. System shows where did the user click |
-|           | 4. User clicks the submit button |
+| Basic flow| 1. User click the image button "locate symbol"|
+|           | 2. System shows a map |
+|           | 3. User clicks any location on the map |
+|           | 4. System shows where did the user click |
+|           | 5. User clicks the submit button |
 | Exception Flow|  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
 | Related|  01.05.01|
@@ -215,16 +216,17 @@
 | Name |    Body Location for Record   |
 | Participating Actors | Patient |
 | Goal | To add a body location to records |
-| Trigger| User chooses to add a body location |
+| Trigger| User chooses to add a body location by click image button with the words "select body-location" |
 | Precondition| The user has a problem record |
 | Postcondition| The body location has been added to problem record  |
-| Basic flow| 1. System shows a body graph |
-|           | 2. User clicks any part of body in the body graph |
-|           | 3. System checks if user clicked a valid location |
-|           | 4. System shows which part did the user click |
-|           | 5. User clicks the submit button |
-| Exception Flow| 3. User clicks outside of the body graph |
-|                         |  3.1 go to 2 |
+| Basic flow| 1. User click select body location button|
+|           | 2. System shows a body graph |
+|           | 3. User clicks any part of body in the body graph |
+|           | 4. System checks if user clicked a valid location |
+|           | 5. System shows which part did the user click |
+|           | 6. User clicks the submit button |
+| Exception Flow| 4. User clicks outside of the body graph |
+|                         |  4.1 go to 2 |
 |                         |  - User clicks the cancel button |
 |                         |       System returns the previous activity without saving |
 | Related|  01.05.01|
