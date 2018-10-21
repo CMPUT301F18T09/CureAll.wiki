@@ -21,12 +21,6 @@ Our app is used to provide a platform for both patients who require health advic
 |<img width=250/>|<img width=750/>|
 
 
-`
-`
-`
-`
-`
-
 ------**The generalized rules and key terms are listed below:**------
 
 
