@@ -386,15 +386,15 @@
 | Trigger| Click the Profile button  |
 | Precondition| Patient has an completed profile with completed profile |
 | Postcondition| Contact information has been updated |
-| Basic Flow | 3. Patient click “Edit my contact information”   |
-|	| 4. System switches to “Edit Contact Information” page	|
-|	| 5. System listes phone number textEditor and email address textEditor	|
-|	| 6. Patient enters new phone number or email address	|
-|	| 7. Patient submits new phone number or email address 	|
-|           | 8. System update contact information	|
-| Exceptions	| 4. Wrong form of Phone Number (not exactly 10 characters long) Wrong form of Email address (Does not contain "@*.*")   |
-|               	| 4.1 System promotes patient that the entered contact information is invalid  |
-|		| 4.2 Goto 4
+| Basic Flow | 1. Patient click “Edit my contact information”   |
+|	| 2. System switches to “Edit Contact Information” page	|
+|	| 3. System listes phone number textEditor and email address textEditor	|
+|	| 4. Patient enters new phone number or email address	|
+|	| 5. Patient submits new phone number or email address 	|
+|   | 6. System update contact information	|
+| Exceptions	| 5. Wrong form of Phone Number (not exactly 10 characters long) or wrong form of Email address (Does not contain "@*.*")   |
+|               	| 5.1 System promotes patient that the entered contact information is invalid  |
+|		| 4.2 Goto 3
 | Related|  03.01.01/03.01.02/03.01.03|
 |<img width=250/>|<img width=750/>|
 
