@@ -383,7 +383,7 @@
 | Name |  Contact Info. Editing |
 | Participating Actors | Patient |
 | Goal | Edit an existing patient's personal contact information, including phone number and email address |
-| Trigger| Click the Profile button  |
+| Trigger| User Click the Profile button  |
 | Precondition| Patient has an completed profile with completed profile |
 | Postcondition| Contact information has been updated |
 | Basic Flow | 1. Patient click “Edit my contact information”   |
@@ -404,7 +404,7 @@
 | Name |  Check Contact Info. via Username |
 | Participating Actors | Patient or Provider |
 | Goal | Display the contact information of an shown username  |
-| Trigger|  Patient or Provider clicks an shown username  |
+| Trigger|  User clicks an shown username  |
 | Precondition| The contact information related to the username is completed (including valid phone number and email address) |
 | Postcondition| Contact information of the shown username displayed  |
 | Basic Flow	  | 1. Patient or Provider clicks an shown username   |
@@ -420,7 +420,7 @@
 | Name |    Keyword Searching   |
 | Participating Actors | Patient or Provider |
 | Goal |Patient or Provider finds all records which contains all the keywords|
-| Trigger| Patient or Provider clicks Search button	|
+| Trigger| User clicks Search button	|
 | Precondition|  Patient or Provider would like to search records by keywords	|
 | Postcondition| On success, searched results displayed  |
 | Basic Flow| 1.  Patient or Provider selects  “Keyword Search” sub-option     	|
@@ -442,7 +442,7 @@
 | Name |    Location Searching   |
 | Participating Actors | Patient and Provider|
 | Goal | Patient or Provider finds all records which  near the chosen body location / geo-location |
-| Trigger|  Patient or Provider Clicks Search button |
+| Trigger| User Clicks Search button |
 | Precondition	|  1.Patient or Provider would like to search records by geo-location / body  geo-location |
 |             	| 2.The GPS service is enabled					|
 | Postcondition| On success,  searched results displayed 				|
@@ -469,7 +469,7 @@
 | Name |    Listview of Patients   |
 | Participating Actors | Provider |
 | Goal | View assigned patients |
-| Trigger| Log in as Provider |
+| Trigger| User Logs in as Provider |
 | Precondition	| 1. The identify of user is Provider 			|
 |		| 2. Provider would like to check assigned patients	|
 | Postcondition| 1. Display all assigned patients 			|	
@@ -483,7 +483,7 @@
 | Name |   Patients Adding  |
 | Participating Actors | Provider |
 | Goal | Add patient  |
-| Trigger| Click Add button |
+| Trigger| User Clicks Add button |
 | Precondition	| 1. The identify of current user is “Provider” 	|
 |		| 2. There is a patient request to be added	| 
 | Postcondition| On success, a patient is added to patient list |
@@ -508,7 +508,7 @@
 | Name |   Problem Browsing |
 | Participating Actors | Provider |
 | Goal | System shows a list of problems for nay selected patient |
-| Trigger|  Click a patient   |
+| Trigger| User Clicks a patient   |
 | Precondition		| 1.The identify of current user is “Provider” 	|
 |					| 2. The patient list is not empty				|
 | Postcondition| Display the problems of a selected patient |
@@ -524,7 +524,7 @@
 | Name |   Comment Records Adding  |
 | Participating Actors | Provider |
 | Goal | Add comment records  | 
-| Trigger|  Click assigned patient's problem   |
+| Trigger|  User Clicks assigned patient's problem   |
 | Precondition	| 1. The identify of current user is “Provider” |
 |				| 2. The patient has at least one problem		|
 | Postcondition| A new comment record has been successfully added to the problem  |
@@ -603,9 +603,9 @@
 | ID |  <h4 id="09.02.01">09.02.01</h4> |
 | Name |  view attached photographs |
 | Participating Actors | Patient or Care provider |
-| Goal | Patient and Care provider are able to view attached photographs for a record |
-| Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
-| Precondition| Patient and Care provider have access to add photographs to records  |
+| Goal | Users are able to view attached photographs for a record |
+| Trigger| Users can click the button “view photograph” inside the record information page|
+| Precondition| Users have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
 | Basic Flow| 1. User clicks the button “view photograph”|
 | |2. System shows the attached photographs of the records|
@@ -621,8 +621,8 @@
 | Name |    Max attached photograph size   |
 | Participating Actors |sys admin |
 | Goal | All uploaded photographs should have size that under 65536 bytes |
-| Trigger| when patient is adding the photograph by click “add photograph” button |
-| Precondition| patient has access to add photographs to a record |
+| Trigger| when User is adding the photograph by click “add photograph” button |
+| Precondition| User has access to add photographs to a record |
 | Postcondition| The photograph that under a size, 65536 bytes can be successfully added |
 | Basic Flow| 1. User click the button “add photograph” or “take photo”|
 | |2. System opens album or turns on camera|
@@ -640,7 +640,7 @@
 | Name |    specify geo-location|
 | Participating Actors | patient |
 | Goal | patient can successfully specify a geo location on a map for a record |
-| Trigger| patient clicks the button like “choose a location” while editing or adding a record |
+| Trigger| User clicks the button like “choose a location” while editing or adding a record |
 | Precondition| patient could add or edit a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
 | Basic Flow| 1. User clicks the “choose location” button|
@@ -663,7 +663,7 @@
 | Participating Actors |patient or care provider |
 | Goal | User can view any geo-location for a record, on a map |
 | Trigger|  User clicks the button such as “view location”|
-| Precondition| patient can edit the existing records, care provider can view patient’s record |
+| Precondition| User can edit the existing records, care provider can view patient’s record |
 | Postcondition| the geo-location can be successfully presented |
 | Basic Flow| 1. User clicks the button “view location
 | |2. System presents a series of geo-location that has been saved for a record  |
@@ -696,7 +696,7 @@
 | Name |   upload front and back body-location photos  |
 | Participating Actors | patient |
 | Goal | User can upload front and back body-location photos |
-| Trigger| patient clicks the "add body location" button when patient is adding or editing his records|
+| Trigger| User clicks the "add body location" button when patient is adding or editing his records|
 | Precondition| patient can add or edit his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
 | Basic Flow| 1. User clicks the button “add body location”|
