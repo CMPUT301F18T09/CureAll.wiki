@@ -575,16 +575,14 @@
 | Name |  attach photographs to records(optional)|
 | Participating Actors | Patient |
 | Goal | no more than 12 photographs successfully attached to records |
-| Trigger| User clicks the button “Add photographs” while editing his/her records|
+| Trigger| User clicks the image button "camera" or "album" while editing or adding his/her records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 12 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
-| Basic Flow| 1. User clicks the “add photograph” button|
-| |2. System gives a dialog ask, from album or camera|
-| |3. User chooses from albums|
-| |4. System album is opened|
-| |5. User chooses a photo or more from albums|
-| |6. User then clicks the “confirm” button|
-| |7. The system saved this photographs to records |
+| Basic Flow| 1. User choose to upload photo from album|
+| |2. System album is opened|
+| |3. User chooses a photo or more from albums|
+| |4. User then clicks the “confirm” button|
+| |5. The system saved this photographs to records |
 | Alternative Flow| 1. User chooses to take a photo from camera |
 | |2. System camera is turned on|
 | |3. User takes a photo|
@@ -592,8 +590,8 @@
 | |5. The system saves the photographs for records|
 | Exception Flow| 1.1 User tries to add more than 12 photos|
 | |1.2 System sets the submit button disabled|
-| |6 User cancels adding|
-| |6.1 System returns to the former pages. The photos are not saved|
+| |4 User cancels adding|
+| |4.1 System returns to the former pages. The photos are not saved|
 | Related|  02.06.01 09.02.01 09.03.01 |
 |<img width=250/>|<img width=750/>|
 
@@ -603,11 +601,11 @@
 | ID |  <h4 id="09.02.01">09.02.01</h4> |
 | Name |  view attached photographs |
 | Participating Actors | Patient or Care provider |
-| Goal | Patient and Care provider are able to view attached photographs for a record |
-| Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
-| Precondition| Patient and Care provider have access to add photographs to records  |
+| Goal | Users are able to view attached photographs for a record |
+| Trigger | Users can click the image button with a word "R" for each record from records listview|
+| Precondition| Users have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
-| Basic Flow| 1. User clicks the button “view photograph”|
+| Basic Flow| 1. User clicks the image button with a word "R"|
 | |2. System shows the attached photographs of the records|
 | |3. User can scroll up or down to see more photographs |
 | Exception Flow| 1. There is no photo under this record |
@@ -696,14 +694,13 @@
 | Name |   upload front and back body-location photos  |
 | Participating Actors | patient |
 | Goal | User can upload front and back body-location photos |
-| Trigger| patient clicks the "select body location" button when patient is adding or editing his records|
+| Trigger| patient clicks the "add body location" button when patient is adding or editing his records|
 | Precondition| patient can add or edit his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
-| Basic Flow| 1. User clicks the button “select body location”|
-| |2. System prompts a paper-doll for user to choose a location |
-| |3. User can chooses at least two body location photo from himself by click the two image button with implication symbol “add”|
-| |4. User can also choose to add more photos to identify his body by click the button “more photo”| 
-| |5. User clicks the save button|
+| Basic Flow| 1. User clicks the button “add body location”|
+| |2. System gives user a choice to choose a front or back body photos|
+| |3. User chooses one body location photo|
+| |4. User clicks the confirm button|
 | Exception Flow|  |
 | Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
@@ -717,10 +714,10 @@
 | Trigger|  patient uploads a body location photo |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic Flow| 1. User clicks the "select body location" button|
+| Basic Flow| 1. User clicks the “select body location” button|
 | |2. User saves the body location photo|
-| |3. User uploads more photos about his own body|
-| |4. User click the save button on top right corner|
+| |3. User clicks the “upload specific location”|
+| |4. User saves a location on that body location photo|
 | |5. System checks whether user has uploaded both sides' photo|
 | Exception Flow|  |
 | Related|  02.04.01 |
@@ -732,10 +729,10 @@
 | Name |    number of body location pictures   |
 | Participating Actors |patient|
 | Goal |the patient has at least 2 body location pictures.|
-| Trigger| patient clicks the two image buttons with implication symbol “add” after he select the location from paper-doll|
+| Trigger| patient clicks "add photo for body location" when patient is adding or editing his records |
 | Precondition| the patient can add or edit his records|
 | Postcondition| patient has the records that have at least 2 body location pictures |
-| Basic Flow| 1. User clicks the buttons with implication symbol “add”|
+| Basic Flow| 1. User clicks the “add photo for body location” button|
 | |2. System asks user to use either a camera or album|
 | |3. User chooses to upload photo from album|
 | |4. User selects a photo from album|
@@ -750,25 +747,25 @@
 | Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
-| TYPE     |    DESCRIPTION|
+| TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="11.04.01">11.04.01</h4> |
-| Name |    body locations representation|
+| ID |  <h4 id="11.04.01">11.04.01</h4> |
+| Name |    body locations representation|
 | Participating Actors | patient |
-| Goal | a body-location photo and a point location on the photo can effectively identify the body locations required by patient   |
-| Trigger| when patient click "view body location" button |
-| Precondition| the patient can upload the body location photo under the requirement |
-| Postcondition| the photos can clearly identify the “problem” part of that patient|
+| Goal | a body-location photo and a point location on the photo can effectively identify the body locations required by patient   |
+| Trigger| when patient click "view body location" button |
+| Precondition| the patient can upload the body location photo under the requirement |
+| Postcondition| the photos can clearly identify the “problem” part of that patient|
 | Basic Flow| 1. User clicks the “view body location” button|
 | |2. System checks whether user has both two kinds of photos(body location photo and more specific photo to that body location photo )|
-| |3. If yes, System toasts that you have both photos for this records |
+| |3. If yes, System toasts that you have both photos for this records |
 | Alternative Flow|3.1 If no, System reminds the user to upload the photos they need|
 | |3.2 System does not allow the user to view photos till he have both photos submitted|
-| Exception Flow|  |
-| Related| 02.04.01 |
+| Exception Flow|  |
+| Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
-| WOW FACTOR |
+| WOW FACTOR |
 |----------|
 | 1. Gorgeous UI with dazzling colours and visualized button design|
 | 2. Users are allowed to upload multiple photos with a simple tap|
