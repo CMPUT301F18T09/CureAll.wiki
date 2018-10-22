@@ -50,9 +50,12 @@ _Care provider_ - A state in which the user can add(assigned) patient, and give 
 A user must be in either the patient or care provider view. Views are clearly distinguished by different theme, and a user can switch view by login to different role. 
 
 
-_**reference**_: https://www.dictionary.com/
-           https://dribbble.com/shots/4049977-plague-doctor
-           Fritz, Schider.(1957) An Atlas of Anatomy for Artists. Dover Publications
+_**reference**_: 
+
+|https://www.dictionary.com/|
+|https://dribbble.com/shots/4049977-plague-doctor|
+|Fritz, Schider.(1957) An Atlas of Anatomy for Artists. Dover Publications|
+|<img width=750/>|
 
 
 _**licence**_：
