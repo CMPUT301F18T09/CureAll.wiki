@@ -6,18 +6,18 @@ _**Glossary and Information Sources**_
 |----------|-------------|
 |Patient|A user who is seeking help for their health problem.|
 |Care provider|A user who is able to provide diagnosis feedback based on patient’s problem records.|
-|Geo-location|A geographical location display by map and/or detailed address, saved with each record.|
-|Body location|A human body model display by paper-cut-doll model, saved with each record.|
-|User|A user can be either a patient or care provider who has a registered account.|
-|Account|Create by either a patient or a care provider who intend to use this app, user could use their account to log in this app.|
-|Profile|A storage of a username and other information that can be connected to a User.|
+|Geo-location|A geographical location displayed on map with detailed address, saved to each record.|
+|Body location|A part of human body where has the problem, displayed on paper-cut-doll model, saved to each record.|
+|User|A user can be either a patient or a care provider with a registered account.|
+|Account|Created by user who intend to use this app, user could use their account to log in this app.|
+|Profile|A personal information which contains username, email address, and phone number |
 |Problem|A health issue that a patient can create.|
-|Record|The information can be used to provide more details to a problem.|
-|Description|A statement that describes the brief information about problem.|
-|Comments|A detailed interpretation of each record.|
-|Photo|A photo can be upload from album or taken from camera, saved with each record.|
-|Assigned|A care provider adds patient information to become patient’s assigned care provider.|
-|Feedback|A care provider can adds feedback to help patients with their health problem.|
+|Record|The documentation which takes problem progress down.|
+|Description|A statement that interprets brief information for a problem.|
+|Comments|A detailed interpretation for a record.|
+|Photo|A image shows what a problem look like, saved to records.|
+|Assigned Patients|A series of patients username which will be added by some care provider.|
+|Feedback|The comment records which give back to patients from care providers.|
 |<img width=250/>|<img width=750/>|
 
 
@@ -152,4 +152,3 @@ A permissive license whose main conditions require preservation of copyright and
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.> 
-
