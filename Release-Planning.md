@@ -96,5 +96,28 @@
 
 
 
+------------------
+assessment form
+	
+Use Case specifications	Leo Hong | Jialin Xie | Fangpei Chen | Ruiqin Pi |Xiangang Li
+
+User Interface Mockup and Storyboard	Lanfang Zhang | Fangpei Chen 
+
+Release Planning	Fangpei Chen
+
+Glossary and Information Sources	Xianhang Li | JiaLin Xie
+	
+Lanfang Zhang:	Made contribution to most of UI design
+
+JiaLin Xie:	Use Case 2.1-2.10; Reviewed Glossary
+
+Fangpei Chen	Use Case 3.4-8.1; Helped with UI design; Made Release Planning
+
+Xianhang Li	Participated use case; Made glossary
+
+Ruiqin Pi	Use Case 9.1-11.3, reviewed all use cases
+
+Leo Hong	Use Case direction, 1.1-1.5, 3.1-3.3, reviewed all use cases
+
 
 
