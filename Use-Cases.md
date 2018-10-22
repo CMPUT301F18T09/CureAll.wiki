@@ -218,7 +218,7 @@
 | Goal | To add a body location to records |
 | Trigger| User chooses to add a body location by click image button with the words "select body-location" in adding record page |
 | Precondition| The user has a problem record |
-| Postcondition| The body location has been added to problem record  |
+| Postcondition| The body location has been added to problem record |
 | Basic Flow| 1. User click select body location button|
 |           | 2. System shows a body graph |
 |           | 3. User clicks any part of body in the body graph and choose a gender |
