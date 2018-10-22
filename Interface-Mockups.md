@@ -1,5 +1,5 @@
 To view the graph clearly, please zoom your browser or download the graph.
-![](https://github.com/CMPUT301F18T09/CureAll/blob/master/mockup.png)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/ui1.png)
 
 The description of each single graph
 
@@ -44,7 +44,7 @@ This is the main page of the problem records. In this page, user is able to add 
 
 This page shows the photos in system ablum. User can select some photos which will be added to a record.
 
-![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/animating.png)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/flow.png)
 
 This page animates photos of a problem in time order. 
 
@@ -87,9 +87,13 @@ This pages shows paper-cut-out-doll view and user can pick anywhere on the graph
 
 This is the user profile page. User can view their user id, email address and phone number. Also, user can either synchronize changes or view a map of all records.
 
-![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/record_detail.png)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/record_detail1.png)
 
-This page is a review pages. this page will show up all details for selected record.
+This page is a review pages. this page will show up all details for selected record. press "三" button to view the body-location photos.
+
+![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/body_location_view.png)
+
+This page show up all body-location photos for a record
 
 ![](https://github.com/CMPUT301F18T09/CureAll/blob/UI_design/search_by_keywords.png)
 
