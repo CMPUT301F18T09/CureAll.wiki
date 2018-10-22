@@ -575,14 +575,16 @@
 | Name |  attach photographs to records(optional)|
 | Participating Actors | Patient |
 | Goal | no more than 12 photographs successfully attached to records |
-| Trigger| User clicks the image button "camera" or "album" while editing or adding his/her records|
+| Trigger| User clicks the button “Add photographs” while editing his/her records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 12 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
-| Basic Flow| 1. User choose to upload photo from album|
-| |2. System album is opened|
-| |3. User chooses a photo or more from albums|
-| |4. User then clicks the “confirm” button|
-| |5. The system saved this photographs to records |
+| Basic Flow| 1. User clicks the “add photograph” button|
+| |2. System gives a dialog ask, from album or camera|
+| |3. User chooses from albums|
+| |4. System album is opened|
+| |5. User chooses a photo or more from albums|
+| |6. User then clicks the “confirm” button|
+| |7. The system saved this photographs to records |
 | Alternative Flow| 1. User chooses to take a photo from camera |
 | |2. System camera is turned on|
 | |3. User takes a photo|
@@ -590,8 +592,8 @@
 | |5. The system saves the photographs for records|
 | Exception Flow| 1.1 User tries to add more than 12 photos|
 | |1.2 System sets the submit button disabled|
-| |4 User cancels adding|
-| |4.1 System returns to the former pages. The photos are not saved|
+| |6 User cancels adding|
+| |6.1 System returns to the former pages. The photos are not saved|
 | Related|  02.06.01 09.02.01 09.03.01 |
 |<img width=250/>|<img width=750/>|
 
@@ -601,11 +603,11 @@
 | ID |  <h4 id="09.02.01">09.02.01</h4> |
 | Name |  view attached photographs |
 | Participating Actors | Patient or Care provider |
-| Goal | Users are able to view attached photographs for a record |
-| Trigger | Users can click the image button with a word "R" for each record from records listview|
-| Precondition| Users have access to add photographs to records  |
+| Goal | Patient and Care provider are able to view attached photographs for a record |
+| Trigger| Patient and Care provider can click the button “view photograph” inside the record information page|
+| Precondition| Patient and Care provider have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
-| Basic Flow| 1. User clicks the image button with a word "R"|
+| Basic Flow| 1. User clicks the button “view photograph”|
 | |2. System shows the attached photographs of the records|
 | |3. User can scroll up or down to see more photographs |
 | Exception Flow| 1. There is no photo under this record |
@@ -637,11 +639,11 @@
 | ID |  <h4 id="10.01.01">10.01.01</h4> |
 | Name |    specify geo-location|
 | Participating Actors | patient |
-| Goal | patient can successfully specify a geo location on a map for a record |
-| Trigger| patient clicks the button like “choose a location” while editing or adding a record |
-| Precondition| patient could add or edit a record |
+| Goal | User can successfully specify a geo location on a map for a record |
+| Trigger| User clicks the image button with a symbol "location" while adding a record |
+| Precondition| patient could add a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
-| Basic Flow| 1. User clicks the “choose location” button|
+| Basic Flow| 1. User clicks the image button "location"|
 | |2. System turns a map on|
 | |3. User chooses a location from the map|
 | |4. User clicks the “confirm” button|
