@@ -39,7 +39,7 @@ _Patient_: Patient can view feedback after his/her care provider written down fe
 
 _Care provider_: care provider can write feedback for his/her patients’ problem after he/she made diagnosis. Care provider can edit feedback for his/her assigned patient’s problem any times.
 
-**User**
+**User**:
 
 A user is any user who is logged into our system. They can be in either of the two states:
 
