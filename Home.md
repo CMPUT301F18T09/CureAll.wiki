@@ -11,7 +11,7 @@ Project Part 2 Deliverables
 * [Use Case specifications](https://github.com/CMPUT301F18T09/CureAll/wiki/Use-Cases)
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T09/CureAll/wiki/Interface-Mockups)
 * [Release Planning](https://github.com/CMPUT301F18T09/CureAll/wiki/Release-Planning)
-* [Glossary and Information Sources](https://github.com/CMPUT301F18T09/CureAll/wiki/Terms-and-Copyright-Notice-and-Glossary)
+* [Glossary and Information Sources](https://github.com/CMPUT301F18T09/CureAll/wiki/Terms-and-Copyright-Notice)
 
 
 
