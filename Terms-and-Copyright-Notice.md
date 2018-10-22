@@ -52,11 +52,11 @@ A user must be in either the patient or care provider view. Views are clearly di
 
 _**reference**_: 
 
-|https://www.dictionary.com/|;
+https://www.dictionary.com/;
 
-|https://dribbble.com/shots/4049977-plague-doctor|;
+https://dribbble.com/shots/4049977-plague-doctor;
 
-|Fritz, Schider.(1957) An Atlas of Anatomy for Artists. Dover Publications|
+Fritz, Schider.(1957) An Atlas of Anatomy for Artists. Dover Publications;
 
 
 
