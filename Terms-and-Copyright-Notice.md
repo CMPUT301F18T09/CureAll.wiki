@@ -47,97 +47,13 @@ _Patient_- A state in which the user can create and manage their problem, lookin
 
 _Care provider_ - A state in which the user can add(assigned) patient, and give feedback depends on the patient’s problem description. 
 
-A user must be in either the patient or care provider view. Views are clearly distinguished by different theme, and a user can switch view by login to different role. Below are the key interactions and UI components of the Task patient and care provider.
- 
-Login View:
- UI options and actions available to a user to sign in/ sign up either a patient or a care provider.
-
-UI VIEWS:
-1. Login options view: The detailed UI and fields that show to the new users and existing users.
-
-2. Sign up as patient view:  The detailed UI and fields that show to the new patient.
-
-3. Sign up as care provider view: The detailed UI and fields that show to the new care provider.
-
-4. Sign in as patient view: The detailed UI and fields that show to the existing patient.
-
-5. Sign in as care provider view: The detailed UI and fields that show to the existing care provider.
+A user must be in either the patient or care provider view. Views are clearly distinguished by different theme, and a user can switch view by login to different role. 
 
 
-Patient View:
- The UI options and actions available to a user in the patient state
+reference: https://www.dictionary.com/
+           https://dribbble.com/shots/4049977-plague-doctor
+           Fritz, Schider.(1957) An Atlas of Anatomy for Artists. Dover Publications
 
-
-UI VIEWS
-
-* Patient Main View: The detailed UI that show to the patient
-
-* Patient profile View: The detailed  UI that show to the patient
-
-* Patient Search View:A dialogue of tasks view determined by a search
-
-* Patient Add View:The detailed UI and fields that show to the patient about adding comment
-
-* Patient History View:The detailed UI and fields that show to the patient about looking his/her problem history
-
-* Patient Feedback View:The detailed UI that show to the patient about his/her problem feedback
-
-ACTIONS
-
-* Open profile: Click top left menu button to open a profile view, available for patient only.
-
-* Search: Click bottom left search sign to open a dialogue and chose searching type
-
-* Add: Click button bottom right plus sign to open a view and type in details, available for patient only.
-
-* Look history: Click button on the middle list to view record history. 
-
-* Delete: Click recycle button at the end of each problems to delete current problem,, available for patient only.
-
-* Look feedback: Click top right folder button  to open a view to read feedback, available for patient only.
-
-
-
-Care provider View: 
-The UI options and actions available to a user in the care provider state
-
-UI VIEWS
-
-* Care provider Main View: The detailed UI that show to the care provider
-
-* Care provider chose patient View: The detailed UI that show to the care provider that patients list
-
-* Care provider browse problem View:The detailed UI that show to the care provider that patient’s problem history
-
-* Care provider browse record View:The detailed UI that show to the care provider that all titles about patient’s problem
-
-* Care provider browse detail View: The detailed information and UI that show to the care provider
-
-* Care provider add common View:The detailed field that shows to the care provider to provide feedback to patient’s problem
-
-* Care provider Search View:A dialogue of tasks view determined by a search
-
-* Care provider Add patient View:The detailed UI and fields that show to the care provider to add patient
-
-* Care provider looks geolocation View:A map that shows to the care provider to browse geolocation where patients recorded their problems. 
- 
-ACTIONS
-
-* Browse patient: In “Care provider chose patient View”,click patient name to browse his/her problems, available for care provider only.
-
-* Browse problem: In “Care provider browse problem View”, click problem name to view all titles about selected problem, available for care provider only.
-
-* Browse record: In “Care provider browse record View”, click “R” button for each title to view all recorded details about selected title, available for care provider only.
-
-* Add common: In “Care provider browse record View”, click “plus sign” to open a view that allows care provider to edit feedback to specific record, available for care provider only.
-
-* Search: In “Care provider chose patient View”, Click search sign button to open a dialogue and chose searching type	
-
-* Add patient: In “Care provider chose patient View”, Click plus sign button to open a dialogue which allows care provider to add patient by name, available for care provider only.
-
-* Look geolocation: In “Care provider chose patient View”, Click location pin button to open a map that recorded all records location about selected patient.
-	
- 
 
 licence：
 
