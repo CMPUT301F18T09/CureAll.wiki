@@ -12,6 +12,9 @@ Project Part 2 Deliverables
 * [User Interface Mockup and Storyboard](https://github.com/CMPUT301F18T09/CureAll/wiki/Interface-Mockups)
 * [Release Planning](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T09/CureAll/wiki/Terms-and-Copyright-Notice)
+Project part3 Deliverables
+* [Object-Oriented Analysis and Design (UML)]()
+* [Unit Testing]()
 
 
 
