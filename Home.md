@@ -13,7 +13,7 @@ Project Part 2 Deliverables
 * [Release Planning](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T09/CureAll/wiki/Terms-and-Copyright-Notice)
 ## Project part3 Deliverables
-* [Object-Oriented Analysis and Design (UML)]()
+* [Object-Oriented Analysis and Design (UML)](https://github.com/CMPUT301F18T09/CureAll/wiki/Object-Oriented-Analysis-and-Design-(UML))
 * [Unit Testing]()
 
 
