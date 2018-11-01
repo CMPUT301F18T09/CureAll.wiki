@@ -13,6 +13,10 @@ Project Part 2 Deliverables
 * [Release Planning](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * [Glossary and Information Sources](https://github.com/CMPUT301F18T09/CureAll/wiki/Terms-and-Copyright-Notice)
 ## Project part3 Deliverables
+* Addressing FeedBack:\
+&emsp;&emsp;(1) some user cases name has been changed into valid forms
+&emsp;&emsp;(2) some user cases requirements has been re-write to make it more clear 
+      
 * [Object-Oriented Analysis and Design (UML)](https://github.com/CMPUT301F18T09/CureAll/wiki/Object-Oriented-Analysis-and-Design-(UML))
 * [Unit Testing]()
 
