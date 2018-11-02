@@ -16,6 +16,7 @@ Project Part 2 Deliverables
 * Addressing FeedBack:\
 &emsp;&emsp;(1) some user case names have been changed into valid forms\
 &emsp;&emsp;(2) some sentences in user cases have been re-write 
+&emsp;&emsp;(3) Commit more meaningful for future commit
       
 * [Object-Oriented Analysis and Design (UML)](https://github.com/CMPUT301F18T09/CureAll/wiki/Object-Oriented-Analysis-and-Design-(UML))
 * [Unit Testing]()
