@@ -359,9 +359,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.01.01">03.01.01/03.01.02/03.01.03</h4> |
-| Name |    Profile for Patients   |
+| Name |    ViewProfile   |
 | Participating Actors | Patient|
-| Goal | User can have a profile with a unique userid and contact infomation|
+| Goal | To view profile with a unique userid and contact infomation|
 | Trigger| User clicks patient profile button after they logins |
 | Precondition| User has an account |
 | Postcondition| User's profile has been shown|
@@ -381,9 +381,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.02.01">03.02.01</h4> |
-| Name |  Contact Info. Editing |
+| Name |  EditProfile |
 | Participating Actors | Patient |
-| Goal | Edit an existing patient's personal contact information, including phone number and email address |
+| Goal | To edit an existing patient's personal contact information, including phone number and email address |
 | Trigger| Click the Profile button  |
 | Precondition| Patient has an completed profile with completed profile |
 | Postcondition| Contact information has been updated |
@@ -402,9 +402,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="03.03.01">03.03.01</h4> |
-| Name |  Check Contact Info. via Username |
+| Name |  CheckContactInfo |
 | Participating Actors | Patient or Provider |
-| Goal | Display the contact information of an shown username  |
+| Goal | To Display the contact information of an shown username  |
 | Trigger|  Patient or Provider clicks an shown username  |
 | Precondition| The contact information related to the username is completed (including valid phone number and email address) |
 | Postcondition| Contact information of the shown username displayed  |
