@@ -636,9 +636,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.01.01">10.01.01</h4> |
-| Name |    specify geo-location|
+| Name |    SpecifyGeo-location|
 | Participating Actors | patient |
-| Goal | User successfully specify a geo-location on a map for a record |
+| Goal | To specify a geo-location on a map for a record |
 | Trigger| User clicks the image button with a symbol “location” while adding a record |
 | Precondition| patient could add a record |
 | Postcondition| a geo-location is successfully specified on this record as a part of addition details |
@@ -658,9 +658,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.02.01">10.02.01</h4> |
-| Name |    view geo-location   |
+| Name |    ViewGeo-location   |
 | Participating Actors |patient or care provider |
-| Goal | User can view any geo-locations for a record, on a map |
+| Goal | To show any geo-locations for a record, on a map |
 | Trigger| When user clicks the image button with a word “R” to view the details of each record |
 | Precondition| patient can view the existing records, care provider can view patient’s record |
 | Postcondition| the geo-locations can be successfully presented |
@@ -674,9 +674,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="10.03.01">10.03.01</h4> |
-| Name |   view map of records   |
+| Name |   ViewMapOfRecords   |
 | Participating Actors | patient or care provider |
-| Goal |User can see a map with all records are labeled for a patient |
+| Goal |To show a map with all records are labeled for a patient |
 | Trigger| patient clicks the button with a word “a map of all records” on his personal profile; Care provider clicks the image button with a symbol “location” of each patient from a listview of all patients after he login in|
 | Precondition| at least one record exists; at least one record is specified with a location; User is able to access the information of records |
 | Postcondition| System shows a map with all records are labeled|
@@ -693,9 +693,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="11.01.01">11.01.01</h4> |
-| Name |   upload front and back body-location photos  |
+| Name |   UploadBody-locationPhoto  |
 | Participating Actors | patient |
-| Goal | User can upload front and back body-location photos |
+| Goal | To upload front and back body-location photos |
 | Trigger| User clicks the "select body location" button while adding his records|
 | Precondition| patient can add his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
@@ -711,9 +711,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="11.02.01">11.02.01</h4> |
-| Name |    body locations representation|
+| Name |    AddBodyLocation|
 | Participating Actors | patient |
-| Goal | a body location need to be presented by a body-location photo and a point location on the photo |
+| Goal | To add a body location that presented by a body-location photo and a point location on the photo |
 | Trigger|  User uploads a body location photo |
 | Precondition| the patient can upload the body location photo under the requirement |
 | Postcondition| the photos can clearly identify the “problem” part of that patient|
