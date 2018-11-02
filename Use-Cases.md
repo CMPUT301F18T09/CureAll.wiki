@@ -159,7 +159,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.01.01">02.01.01</h4> |
-| Name |    Records Viewing   |
+| Name |    ViewRecords   |
 | Participating Actors | Patient; Care provider |
 | Goal | To view all records for a specific problem|
 | Trigger| User select a problem from problem listview|
@@ -177,7 +177,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.02.01">02.02.01</h4> |
-| Name |    Records Adding   |
+| Name |    AddRecord   |
 | Participating Actors | Patient |
 | Goal | To add problem record to user profile |
 | Trigger| User chooses to add a record by click image button "adding symbol" |
@@ -195,7 +195,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.03.01">02.03.01</h4> |
-| Name |    Geo-location for Records   |
+| Name |    AddGeo-location  |
 | Participating Actors | Patient |
 | Goal | To add a geography location to records |
 | Trigger| User chooses to add a geography location by click image button "locate symbol" at below of adding record page |
@@ -214,7 +214,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.04.01">02.04.01</h4> |
-| Name |    Body Location for Record   |
+| Name |    AddBodyLocation   |
 | Participating Actors | Patient |
 | Goal | To add a body location to records |
 | Trigger| User chooses to add a body location by click image button with the words "select body-location" in adding record page |
@@ -236,7 +236,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.05.01">02.05.01</h4> |
-| Name |    Title & Comment for Records  |
+| Name |    AddTitleComment  |
 | Participating Actors | Patient |
 | Goal | To add a title and comment to records |
 | Trigger| User chooses to add a title & comment by input text in the center of adding record page |
@@ -254,7 +254,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.06.01">02.06.01</h4> |
-| Name |    Photos for Records   |
+| Name |    AddPhoto   |
 | Participating Actors | Patient |
 | Goal | To add a photo to records |
 | Trigger| User chooses to add a photo by click the image button "camera symbol" or "album symbol" in the below of adding record page|
@@ -280,7 +280,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.07.01">02.07.01</h4> |
-| Name |    New Comment Records for Problems   |
+| Name |    AddComment  |
 | Participating Actors | Care provider |
 | Goal | To add a comment to records of their patients |
 | Trigger| User chooses to add a comment for patients by click the image button "add symbol"|
@@ -303,7 +303,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.08.01">02.08.01</h4> |
-| Name |    Timestamp for Records   |
+| Name |    AddTimestamp   |
 | Participating Actors | Patient |
 | Goal | To add a timestamp |
 | Trigger| User chooses to add a timestamp by click the image button "clock symbol" |
@@ -321,7 +321,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.09.01">02.09.01</h4> |
-| Name |    Photo Flow   |
+| Name |    ShowPhotoFlow   |
 | Participating Actors | Patient  |
 | Goal | To show a flow of all photo in time order |
 | Trigger| User chooses to show photo flow by click the image button with word "R" for each record in the problem editing page |
@@ -340,7 +340,7 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="02.10.01">02.10.01</h4> |
-| Name |    Photo Slideshow Mode   |
+| Name |    ShowPhotoSlideshow   |
 | Participating Actors | Patient  |
 | Goal | To show a slideshow |
 | Trigger| User chooses to show photo flow by click the image button "play symbol" |
