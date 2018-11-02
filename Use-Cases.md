@@ -18,7 +18,7 @@
 * [Use Case 15: US 02.10.01](#02.10.01) ShowPhotoSlideshow
 
 **User Profile**
-* [Use Case 16: US 03.01.01](#03.01.01, 03.01.02, 03.01.02) ViewProfile
+* [Use Case 16: US 03.01.01](#03.01.01,03.01.02,03.01.02) ViewProfile
 * [Use Case 17: US 03.02.01](#03.02.01) EditProfile
 * [Use Case 18: US 03.03.01](#03.03.01) CheckContactInfo
 
@@ -38,7 +38,7 @@
 * [Use Case 23: US 08.01.01](#08.01.01) AddAndEditOffline
 
 **Photographs**
-* [Use Case 24: US 09.01.01](#09.01.01, 09.01.02) AttachPhotographs
+* [Use Case 24: US 09.01.01](#09.01.01,09.01.02) AttachPhotographs
 * [Use Case 25: US 09.02.01](#09.02.01) ViewAttachedPhotographs
 * [Use Case 26: US 09.03.01](#09.03.01) CheckPhotographSize
 
@@ -48,9 +48,9 @@
 * [Use Case 29: US 10.03.01](#10.03.01) ViewMapOfRecords
 
 **Body-locations**
-* [Use Case 30: US 11.01.01](#11.01.01) Upload front and back Body-location Photos (Patient;Front/Back)
-* [Use Case 31: US 11.02.01](#11.02.01) Body-location Relative to Photos with a Point (Patient)
-* [Use Case 32: US 11.03.01](#11.03.01) Upload body location Pictures with least limit (Patient;>=2)
+* [Use Case 30: US 11.01.01](#11.01.01,11.02.01.11.03.01) Upload front and back Body-location Photos (Patient;Front/Back)
+* [Use Case 31: US 11.02.01](#11.02.01) 
+* [Use Case 32: US 11.03.01](#11.03.01) 
 * [Use Case 33: US 11.04.01](#11.04.01) View Body-location (Patient;Clear Indicator)
 
 | TYPE     |    DESCRIPTION|
