@@ -1,1 +1,1 @@
-![](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML.png?raw=true)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML1.0.png?raw=true)
