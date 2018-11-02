@@ -1,7 +1,5 @@
 **Task Basics**
-* [Use Case 1: US 01.01.01](#01.01.01) AddProblem
-* [Use Case 1: US 01.01.02](#01.01.02) 
-* [Use Case 1: US 01.01.03](#01.01.03) 
+* [Use Case 1: US 01.01.01](#01.01.01)(#01.01.02)(#01.01.03)   AddProblem
 * [Use Case 2: US 01.02.01](#01.02.01) ViewProblems
 * [Use Case 3: US 01.03.01](#01.03.01) EditProblems
 * [Use Case 4: US 01.04.01](#01.04.01) DeleteProblem
@@ -20,9 +18,7 @@
 * [Use Case 15: US 02.10.01](#02.10.01) ShowPhotoSlideshow
 
 **User Profile**
-* [Use Case 16: US 03.01.01](#03.01.01) ViewProfile
-* [Use Case 16: US 03.01.02](#03.01.02) 
-* [Use Case 16: US 03.01.03](#03.01.03) 
+* [Use Case 16: US 03.01.01](#03.01.01)(#03.01.02)(#03.01.02) ViewProfile
 * [Use Case 17: US 03.02.01](#03.02.01) EditProfile
 * [Use Case 18: US 03.03.01](#03.03.01) CheckContactInfo
 
@@ -42,18 +38,16 @@
 * [Use Case 23: US 08.01.01](#08.01.01) AddAndEditOffline
 
 **Photographs**
-* [Use Case 24: US 09.01.01](#09.01.01) AttachPhotographs
-* [Use Case 24: US 09.01.02](#09.01.02) 
+* [Use Case 24: US 09.01.01](#09.01.01)(#09.01.02) AttachPhotographs
 * [Use Case 25: US 09.02.01](#09.02.01) ViewAttachedPhotographs
 * [Use Case 26: US 09.03.01](#09.03.01) CheckPhotographSize
 
 **Geolocation and Maps**
 * [Use Case 27: US 10.01.01](#10.01.01) SpecifyGeo-location
-* [Use Case 28: US 10.02.01](#10.02.01) View Geo-location (Patient;On Map)
-* [Use Case 29: US 10.03.01](#10.03.01) View a map of records (Both;On Map)
+* [Use Case 28: US 10.02.01](#10.02.01) ViewGeo-location
+* [Use Case 29: US 10.03.01](#10.03.01) ViewMapOfRecords
 
 **Body-locations**
-合并重写US30,31,32
 * [Use Case 30: US 11.01.01](#11.01.01) Upload front and back Body-location Photos (Patient;Front/Back)
 * [Use Case 31: US 11.02.01](#11.02.01) Body-location Relative to Photos with a Point (Patient)
 * [Use Case 32: US 11.03.01](#11.03.01) Upload body location Pictures with least limit (Patient;>=2)
