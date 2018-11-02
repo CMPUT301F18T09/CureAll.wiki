@@ -63,16 +63,16 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.01.01">01.01.01/01.01.02/01.01.03</h4> |
-| Name |  Problems Recording   |
+| Name |  AddProblem   |
 | Participating Actors | Patient  |
-| Goal | Add a problem that denoted with a title, date started, and a brief description |
+| Goal | To Add a problem that denoted with a title, date started, and a brief description |
 | Trigger| User chooses to create a problem by click the image button "adding symbol" after the patient logins in  |
 | Precondition| The user has an account and has completed the title and description |
 | Postcondition| The problem has been added to the list of problems |
 | Basic Flow| 1. System prompts for title, date started, and description|
-|           | 2. User enters title [REQUEST]      |
+|           | 2. User enters title [REQUEST](maxLen≥30)      |
 |           | 3. User enters date [OPTIONAL]|
-|           | 4. User enters description [REQUEST]|
+|           | 4. User enters description [REQUEST](maxLen≥300)|
 |           | 5. User click submit button |
 | Exceptions| 5. Missing title or description, or title/description length exceeds maximum |
 |               | 5.1 Go back to 1|
@@ -82,9 +82,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.02.01">01.02.01</h4> |
-| Name |    Listview of Problems   |
+| Name |    ViewProblems   |
 | Participating Actors | Patients |
-| Goal | User is able to view the problems with their titles, dates, and number of records  |
+| Goal | To view the problems with their titles, dates, and number of records  |
 | Trigger| User logins in and can view a set of problems |
 | Precondition| User has an account |
 | Postcondition| System shows the list of problems |
@@ -98,9 +98,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.03.01">01.03.01</h4> |
-| Name |    Problems Editing   |
+| Name |    EditProblems   |
 | Participating Actors | Patients |
-| Goal | User is able to edit the details for any one of his/her problems|
+| Goal | To edit the details for any one of his/her problems|
 | Trigger| User chooses to edit one of the problems by click the image buttons “document symbol” in the middle of each listview |
 | Precondition| User has existing problem to be edited |
 | Postcondition| The chosen problem has been updated |
@@ -118,9 +118,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.04.01">01.04.01</h4> |
-| Name |    Problems Deleting   |
+| Name |    DeleteProblem   |
 | Participating Actors | Patients|
-| Goal | User is able to delete a problem which belongs to him/her|
+| Goal | To delete a problem which belongs to him/her|
 | Trigger| User click the image button "a recycle symbol" beside a problem |
 | Precondition| The problem exists and belongs to this user|
 | Postcondition| The target problem has been deleted from list and all records of this problem have been deleted as well|
@@ -137,9 +137,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="01.05.01">01.05.01</h4> |
-| Name |    Adding records to Problem   |
+| Name |    AddRecord  |
 | Participating Actors | Patients|
-| Goal | User is able to add records to a problem|
+| Goal | To add record to a problem|
 | Trigger| User clicks the image button "adding symbol" in an editing problem page|
 | Precondition| The problem exists and belongs to this user |
 | Postcondition| Record(s) has been added to the selecting problem |
