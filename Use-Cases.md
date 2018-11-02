@@ -418,9 +418,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="04.01.01">04.01.01</h4> |
-| Name |    Keyword Searching   |
+| Name |    SearchByKeywords   |
 | Participating Actors | Patient or Provider |
-| Goal |Patient or Provider finds all records which contains all the keywords|
+| Goal | To search all records which contains all the keywords|
 | Trigger| Patient or Provider clicks Search button	|
 | Precondition|  Patient or Provider would like to search records by keywords	|
 | Postcondition| On success, searched results displayed  |
@@ -440,9 +440,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="04.02.01">04.02.01</h4> |
-| Name |    Location Searching   |
+| Name |    SearcByLocation   |
 | Participating Actors | Patient and Provider|
-| Goal | Patient or Provider finds all records which  near the chosen body location / geo-location |
+| Goal | To search all records which  near the chosen body location / geo-location |
 | Trigger|  Patient or Provider Clicks Search button |
 | Precondition	|  1.Patient or Provider would like to search records by geo-location / body  geo-location |
 |             	| 2.The GPS service is enabled					|
@@ -467,9 +467,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="06.01.01">06.01.01</h4> |
-| Name |    Listview of Patients   |
+| Name |    ViewPatients   |
 | Participating Actors | Provider |
-| Goal | View assigned patients |
+| Goal | To view assigned patients |
 | Trigger| Log in as Provider |
 | Precondition	| 1. The identify of user is Provider 			|
 |		| 2. Provider would like to check assigned patients	|
@@ -481,9 +481,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="07.01.01">07.01.01</h4> |
-| Name |   Patients Adding  |
+| Name |   AddPatient  |
 | Participating Actors | Provider |
-| Goal | Add patient  |
+| Goal | To add patient for a care provider  |
 | Trigger| Click Add button |
 | Precondition	| 1. The identify of current user is “Provider” 	|
 |		| 2. There is a patient request to be added	| 
@@ -506,9 +506,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="07.01.02">07.01.02</h4> |
-| Name |   Problem Browsing |
+| Name |   ViewProblem |
 | Participating Actors | Provider |
-| Goal | System shows a list of problems for nay selected patient |
+| Goal | To shows a list of problems for nay selected patient |
 | Trigger|  Click a patient   |
 | Precondition		| 1.The identify of current user is “Provider” 	|
 |					| 2. The patient list is not empty				|
@@ -522,9 +522,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="07.01.03">07.01.03</h4> |
-| Name |   Comment Records Adding  |
+| Name |   AddComment  |
 | Participating Actors | Provider |
-| Goal | Add comment records  | 
+| Goal | To add comment records into problem | 
 | Trigger|  Click assigned patient's problem   |
 | Precondition	| 1. The identify of current user is “Provider” |
 |				| 2. The patient has at least one problem		|
@@ -550,9 +550,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="08.01.01">08.01.01</h4> |
-| Name |    Offline Adding/Editing |
+| Name |    AddAndEditOffline  |
 | Participating Actors | Patient |
-| Goal | Add or Edit problems and records while offline, and update the changes once reconnecting |
+| Goal | To add or Edit problems and records while offline, and update the changes once reconnecting |
 | Trigger	|
 |			| Offline Edition	|
 |			| Patient selects to add or edit problems and records|
@@ -573,9 +573,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID | <h4 id="09.01.01">09.01.01</h4> & <h4 id="09.01.02">09.01.02</h4> |
-| Name |  attach photographs to records(optional)|
+| Name |  AttachPhotographs|
 | Participating Actors | Patient |
-| Goal | no more than 12 photographs successfully attached to records |
+| Goal | To attach photographs to record |
 | Trigger| User clicks the image buttons with symbols “camera” or “album” while adding records|
 | Precondition| At least one record exists in history; patient is in edit activity; patient is allowed to gain access of camera; no more than 12 photos has been attached to this record|
 | Postcondition| at least one photograph successfully attached to a record; the total attached photographs are no more than 10|
@@ -600,9 +600,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="09.02.01">09.02.01</h4> |
-| Name |  view attached photographs |
+| Name |  ViewAttachedPhotographs |
 | Participating Actors | Patient or Care provider |
-| Goal | Users are able to view attached photographs for a record |
+| Goal | To view all attached photographs for a record |
 | Trigger| User can click the button with symbol “R” of each record from a listview of records|
 | Precondition| Patient and Care provider have access to add photographs to records  |
 | Postcondition| attached photographs are showed |
@@ -617,9 +617,9 @@
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="09.03.01">09.03.01</h4> |
-| Name |    Max attached photograph size   |
+| Name |    CheckPhotographSize   |
 | Participating Actors |sys admin |
-| Goal | All uploaded photographs should have size that under 65536 bytes |
+| Goal | To check if uploaded photograph have size that under 65536 bytes |
 | Trigger| when user is adding the photograph by click image button “camera” or “album” |
 | Precondition| patient has access to add photographs to a record |
 | Postcondition| The photograph that under a size, 65536 bytes can be successfully added |
