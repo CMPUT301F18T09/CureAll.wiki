@@ -1,5 +1,5 @@
 **Task Basics**
-* [Use Case 1: US 01.01.01](#01.01.01)(#01.01.02)(#01.01.03)   AddProblem
+* [Use Case 1: US 01.01.01](#01.01.01,01.01.02,01.01.03) AddProblem
 * [Use Case 2: US 01.02.01](#01.02.01) ViewProblems
 * [Use Case 3: US 01.03.01](#01.03.01) EditProblems
 * [Use Case 4: US 01.04.01](#01.04.01) DeleteProblem
@@ -18,7 +18,7 @@
 * [Use Case 15: US 02.10.01](#02.10.01) ShowPhotoSlideshow
 
 **User Profile**
-* [Use Case 16: US 03.01.01](#03.01.01)(#03.01.02)(#03.01.02) ViewProfile
+* [Use Case 16: US 03.01.01](#03.01.01, 03.01.02, 03.01.02) ViewProfile
 * [Use Case 17: US 03.02.01](#03.02.01) EditProfile
 * [Use Case 18: US 03.03.01](#03.03.01) CheckContactInfo
 
@@ -38,7 +38,7 @@
 * [Use Case 23: US 08.01.01](#08.01.01) AddAndEditOffline
 
 **Photographs**
-* [Use Case 24: US 09.01.01](#09.01.01)(#09.01.02) AttachPhotographs
+* [Use Case 24: US 09.01.01](#09.01.01, 09.01.02) AttachPhotographs
 * [Use Case 25: US 09.02.01](#09.02.01) ViewAttachedPhotographs
 * [Use Case 26: US 09.03.01](#09.03.01) CheckPhotographSize
 
