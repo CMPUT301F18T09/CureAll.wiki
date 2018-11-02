@@ -1,1 +1,1 @@
-![](         CureAll/UML version3.0.png       )![](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML%20version2.0.png?raw=true)
+![](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML%20version3.0.png?raw=true)
