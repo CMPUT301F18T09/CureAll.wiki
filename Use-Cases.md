@@ -685,60 +685,18 @@
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
-| ID |  <h4 id="11.01.01">11.01.01</h4> |
+| ID |  <h4 id="11.01.01">11.01.01/11.02.01/11.03.01</h4> |
 | Name |   UploadBody-locationPhoto  |
 | Participating Actors | patient |
 | Goal | To upload front and back body-location photos |
-| Trigger| User clicks the "select body location" button while adding his records|
+| Trigger| User clicks the "add body location" button while adding his records|
 | Precondition| patient can add his record |
 | Postcondition| front and back body-location photos have been successfully added to patient’s records |
-| Basic Flow| 1. User clicks the button “select body location”|
+| Basic Flow| 1. User clicks the button “add body location”|
 | |2. System prompts a paper-doll for user to choose a location |
-| |3. User can chooses at least two body location photo from himself by click the two image button with implication symbol “add”|
-| |4. User can also choose to add more photos to identify his body by click the button “more photo”| 
+| |3. User chooses at least two body location photo from himself by clicking the two image buttons|
+| |4. User chooses to add more photos to identify his body by click the button “more photo”| 
 | |5. User clicks the save button|
-| Exception Flow|  |
-| Related| 02.04.01 |
-|<img width=250/>|<img width=750/>|
-
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="11.02.01">11.02.01</h4> |
-| Name |    AddBodyLocation|
-| Participating Actors | patient |
-| Goal | To add a body location that presented by a body-location photo and a point location on the photo |
-| Trigger|  User uploads a body location photo |
-| Precondition| the patient can upload the body location photo under the requirement |
-| Postcondition| the photos can clearly identify the “problem” part of that patient|
-| Basic Flow| 1. User clicks the "select body location" button|
-| |2. User saves the body location photo|
-| |3. User uploads more photos about his own body|
-| |4. User click the save button on top right corner|
-| |5. System checks whether user has uploaded both sides' photo|
-| Exception Flow|  |
-| Related|  02.04.01 |
-|<img width=250/>|<img width=750/>|
-
-| TYPE     |    DESCRIPTION|
-|----------|-------------|
-| ID |  <h4 id="11.03.01">11.03.01</h4> |
-| Name |    number of body location pictures   |
-| Participating Actors |patient|
-| Goal |the patient has at least 2 body location pictures.|
-| Trigger| User clicks the two image buttons with implication symbol “add” after he select the body location from paper-doll|
-| Precondition| the patient can add or edit his records|
-| Postcondition| patient has the records that have at least 2 body location pictures |
-| Basic Flow| 1. User clicks the buttons with implication symbol “add”|
-| |2. System asks user to use either a camera or album|
-| |3. User chooses to upload photo from album|
-| |4. User selects a photo from album|
-| |5. User clicks the confirm button|
-| |6. System saves that photo as reference of body location for the record|
-| |7. User can choose to add one more photo by redo the whole process|
-| Alternative Flow| 1. User chooses to take a photo|
-| |2. User takes a photo from camera|
-| |3. User clicks the confirm button|
-| |4. System saves that photo as reference of body location for the record |
 | Exception Flow|  |
 | Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
