@@ -93,6 +93,10 @@
 	- Searching records by specify a body location
 		- US 04.02.01
 
+## November 28- December 3
+- Tackles riskier tasks
+	- Discuss program details, find underlying problems
+- Finish program
 
 	
 
