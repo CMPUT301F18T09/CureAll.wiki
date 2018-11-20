@@ -27,4 +27,4 @@ Project Part 2 Deliverables
 * Deliverables can be found in previous links
 * Code source file can be found in master branch, other branches are the divided works done by different group members. For details for separate work, please see branch: PI, es, search, map, fangpei
 * [UML for Part4](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML%20for%20Project%204.png)
-* Release Planning has been updated in original link
+* Release Planning has been updated in original link(https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
