@@ -6,8 +6,8 @@
 	-Glossary and Information Sources
 
 ## October 22 - November 2
-	- Object-Oriented Analysis and Design
-	- Unit Testing
+	-Object-Oriented Analysis and Design
+	-Unit Testing
 	
 ## November 2- November 11 
 - Tackles riskier tasks
