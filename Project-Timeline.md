@@ -48,6 +48,8 @@
 	
 	
 ## November 11- November 20
+- Tackles riskier tasks
+	- Discussion data encryption, which is hard to be implemented
 - UI Design
 	- Provider main page
 	- PatientProblem page
