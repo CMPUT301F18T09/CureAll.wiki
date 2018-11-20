@@ -1,4 +1,18 @@
-## October 22 - 28
+## October 17 - October 22
+- Outlines the problem
+	-Requirements Specification
+-User Interface Mockup and Storyboard
+-Release Planning
+-Glossary and Information Sources
+
+## October 22 - November 2
+
+- Object-Oriented Analysis and Design
+- Unit Testing
+	
+## November 2- November 11 
+- Tackles riskier tasks
+	- Picking specific body location is considered hard to be implmented, so it it necessary to discuss it during meeting
 - Implementing Basic Classes
 	- Patient
 	- Provider
@@ -12,7 +26,10 @@
 	- Patient main 
 	- AddProblem 
 	- Problem 
-- Functionality Implementation:
+	- BodyLocation Picking
+	- FrontBackPhoto taking
+	- Geo-location Picking
+- Functionality Implementation
 	- Add new problem
 		- US 01.01.01
 		- US 01.01.02
@@ -24,12 +41,18 @@
 	- Delete problem
 		- US 01.04.01
 
-
-## October 29 - November 4
-- Tackles riskier tasks
-	- Taking consistent photos is considered hard to be implemented, so it is neccesary to discuss it one week advance
-	- Photo may need to be encrypted in ordr to ensure user's privacy, so it should be discussed during meeting
+	- Picking specific body location from a paper-cut doll
+		- US 11.02.01
+		- US 11.04.01
+	- Taking photo for a specific body location
+		- US 11.03.01
+	
+	
+## November 11- November 20
 - UI Design
+	- Provider main page
+	- PatientProblem page
+	- WriteComment page
 	- Record 
 	- RecordDetail 
 	- AddRecord 
@@ -37,6 +60,13 @@
 	- ChoosingPicture
 	- PhotoAnimation
 - Functionality Implementation
+	- View list of problems of a patient
+		- US 07.01.01
+	- View list of records of a given problem
+		- US 07.01.02
+		- US 09.02.01
+	- Add comment records to problem
+		- US 07.01.03
 	- Add new Record
 		- US 01.05.01
 	- View existing records
@@ -49,50 +79,6 @@
 		- US 02.09.01
 	- Slideshow mode 
 		- US 02.10.01
-	
-## November 5- November 11 
-- Tackles riskier tasks
-	- Picking specific body location is considered hard to be implmented, so it it necessary to discuss it during meeting
-- UI Design
-	- BodyLocation Picking
-	- FrontBackPhoto taking
-	- Geo-location Picking
-	- KeywordSearch 
-	- ResultDisplay 
-- Functionality Implementation
-	- Picking specific body location from a paper-cut doll
-		- US 11.02.01
-		- US 11.04.01
-	- Taking photo for a specific body location
-		- US 11.03.01
-	- Searching records by using specified keyword
-		- US 04.01.01
-	
-## November 12 - November 18
-- Tackles riskier tasks
-	- Geo-location search and Body-location search can produce some unexpected exceptions, discuss them during meeting
-- UI Design
-	- Geo-location Searching
-	- Body-location Searching
-- Functionality Implementation
-	- Searching records by specify a geographical location
-		- US 04.02.01
-	- Searching records by specify a body location
-		- US 04.02.01
-	
-## November 19- November 25
-- UI Design
-	- Provider main page
-	- PatientProblem page
-	- WriteComment page
-- Functionality Implementation
-	- View list of problems of a patient
-		- US 07.01.01
-	- View list of records of a given problem
-		- US 07.01.02
-		- US 09.02.01
-	- Add comment records to problem
-		- US 07.01.03
 
 
 
@@ -118,6 +104,7 @@ Xianhang Li	Participated use case; Made glossary
 Ruiqin Pi	Use Case 9.1-11.3, reviewed all use cases
 
 Leo Hong	Use Case direction, 1.1-1.5, 3.1-3.3, reviewed all use cases
+
 
 
 
