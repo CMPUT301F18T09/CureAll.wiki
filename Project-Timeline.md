@@ -49,7 +49,7 @@
 	
 ## November 11- November 20
 - Tackles riskier tasks
-	- Discussion data encryption, which is hard to be implemented
+	- Discuss data transposition between activities
 - UI Design
 	- Provider main page
 	- PatientProblem page
@@ -81,6 +81,20 @@
 	- Slideshow mode 
 		- US 02.10.01
 
+## November 20 - November 27
+- Tackles riskier tasks
+	- Discussion data encryption, which is hard to be implemented
+- UI Design
+	- Geo-location Searching
+	- Body-location Searching
+- Functionality Implementation
+	- Searching records by specify a geographical location
+		- US 04.02.01
+	- Searching records by specify a body location
+		- US 04.02.01
+
+
+	
 
 
 ------------------
