@@ -1,14 +1,13 @@
 ## October 17 - October 22
 - Outlines the problem
 	-Requirements Specification
--User Interface Mockup and Storyboard
--Release Planning
--Glossary and Information Sources
+	-User Interface Mockup and Storyboard
+	-Release Planning
+	-Glossary and Information Sources
 
 ## October 22 - November 2
-
-- Object-Oriented Analysis and Design
-- Unit Testing
+	- Object-Oriented Analysis and Design
+	- Unit Testing
 	
 ## November 2- November 11 
 - Tackles riskier tasks
