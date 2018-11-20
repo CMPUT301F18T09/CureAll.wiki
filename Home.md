@@ -28,3 +28,8 @@ Project Part 2 Deliverables
 * Code source file can be found in master branch, other branches are the divided works done by different group members. For details for separate work, please see branch: PI, es, search, map, fangpei
 * [UML for Part4](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML%20for%20Project%204.png)
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
+* Re-use of statement:
+&emsp;&emsp;(1) https://stackoverflow.com
+&emsp;&emsp;(2) https://developer.android.com/
+&emsp;&emsp;(3) https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw
+&emsp;&emsp;(4) https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA
