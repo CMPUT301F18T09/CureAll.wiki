@@ -33,7 +33,8 @@ Project Part 2 Deliverables
 &emsp;&emsp;(2) https://developer.android.com \
 &emsp;&emsp;(3) https://www.youtube.com/channel/UCoNZZLhPuuRteu02rh7bzsw，Author:CodingWithMitch, retrieved: 2018-10-30 \
 &emsp;&emsp;(4) https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA, Author: Coding in Flow,retrieved: 2018-10-30 \
-&emsp;&emsp;(5) https://www.youtube.com/watch?v=oPu42I0HSi4 \
-&emsp;&emsp;(6) https://developers.google.com/maps/documentation/android-sdk/map-with-marker \
-&emsp;&emsp;(7) https://www.youtube.com/watch?v=Rh9x90lqPHc&t= \
+&emsp;&emsp;(5) https://www.youtube.com/watch?v=oPu42I0HSi4, Author: EDMT Ev,"Android Studio Tutorial - Camera 2 API FULL", created: 2017-Nov-26, retrieved: 2018-10-30  \
+&emsp;&emsp;(6) Google Developers, "Maps SDK for Android", https://developers.google.com/maps/documentation/android-sdk/map-with-marker,  2018-07-16, retrieved 2018-11-16,
+&emsp;&emsp;(7) https://www.youtube.com/watch?v=Rh9x90lqPHc&t=, Author: Android Mine, "How to implement Android Place Picker
+", 2016-04-03, retrieved 2018-11-16 \
 &emsp;&emsp;(8) https://www.youtube.com/watch?v=QNb_3QKSmMk
