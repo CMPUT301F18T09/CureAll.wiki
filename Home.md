@@ -35,6 +35,5 @@ Project Part 2 Deliverables
 &emsp;&emsp;(4) https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA \
 &emsp;&emsp;(5) https://www.youtube.com/watch?v=oPu42I0HSi4 \
 &emsp;&emsp;(6) https://developers.google.com/maps/documentation/android-sdk/map-with-marker \
-&emsp;&emsp;(7) https://www.youtube.com/watch?v=Rh9x90lqPHc&t=79s \
-&emsp;&emsp;(8) https://www.youtube.com/watch?v=Rh9x90lqPHc&t=429s \
-&emsp;&emsp;(9) https://www.youtube.com/watch?v=QNb_3QKSmMk
+&emsp;&emsp;(7) https://www.youtube.com/watch?v=Rh9x90lqPHc&t= \ 
+&emsp;&emsp;(8) https://www.youtube.com/watch?v=QNb_3QKSmMk
