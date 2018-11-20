@@ -30,7 +30,7 @@ Project Part 2 Deliverables
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
 &emsp;&emsp;(1) CodingWithMitch, Building a Custom Camera on Android https://www.youtube.com/watch?v=EM_Fm0_C8JA , 2018 -06-13, retrieved: 2018-10-30 \
-&emsp;&emsp;(2) https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA , Author: Coding in Flow,retrieved: 2018-10-30 \
+&emsp;&emsp;(2) Coding in Flow, "Room + ViewModel + LiveData + RecyclerView (MVVM) Part 1 - WHAT ARE ANDROID ARCHITECTURE COMPONENTS?", https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA, 2018-08-28, retrieved: 2018-10-30 \
 &emsp;&emsp;(3) EDMT Dev, "Android Studio Tutorial - Camera 2 API FULL", https://www.youtube.com/watch?v=oPu42I0HSi4, Author: EDMT Ev,created: 2017-Nov-26, retrieved: 2018-10-30  \
 &emsp;&emsp;(4) Google Developers, "Maps SDK for Android", https://developers.google.com/maps/documentation/android-sdk/map-with-marker,  2018-07-16, retrieved 2018-11-16 \
 &emsp;&emsp;(5)  Android Mine, "How to implement Android Place Picker",https://www.youtube.com/watch?v=Rh9x90lqPHc&t=,  2016-04-03, retrieved 2018-11-16 \
