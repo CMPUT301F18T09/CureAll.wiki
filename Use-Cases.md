@@ -721,9 +721,6 @@
 
 | WOW FACTOR |
 |----------|
-| 1. Gorgeous UI with dazzling colours and visualized button design|
-| 2. Users are allowed to upload multiple photos with a simple tap|
-| 3. System double checks for deleting confirmation in case the users accidentally delete their data|
-| 4. All records which under different problems are labeled by various colours so that users can easily distinguish|
-| 5. Precise body model for user to mark their problems conveniently|
+| 1. user's password encrypted in database |
+| 2. photos files are encrypted into a long string, and stored into data base |
 |<img width=250/>|<img width=750/>| 
