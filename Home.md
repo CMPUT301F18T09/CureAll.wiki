@@ -23,4 +23,7 @@ Project Part 2 Deliverables
 
 ## Project part4 Addressing feedBacks
 &emsp;&emsp;(1) wow factors has been modified.
+* Deliverables can be found in previous links
+* Code source file can be found in master branch, other branches are the divided works done by different group members
+* 
 
