@@ -21,5 +21,6 @@ Project Part 2 Deliverables
 * [Object-Oriented Analysis and Design (UML)](https://github.com/CMPUT301F18T09/CureAll/wiki/Object-Oriented-Analysis-and-Design-(UML))
 * [Unit Testing]()
 
-
+## Project part4 Addressing feedBacks
+&emsp;&emsp;(1) wow factors has been modified.
 
