@@ -39,8 +39,18 @@
 		- US 01.03.01
 	- Delete problem
 		- US 01.04.01
-
-	- Picking specific body location from a paper-cut doll
+        - Add new Record
+		- US 01.05.01
+	- View existing records
+		- US 2.01.01
+        - View list of problems of a patient
+		- US 07.01.01
+	- View list of records of a given problem
+		- US 07.01.02
+		- US 09.02.01
+	- Add comment records to problem
+		- US 07.01.03
+        - Picking specific body location from a paper-cut doll
 		- US 11.02.01
 		- US 11.04.01
 	- Taking photo for a specific body location
@@ -61,17 +71,6 @@
 	- ChoosingPicture
 	- PhotoAnimation
 - Functionality Implementation
-	- View list of problems of a patient
-		- US 07.01.01
-	- View list of records of a given problem
-		- US 07.01.02
-		- US 09.02.01
-	- Add comment records to problem
-		- US 07.01.03
-	- Add new Record
-		- US 01.05.01
-	- View existing records
-		- US 2.01.01
 	- Edit record
 		- US 08.01.01
 	- Taking photo
