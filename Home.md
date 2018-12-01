@@ -47,8 +47,13 @@ Project Part 2 Deliverables
 * [UML for Part5]
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
-&emsp;&emsp;(1) Picture encryption"worldbestlearningcenter": http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm Posted by: Dara | post date: 12-17-2014 | Subject: Android Apps Development
-&emsp;&emsp;"stackoverflow"https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android; Akhilesh Sk, asked May 13 '15; retrieved: 2018-11-30\
-&emsp;&emsp;(2) QR-code"callicoder": https://www.callicoder.com/generate-qr-code-in-java-using-zxing/ retrieved: 2018-11-30   Rajeev Kumar Singh,Jun 19, 2017\
-&emsp;&emsp;(3) Label picture"stackoverflow": https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel Tomas Narros,answered Oct 14 '10\
-&emsp;&emsp;(4) Intent testing"Androiddeveloper": https://developer.android.com/training/testing/espresso/intents Last updated October 25, 2018.
+&emsp;&emsp;\
+&emsp;&emsp;(1) Picture encryption from "worldbestlearningcenter": http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm Posted by: Dara | post date: 12-17-2014 | Subject: Android Apps Development \
+&emsp;&emsp;\
+&emsp;&emsp;and from"stackoverflow"https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android; Akhilesh Sk, asked May 13 '15; retrieved: 2018-11-30\
+&emsp;&emsp;\
+&emsp;&emsp;(2) QR-code from "callicoder": https://www.callicoder.com/generate-qr-code-in-java-using-zxing/ retrieved: 2018-11-30   Rajeev Kumar Singh,Jun 19, 2017\
+&emsp;&emsp;\
+&emsp;&emsp;(3) Label picture from "stackoverflow": https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel Tomas Narros,answered Oct 14 '10\
+&emsp;&emsp;\
+&emsp;&emsp;(4) Intent testing from "Androiddeveloper": https://developer.android.com/training/testing/espresso/intents Last updated October 25, 2018.
