@@ -44,13 +44,11 @@ Project Part 2 Deliverables
 &emsp;&emsp;(4) OOD: three packages has been built.\
 &emsp;&emsp;
 * Deliverables can be found in previous links
-* Code source file can be found in master branch, other branches are the divided works done by different group members. For details for separate work, please see branch: PI, es, search, map, fangpei
-* [UML for Part4](https://github.com/CMPUT301F18T09/CureAll/blob/master/UML%20for%20Project%204.png)
+* [UML for Part5]
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
-&emsp;&emsp;(1) CodingWithMitch, Building a Custom Camera on Android https://www.youtube.com/watch?v=EM_Fm0_C8JA , 2018 -06-13, retrieved: 2018-10-30 \
-&emsp;&emsp;(2) Coding in Flow, "Room + ViewModel + LiveData + RecyclerView (MVVM) Part 1 - WHAT ARE ANDROID ARCHITECTURE COMPONENTS?", https://www.youtube.com/channel/UC_Fh8kvtkVPkeihBs42jGcA, 2018-08-28, retrieved: 2018-10-30 \
-&emsp;&emsp;(3) EDMT Dev, "Android Studio Tutorial - Camera 2 API FULL", https://www.youtube.com/watch?v=oPu42I0HSi4, Author: EDMT Ev,created: 2017-Nov-26, retrieved: 2018-10-30  \
-&emsp;&emsp;(4) Google Developers, "Maps SDK for Android", https://developers.google.com/maps/documentation/android-sdk/map-with-marker,  2018-07-16, retrieved 2018-11-16 \
-&emsp;&emsp;(5)  Android Mine, "How to implement Android Place Picker",https://www.youtube.com/watch?v=Rh9x90lqPHc&t=,  2016-04-03, retrieved 2018-11-16 \
-&emsp;&emsp;(6) Filip Vujovic, "How To Get GPS Location In Android", https://www.youtube.com/watch?v=QNb_3QKSmMk, 2015-10-12,  retrieved 2018-11-16
+&emsp;&emsp;(1) Picture encryption<worldbestlearningcenter>: http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm retrieved: 2018-11-30\
+&emsp;&emsp;<stackoverflow>https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-androidretrieved: 2018-11-30\
+&emsp;&emsp;(2) QR-code<callicoder>: https://www.callicoder.com/generate-qr-code-in-java-using-zxing/ retrieved: 2018-11-30\
+&emsp;&emsp;(3) Label picture<stackoverflow>: https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel \
+&emsp;&emsp;(4) Intent testing<Androiddeveloper>: https://developer.android.com/training/testing/espresso/intents
