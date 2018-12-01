@@ -95,6 +95,14 @@
 ## November 28- December 3 
 - Tackles riskier tasks
 	- Discuss program details, find underlying problems
+- Addressing New User story
+        - US 11.05.01 *new*
+        - US 11.06.01 *new*
+        - US 11.07.01 *new*
+        - US 11.08.01 *new*
+        - US 11.09.01 *new*
+        - US 12.01.01 *new*
+
 - Finish part 5:
 	- Complete all use cases
 	- Cover all cases
