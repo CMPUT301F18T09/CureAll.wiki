@@ -134,9 +134,7 @@ As a patient or care provider, I want to, whenever a username is shown, be able 
 &emsp;&emsp;As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.\
 &emsp;&emsp;
         - US 12.01.01 *new*\
-&emsp;&emsp;
-
-As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.\
+&emsp;&emsp;As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.\
 &emsp;&emsp;
 
 -US 03.04.01 *new*\
