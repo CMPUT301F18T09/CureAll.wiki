@@ -131,6 +131,27 @@ As a patient or care provider, I want to, whenever a username is shown, be able 
         - US 12.01.01 *new*\
 &emsp;&emsp;As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.\
 &emsp;&emsp;
+US 03.04.01 *new*\
+&emsp;&emsp;
+
+As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.\
+&emsp;&emsp;
+
+US 03.05.01 *new*\
+&emsp;&emsp;
+
+As a patient or care provider, when I use a new device I want to be able to use the same profile.\
+&emsp;&emsp;
+
+US 03.06.01 *new*\
+&emsp;&emsp;
+
+As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.\
+&emsp;&emsp;
+US 03.07.01 *new*\
+&emsp;&emsp;
+
+As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
 
 - Finish part 5:
 	- Complete all use cases\
