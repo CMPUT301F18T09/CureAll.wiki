@@ -94,29 +94,52 @@
 
 ## November 28- December 3 
 - Tackles riskier tasks
-	- Discuss program details, find underlying problems
+	- Discuss program details, find underlying problems\
+&emsp;&emsp;-US 03.01.01
+As a patient, I want a profile with a unique userid and my contact information.\
+&emsp;&emsp;US 03.01.02
+As a patient, I want the minimum userid to be at least 8 characters.\
+&emsp;&emsp;US 03.01.03
+As a patient, I want the contact information to include an email address and a phone number.\
+&emsp;&emsp;US 03.02.01
+As a patient, I want to edit the contact information in my profile.\
+&emsp;&emsp;US 03.03.01
+As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 - Addressing New User story\
+&emsp;&emsp;\
 &emsp;&emsp;
         - US 11.05.01 *new*\
+&emsp;&emsp;\
 &emsp;&emsp;
         - US 11.06.01 *new*\
+&emsp;&emsp;\
 &emsp;&emsp;
         - US 11.07.01 *new*\
+&emsp;&emsp;\
 &emsp;&emsp;
         - US 11.08.01 *new*\
+&emsp;&emsp;\
 &emsp;&emsp;
         - US 11.09.01 *new*\
+&emsp;&emsp;\
 &emsp;&emsp;
         - US 12.01.01 *new*\
+&emsp;&emsp;\
 &emsp;&emsp;
 
 - Finish part 5:
-	- Complete all use cases
-	- Cover all cases
-	- Passsing all unit tesing
-	- Finish all requirements
-	- Taking video
-	- Prepare presentation
+	- Complete all use cases\
+&emsp;&emsp;
+	- Cover all cases\
+&emsp;&emsp;
+	- Passsing all unit tesing\
+&emsp;&emsp;
+	- Finish all requirements\
+&emsp;&emsp;
+	- Taking video\
+&emsp;&emsp;
+	- Prepare presentation\
+&emsp;&emsp;
 	
 
 
