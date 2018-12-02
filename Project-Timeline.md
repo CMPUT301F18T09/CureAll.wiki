@@ -95,36 +95,41 @@
 ## November 28- December 3 
 - Tackles riskier tasks
 	- Discuss program details, find underlying problems\
-&emsp;&emsp;-US 03.01.01
+&emsp;&emsp;-US 03.01.01\
+&emsp;&emsp;
 As a patient, I want a profile with a unique userid and my contact information.\
-&emsp;&emsp;US 03.01.02
+&emsp;&emsp;-US 03.01.02\
+&emsp;&emsp;
 As a patient, I want the minimum userid to be at least 8 characters.\
-&emsp;&emsp;US 03.01.03
+&emsp;&emsp;-US 03.01.03\
+&emsp;&emsp;
 As a patient, I want the contact information to include an email address and a phone number.\
-&emsp;&emsp;US 03.02.01
+&emsp;&emsp;-US 03.02.01\
+&emsp;&emsp;
 As a patient, I want to edit the contact information in my profile.\
-&emsp;&emsp;US 03.03.01
+&emsp;&emsp;-US 03.03.01\
+&emsp;&emsp;
 As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
 - Addressing New User story\
 &emsp;&emsp;\
 &emsp;&emsp;
         - US 11.05.01 *new*\
-&emsp;&emsp;\
+&emsp;&emsp;As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.\
 &emsp;&emsp;
         - US 11.06.01 *new*\
-&emsp;&emsp;\
+&emsp;&emsp;As a patient, I should be able to add body location photos.\
 &emsp;&emsp;
         - US 11.07.01 *new*\
-&emsp;&emsp;\
+&emsp;&emsp;As a patient, I should be able to remove body location photos.\
 &emsp;&emsp;
         - US 11.08.01 *new*\
-&emsp;&emsp;\
+&emsp;&emsp;As a patient, I should be able to label body location photos.\
 &emsp;&emsp;
         - US 11.09.01 *new*\
-&emsp;&emsp;\
+&emsp;&emsp;As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.\
 &emsp;&emsp;
         - US 12.01.01 *new*\
-&emsp;&emsp;\
+&emsp;&emsp;As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.\
 &emsp;&emsp;
 
 - Finish part 5:
