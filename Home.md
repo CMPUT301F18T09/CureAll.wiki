@@ -48,7 +48,7 @@ Project Part 2 Deliverables
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
 &emsp;&emsp;\
-&emsp;&emsp;(1) Picture encryption from "worldbestlearningcenter": http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm Posted by: Dara | post date: 12-17-2014 | Subject: Android Apps Development retrieved 2018-11-30\
+&emsp;&emsp;(1) Picture encryption from "worldbestlearningcenter": http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm Posted by: Dara | post date: 12-17-2014 | Subject: Android Apps Development; retrieved 2018-11-30\
 &emsp;&emsp;\
 &emsp;&emsp;and from"stackoverflow"https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android; Akhilesh Sk, asked May 13 '15; retrieved: 2018-11-31\
 &emsp;&emsp;\
