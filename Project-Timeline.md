@@ -98,18 +98,23 @@
 &emsp;&emsp;-US 03.01.01\
 &emsp;&emsp;
 As a patient, I want a profile with a unique userid and my contact information.\
-&emsp;&emsp;-US 03.01.02\
+&emsp;&emsp;
+-US 03.01.02\
 &emsp;&emsp;
 As a patient, I want the minimum userid to be at least 8 characters.\
-&emsp;&emsp;-US 03.01.03\
+&emsp;&emsp;
+-US 03.01.03\
 &emsp;&emsp;
 As a patient, I want the contact information to include an email address and a phone number.\
-&emsp;&emsp;-US 03.02.01\
+&emsp;&emsp;
+-US 03.02.01\
 &emsp;&emsp;
 As a patient, I want to edit the contact information in my profile.\
-&emsp;&emsp;-US 03.03.01\
 &emsp;&emsp;
-As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.
+-US 03.03.01\
+&emsp;&emsp;
+As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.\
+&emsp;&emsp;
 - Addressing New User story\
 &emsp;&emsp;\
 &emsp;&emsp;
