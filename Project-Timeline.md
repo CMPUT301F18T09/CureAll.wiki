@@ -94,6 +94,7 @@
 		- US 04.02.01
 
 ## November 29 - December 3rd
+
 - Tackles Riskier Tasks
 	- Discuss video recording and software presentation
 	- Double check if all use cases have been indeed implemented
@@ -111,6 +112,9 @@
 		- “WOW” Factor
 	- Offline mode available; Data synchronization
 		- US 08.01.01
+	- Update use case for 03.06.01, 03.07.01, 11.07.01, 11.09.01 in use case specification.
+
+        
 
 
 
