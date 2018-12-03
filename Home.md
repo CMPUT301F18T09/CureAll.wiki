@@ -38,7 +38,7 @@ Project Part 2 Deliverables
 
 ## Project part5
 * Addressing feedBacks\
-&emsp;&emsp;(1) wow factors completed: photos files are encrypted. \
+&emsp;&emsp;(1) wow factors completed: photos are encrypted into lone string, titles/descriptions/comments are encrypted into unreadable text in server.  \
 &emsp;&emsp;(2) Generated Javadoc in git Repository. \
 &emsp;&emsp;(3) Intent test completed; UI activity test completed. \
 &emsp;&emsp;(4) OOD: three packages has been built.\
