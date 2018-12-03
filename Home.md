@@ -48,13 +48,13 @@ Project Part 2 Deliverables
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
 &emsp;&emsp;\
-&emsp;&emsp;(1) Dara,Android encrypt and decrypt a file, http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm, 12-17-2014, 2018-11-30\
+&emsp;&emsp;(1) Dara,Android encrypt and decrypt a file, http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm, 12-17-2014, retrieved 2018-11-30\
 &emsp;&emsp;\
 &emsp;&emsp;(2) Akhilesh Sk, Unable to fetch Bitmap while decryption of an Image in Android
-, https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android;  2015-5-13; 2018-11-31\
+, https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android;  2015-5-13, retrieved 2018-11-31\
 &emsp;&emsp;\
-&emsp;&emsp;(3) Rajeev Kumar Singh, Generate QR Code in java using zxing, https://www.callicoder.com/generate-qr-code-in-java-using-zxing, 2017-01-17, 2018-11-30\
+&emsp;&emsp;(3) Rajeev Kumar Singh, Generate QR Code in java using zxing, https://www.callicoder.com/generate-qr-code-in-java-using-zxing, 2017-01-17, retrieved 2018-11-30\
 &emsp;&emsp;\
-&emsp;&emsp;(4) Tomas Narros, Java: how to add image to Jlabel?, https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel, 2010-10-14, 2018-11-31\
+&emsp;&emsp;(4) Tomas Narros, Java: how to add image to Jlabel?, https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel, 2010-10-14, retrieved 2018-11-31\
 &emsp;&emsp;\
-&emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, 2018-11-31\
+&emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, retrieved 2018-11-31.
