@@ -112,9 +112,12 @@
 		- “WOW” Factor
 	- Offline mode available; Data synchronization
 		- US 08.01.01
-	- Update use case for in use case specification.
-		- US 03.06.01, 03.07.01, 11.07.01, 11.09.01 
-
+	- QR code scanner and generator (can add patient and login)
+		- US 03.06.01, 03.07.01 
+	- Remove body location
+		- US 11.07.01
+	- Save body location locally while offline
+		- US 11.09.01
         
 
 
