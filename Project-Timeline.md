@@ -119,19 +119,6 @@
 	- Save body location locally while offline
 		- US 11.09.01
         
-- Implement new US:
-	- when making a record patient can choose from available body locations to associate with a photo or a record.
-		- US 11.05.01 *new*
-	- patient can add body location photos.
-		- US 11.06.01 *new*
-	- patient can remove body location photos.
-		- US 11.07.01 *new*
-	- patient can label body location photos.
-		- US 11.08.01 *new*
-	- body-location photos stored locally on device.
-		- US 11.09.01 *new*
-	- Sysadmin can use a Free/Libre Open Source Software service-side tool to host this application.
-		- US 12.01.01 *new*
 
 
 
