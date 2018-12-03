@@ -48,12 +48,13 @@ Project Part 2 Deliverables
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
 &emsp;&emsp;\
-&emsp;&emsp;(1) Picture encryption from "worldbestlearningcenter": http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm Posted by: Dara | post date: 12-17-2014 | Subject: Android Apps Development; retrieved 2018-11-30\
+&emsp;&emsp;(1) Dara,Android encrypt and decrypt a file, http://www.worldbestlearningcenter.com/tips/Android-encrypt-and-decrypt-a-file.htm, 12-17-2014, 2018-11-30\
 &emsp;&emsp;\
-&emsp;&emsp;and from"stackoverflow"https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android; Akhilesh Sk, asked May 13 '15; retrieved: 2018-11-31\
+&emsp;&emsp;(2) Akhilesh Sk, Unable to fetch Bitmap while decryption of an Image in Android
+, https://stackoverflow.com/questions/30206874/unable-to-fetch-bitmap-while-decryption-of-an-image-in-android;  2015-5-13; 2018-11-31\
 &emsp;&emsp;\
-&emsp;&emsp;(2) QR-code from "callicoder": https://www.callicoder.com/generate-qr-code-in-java-using-zxing/ retrieved: 2018-11-30   Rajeev Kumar Singh,Jun 19, 2017; retrieved 2018-11-31\
+&emsp;&emsp;(3) Rajeev Kumar Singh, Generate QR Code in java using zxing, https://www.callicoder.com/generate-qr-code-in-java-using-zxing, 2017-01-17, 2018-11-30\
 &emsp;&emsp;\
-&emsp;&emsp;(3) Label picture from "stackoverflow": https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel Tomas Narros,answered Oct 14 '10; retrieved 2018-11-31\
+&emsp;&emsp;(4) Tomas Narros, Java: how to add image to Jlabel?, https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel, 2010-10-14, 2018-11-31\
 &emsp;&emsp;\
-&emsp;&emsp;(4) Intent testing from "Androiddeveloper": https://developer.android.com/training/testing/espresso/intents Last updated October 25, 2018; retrieved 2018-11-31.
+&emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, 2018-11-31\
