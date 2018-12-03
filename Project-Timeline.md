@@ -80,100 +80,19 @@
 	- Slideshow mode 
 		- US 02.10.01
 
-## November 20 - November 27
+## November 21- November 28
 - Tackles riskier tasks
-	- Discussion data encryption, which is hard to be implemented
+	- Discuss wow factor implementation and design pattern
 - UI Design
-	- Geo-location Searching
-	- Body-location Searching
+	- Geo-location search
+	- Body-location search
+
 - Functionality Implementation
-	- Searching records by specify a geographical location
+	- Search records by specifying a geographical location
 		- US 04.02.01
-	- Searching records by specify a body location
+	- Search records by specifying a body location
 		- US 04.02.01
 
-## November 28- December 3 
-- Tackles riskier tasks
-	- Discuss program details, find underlying problems\
-&emsp;&emsp;-US 03.01.01\
-&emsp;&emsp;
-As a patient, I want a profile with a unique userid and my contact information.\
-&emsp;&emsp;
--US 03.01.02\
-&emsp;&emsp;
-As a patient, I want the minimum userid to be at least 8 characters.\
-&emsp;&emsp;
--US 03.01.03\
-&emsp;&emsp;
-As a patient, I want the contact information to include an email address and a phone number.\
-&emsp;&emsp;
--US 03.02.01\
-&emsp;&emsp;
-As a patient, I want to edit the contact information in my profile.\
-&emsp;&emsp;
--US 03.03.01\
-&emsp;&emsp;
-As a patient or care provider, I want to, whenever a username is shown, be able to retrieve and see its corresponding contact information.\
-&emsp;&emsp;
-- Addressing New User story\
-&emsp;&emsp;\
-&emsp;&emsp;
-        - US 11.05.01 *new*\
-&emsp;&emsp;As a patient, when making a record I want to choose from available body locations to associate with a photo or a record.\
-&emsp;&emsp;
-        - US 11.06.01 *new*\
-&emsp;&emsp;As a patient, I should be able to add body location photos.\
-&emsp;&emsp;
-        - US 11.07.01 *new*\
-&emsp;&emsp;As a patient, I should be able to remove body location photos.\
-&emsp;&emsp;
-        - US 11.08.01 *new*\
-&emsp;&emsp;As a patient, I should be able to label body location photos.\
-&emsp;&emsp;
-        - US 11.09.01 *new*\
-&emsp;&emsp;As a patient, I want body-location photos stored locally on my device (and remotely) so that access to them is fast.\
-&emsp;&emsp;
-        - US 12.01.01 *new*\
-&emsp;&emsp;As a sysadmin, I want to use a Free/Libre Open Source Software service-side tool such as Elasticsearch to host this application. No proprietary software for data-hosting.\
-&emsp;&emsp;
-
--US 03.04.01 *new*\
-&emsp;&emsp;
-
-As a patient or care provider, I do not want to have to ever use a password, remember a password, or have to care about a password. If I need security tokens or anything like that it must be hidden from me.\
-&emsp;&emsp;
-
--US 03.05.01 *new*\
-&emsp;&emsp;
-
-As a patient or care provider, when I use a new device I want to be able to use the same profile.\
-&emsp;&emsp;
-
--US 03.06.01 *new*\
-&emsp;&emsp;
-
-As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with a care provider so they can add my profile.\
-&emsp;&emsp;
-
--US 03.07.01 *new*\
-&emsp;&emsp;
-
-As a patient, I want to be able to share a very short code, or something visually scannable by a photo camera, with myself so I can enable a new device to browse as me.
-
-- Finish part 5:
-	- Complete all use cases\
-&emsp;&emsp;
-	- Cover all cases\
-&emsp;&emsp;
-	- Passsing all unit tesing\
-&emsp;&emsp;
-	- Finish all requirements\
-&emsp;&emsp;
-	- Taking video\
-&emsp;&emsp;
-	- Prepare presentation\
-&emsp;&emsp;
-	
 
 
 ------------------
@@ -198,6 +117,7 @@ Xianhang Li	Participated use case; Made glossary
 Ruiqin Pi	Use Case 9.1-11.3, reviewed all use cases
 
 Leo Hong	Use Case direction, 1.1-1.5, 3.1-3.3, reviewed all use cases
+
 
 
 
