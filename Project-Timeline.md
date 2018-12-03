@@ -93,6 +93,27 @@
 	- Search records by specifying a body location
 		- US 04.02.01
 
+## November 29 - December 3rd
+- Tackles Riskier Tasks
+	- Discuss video recording and software presentation
+	- Double check if all use cases have been indeed implemented
+
+- Addressing Feedback
+	- “WOW” Factor
+		- Photo files are encrypted into long string while text files are encrypted by moving bits.
+	- Test Cases
+		- Tested server data communication (elastic search).
+		- Care provider test scenarios have been implemented and passed.
+		- TDD now followed.
+
+- Functionality Implementation
+	- Encrypt user information, including both of text and images
+		- “WOW” Factor
+	- Offline mode available; Data synchronization
+		- US 08.01.01
+
+
+
 
 
 ------------------
