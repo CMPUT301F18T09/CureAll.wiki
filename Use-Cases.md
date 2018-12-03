@@ -21,6 +21,8 @@
 * [Use Case 16: US 03.01.01](#03.01.01,03.01.02,03.01.02) ViewProfile
 * [Use Case 17: US 03.02.01](#03.02.01) EditProfile
 * [Use Case 18: US 03.03.01](#03.03.01) CheckContactInfo
+* [Use Case 18.5: US 03.06.01](#03.06.01) AddPatientViaQR
+* [Use Case 18.6: US 03.07.01](#03.07.01) LoginViaQR
 
 **Searching**
 * [Use Case 19: US 04.01.01](#04.01.01) SearchByKeywords
@@ -405,9 +407,41 @@
 |         		  | 2. System promotes a dialog to display the contact information of the shown username	  |
 | Exceptions	| 1. The information of the shown username is incompleted |
 |		| 1.1 System promotes Patient or Provider that the chosen username missing phone number or email address  |
+| Related| 07.01.01 |
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="03.06.01">03.06.01</h4> |
+| Name |  AddPatientViaQR |
+| Participating Actors | Provider |
+| Goal | To add patient by scanning QR code  |
+| Trigger|  Provider opens QR scanner and scans patient's QR code  |
+| Precondition| System generates an available QR code|
+| Postcondition| Patient has been added to provider's list  |
+| Basic Flow	  | 1. QR scanner translates QR code to a string of patient's username   |
+|         		  | 2. System automatically add patient to the list	  |
+| Exceptions	| 1. QR scanner did not recognize any available QR code |
+|		| 1.1 User needs to rescan until catch an available QR code  |
 | Related| 03.01.01/03.01.02/03.01.03 |
 |<img width=250/>|<img width=750/>|
 
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="03.07.01">03.07.01</h4> |
+| Name |  LoginViaQR |
+| Participating Actors | Patient and Provider |
+| Goal | To login on another device  |
+| Trigger|  User scans his/her QR code  |
+| Precondition| System generates an available QR code|
+| Postcondition| User successfully login on another device  |
+| Basic Flow	  | 1. QR scanner translates QR code to a string of patient's username   |
+|         		  | 2. System automatically login as this user	  |
+| Exceptions	| 1. QR scanner did not recognize any available QR code |
+|		| 1.1 User needs to rescan until catch an available QR code  |
+| Related| 01.01.01 |
+
+|<img width=250/>|<img width=750/>|
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
 | ID |  <h4 id="04.01.01">04.01.01</h4> |
