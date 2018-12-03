@@ -63,3 +63,9 @@ Project Part 2 Deliverables
 , https://www.tutorialspoint.com/design_pattern/observer_pattern.htm, 2018, retrieved 2018-11-31.
 &emsp;&emsp;\
 &emsp;&emsp;(7) Coding in Flow, SharedPreferences usage, https://www.youtube.com/watch?v=fJEFZ6EOM9o, 2017-10-7, retrieved 2018-11-24\
+&emsp;&emsp;\
+&emsp;&emsp;(8)EDMT dev, camera % bitmap https://www.youtube.com/watch?v=rYzkv_KuZo4, 2016-11-15, retrieved at 2018-11/26
+&emsp;&emsp;\
+&emsp;&emsp;(9)ChintanShah25, No handler found for uri [/<index>/<type>/] and method [PUT], https://stackoverflow.com/questions/35025401/no-handler-found-for-uri-index-type-and-method-put, 2016-01-26, retrieved at 2016-01-26
+&emsp;&emsp;\
+&emsp;&emsp;(10) 
