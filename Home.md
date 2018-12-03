@@ -44,7 +44,7 @@ Project Part 2 Deliverables
 &emsp;&emsp;(4) OOD: three packages has been built.\
 &emsp;&emsp;
 * Deliverables can be found in previous links
-* [UML for Part5]
+* [UML for Part5] (https://github.com/CMPUT301F18T09/CureAll/blob/master/UML_project5_v2.png)
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
 * Re-use of statement: \
 &emsp;&emsp;\
