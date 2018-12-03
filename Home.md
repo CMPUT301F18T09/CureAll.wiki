@@ -59,4 +59,7 @@ Project Part 2 Deliverables
 &emsp;&emsp;\
 &emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, retrieved 2018-11-31.
 &emsp;&emsp;\
-&emsp;&emsp;(6) Coding in Flow, SharedPreferences usage, https://www.youtube.com/watch?v=fJEFZ6EOM9o, 2017-10-7, retrieved 2018-11-24\
+&emsp;&emsp;(6) TutorialsPoint, Design Patterns - Observer Pattern
+, https://www.tutorialspoint.com/design_pattern/observer_pattern.htm, 2018, retrieved 2018-11-31.
+&emsp;&emsp;\
+&emsp;&emsp;(7) Coding in Flow, SharedPreferences usage, https://www.youtube.com/watch?v=fJEFZ6EOM9o, 2017-10-7, retrieved 2018-11-24\
