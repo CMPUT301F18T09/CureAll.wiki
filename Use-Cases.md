@@ -54,6 +54,8 @@
 * [Use Case 31: US 11.02.01](#11.02.01) 
 * [Use Case 32: US 11.03.01](#11.03.01) 
 * [Use Case 33: US 11.04.01](#11.04.01) View Body-location (Patient;Clear Indicator)
+* [Use Case 32: US 11.07.01](#11.07.01) RemoveBodyLocationPhotos
+* [Use Case 32: US 11.09.01](#11.09.01) LocallyStoreBodyLocationPhotos
 
 | TYPE     |    DESCRIPTION|
 |----------|-------------|
@@ -753,8 +755,41 @@
 | Related| 02.04.01 |
 |<img width=250/>|<img width=750/>|
 
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="11.07.01">11.07.01</h4> |
+| Name |    RemoveBodyLocationPhotos|
+| Participating Actors | patient |
+| Goal | To remove one or more body location photos  |
+| Trigger| Patient taps delete body location photo button on record page|
+| Precondition| body location photos exist |
+| Postcondition| body location photos successfully removed|
+| Basic Flow| 1. User taps delete body location photo button |
+| |2. User selects all photos to be removed|
+| |3. User confirms |
+| |4. System removes selected photos |
+| Exception Flow|  |
+| Related| 11.06.01 |
+|<img width=250/>|<img width=750/>|
+
+| TYPE     |    DESCRIPTION|
+|----------|-------------|
+| ID |  <h4 id="11.09.01">11.09.01</h4> |
+| Name |    LocallyStoresBodyLocationPhotos|
+| Participating Actors | patient |
+| Goal | To save body location photo while offline  |
+| Trigger| Patient taps body location adding button|
+| Precondition| record exists and offline |
+| Postcondition| body location photos have been added|
+| Basic Flow| 1. User taps add body location photo button |
+| |2. User selects all photos to be added|
+| |3. User confirms |
+| |4. System adds selected photos |
+| Exception Flow|  |
+| Related| 11.06.01 |
+|<img width=250/>|<img width=750/>|
+
 | WOW FACTOR |
 |----------|
-| 1. user's password encrypted in database |
-| 2. photos files are encrypted into a long string, and stored into data base |
+| 1. Photo files are encrypted into long string while text files are encrypted by moving bits. |
 |<img width=250/>|<img width=750/>| 
