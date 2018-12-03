@@ -57,15 +57,15 @@ Project Part 2 Deliverables
 &emsp;&emsp;\
 &emsp;&emsp;(4) Tomas Narros, Java: how to add image to Jlabel?, https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel, 2010-10-14, retrieved 2018-11-31\
 &emsp;&emsp;\
-&emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, retrieved 2018-11-31.
+&emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, retrieved 2018-11-31.\
 &emsp;&emsp;\
 &emsp;&emsp;(6) TutorialsPoint, Design Patterns - Observer Pattern
-, https://www.tutorialspoint.com/design_pattern/observer_pattern.htm, 2018, retrieved 2018-11-31.
+, https://www.tutorialspoint.com/design_pattern/observer_pattern.htm, 2018, retrieved 2018-11-31.\
 &emsp;&emsp;\
 &emsp;&emsp;(7) Coding in Flow, SharedPreferences usage, https://www.youtube.com/watch?v=fJEFZ6EOM9o, 2017-10-7, retrieved 2018-11-24\
 &emsp;&emsp;\
-&emsp;&emsp;(8)EDMT dev, camera % bitmap https://www.youtube.com/watch?v=rYzkv_KuZo4, 2016-11-15, retrieved at 2018-11/26
+&emsp;&emsp;(8)EDMT dev, camera % bitmap https://www.youtube.com/watch?v=rYzkv_KuZo4, 2016-11-15, retrieved at 2018-11/26\
 &emsp;&emsp;\
-&emsp;&emsp;(9)ChintanShah25, No handler found for uri [/<index>/<type>/] and method [PUT], https://stackoverflow.com/questions/35025401/no-handler-found-for-uri-index-type-and-method-put, 2016-01-26, retrieved at 2016-01-26
+&emsp;&emsp;(9)ChintanShah25, No handler found for uri [/<index>/<type>/] and method [PUT], https://stackoverflow.com/questions/35025401/no-handler-found-for-uri-index-type-and-method-put, 2016-01-26, retrieved at 2016-01-26\
 &emsp;&emsp;\
 &emsp;&emsp;(10) ProgrammingKnowledge, Android Tutorial for Beginners 39 # How to Save a File on Internal Storage, https://www.youtube.com/watch?v=_15mKw--RG0, 2015-09-27, retrieved at 2018-12-02
