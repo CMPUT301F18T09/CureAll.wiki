@@ -130,6 +130,8 @@
 		- US 11.08.01 *new*
 	- body-location photos stored locally on device.
 		- US 11.09.01 *new*
+	- Sysadmin can use a Free/Libre Open Source Software service-side tool to host this application.
+		- US 12.01.01 *new*
 
 
 
