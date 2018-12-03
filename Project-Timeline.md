@@ -112,7 +112,8 @@
 		- “WOW” Factor
 	- Offline mode available; Data synchronization
 		- US 08.01.01
-	- Update use case for 03.06.01, 03.07.01, 11.07.01, 11.09.01 in use case specification.
+	- Update use case for in use case specification.
+		- US 03.06.01, 03.07.01, 11.07.01, 11.09.01 
 
         
 
