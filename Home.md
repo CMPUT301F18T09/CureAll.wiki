@@ -58,3 +58,4 @@ Project Part 2 Deliverables
 &emsp;&emsp;(4) Tomas Narros, Java: how to add image to Jlabel?, https://stackoverflow.com/questions/3775373/java-how-to-add-image-to-jlabel, 2010-10-14, retrieved 2018-11-31\
 &emsp;&emsp;\
 &emsp;&emsp;(5) Android Developer Official Website, Espresso-Intents, https://developer.android.com/training/testing/espresso/intents, 2018-10-25, retrieved 2018-11-31.
+&emsp;&emsp;(6) SharedPerference usage
