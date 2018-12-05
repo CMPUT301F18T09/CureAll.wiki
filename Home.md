@@ -42,7 +42,7 @@ Project Part 2 Deliverables
 &emsp;&emsp;(2) Generated Javadoc in git Repository. \
 &emsp;&emsp;(3) Intent test completed; UI activity test completed. \
 &emsp;&emsp;(4) OOD: three packages has been built.\
-&emsp;&emsp;
+&emsp;&emsp;(5) Video Link: https://youtu.be/OMARcx96x4o
 * Deliverables can be found in previous links
 * [UML for Part5] (https://github.com/CMPUT301F18T09/CureAll/blob/master/UML_project5_v3.png)
 * [Release Planning has been updated in original link](https://github.com/CMPUT301F18T09/CureAll/wiki/Project-Timeline)
