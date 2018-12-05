@@ -42,7 +42,7 @@ Project Part 2 Deliverables
 &emsp;&emsp;(2) Generated Javadoc in git Repository. \
 &emsp;&emsp;(3) Intent test completed; UI activity test completed. \
 &emsp;&emsp;(4) OOD: three packages has been built.\
-&emsp;&emsp;(5) Video Link: https://youtu.be/OMARcx96x4o\
+&emsp;&emsp;(5) Video Link: https://youtu.be/XxQnZq9aDjs\
 &emsp;&emsp;https://www.youtube.com/watch?v=W725uMwC5k4&feature=youtu.be\
 &emsp;&emsp;
 * Deliverables can be found in previous links
